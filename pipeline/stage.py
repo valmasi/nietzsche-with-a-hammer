@@ -96,6 +96,7 @@ def segment(k, a, z, spec, out, fps):
                               stdin=subprocess.PIPE)
         for f in range(a, z):
             pg.evaluate(f"seek({f / fps})")
+            if errs: raise RuntimeError("engine error: " + errs[0])
             shot = cdp.send("Page.captureScreenshot", {"format": "jpeg", "quality": 94, "optimizeForSpeed": True})
             ff.stdin.write(base64.b64decode(shot["data"]))
         ff.stdin.close(); ff.wait(); b.close()
@@ -111,7 +112,7 @@ def frames(spec, out, workers=None, log=print, timeout=900):
     out = pathlib.Path(out)
     fps = spec.get("fps", 30)
     total = int(round(spec["duration"] * fps))
-    n = int(workers or os.environ.get("RENDER_WORKERS") or max(2, min(5, (os.cpu_count() or 4) - 3)))
+    n = int(workers or os.environ.get("RENDER_WORKERS") or 3)          # each worker is a Chromium with software WebGL: ~1 GB
     cuts = [total * i // n for i in range(n + 1)]
     (out / "render_spec.json").write_text(json.dumps(spec), encoding="utf8")
     for i in range(n): (out / f"seg{i}.mp4").unlink(missing_ok=True)

@@ -393,6 +393,11 @@ async function boot(spec) {
   draw(0);
   return true;
 }
-function seek(t) { draw(t); return true; }
+function seek(t) {
+  if (gl.isContextLost()) throw new Error('WebGL context lost (out of memory?)');
+  draw(t);
+  if (gl.isContextLost()) throw new Error('WebGL context lost (out of memory?)');
+  return true;
+}
 function sfxList() { return []; }
 function audit() { return []; }

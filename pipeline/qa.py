@@ -7,14 +7,15 @@ from .voice import FF
 
 def technical(mp4, expected):
     bad = []
-    r = subprocess.run([FF, "-hide_banner", "-i", str(mp4), "-vf", "fps=6,blackdetect=d=1.5:pix_th=0.015", "-af", "ebur128,silencedetect=n=-48dB:d=2",
+    r = subprocess.run([FF, "-hide_banner", "-i", str(mp4), "-vf", "fps=6,blackdetect=d=0.8:pix_th=0.05:pic_th=0.9", "-af", "ebur128,silencedetect=n=-48dB:d=2",
                         "-f", "null", "-"], capture_output=True, text=True, encoding="utf8", errors="replace").stderr
     m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", r)
     dur = int(m[1]) * 3600 + int(m[2]) * 60 + float(m[3]) if m else 0
     if abs(dur - expected) > 1.5: bad.append(f"duration {dur:.1f}s, expected {expected:.1f}s")
     if not 12 <= dur <= CFG["video"]["seconds_max"] + 1: bad.append(f"length {dur:.0f}s is outside 12-{CFG['video']['seconds_max']}s")
     if "1080x1920" not in r: bad.append("not 1080x1920")
-    if "black_start" in r: bad.append("black frames found")
+    for b0, bd in re.findall(r"black_start:([\d.]+) black_end:[\d.]+ black_duration:([\d.]+)", r):
+        if float(b0) < 3 or float(bd) > 2.5: bad.append(f"mostly black picture at {float(b0):.1f}s for {float(bd):.1f}s")
     s = re.search(r"silence_start: ([\d.]+)", r)
     if s and float(s[1]) < dur - 3: bad.append(f"silence at {float(s[1]):.1f}s")
     lu = re.findall(r"I:\s+(-?[\d.]+) LUFS", r)

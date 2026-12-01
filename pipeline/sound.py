@@ -332,7 +332,9 @@ def mix(voice_wav, cues, dur, out, mood="brooding", seed=0, climax=None, avoid=(
     duck = 1 - np.clip(lv / .04, 0, 1) * .45
     lift = np.ones(n)
     if climax is not None:                                       # after the turn, the music opens up
-        lift = 1 + .45 * np.clip((np.arange(n) / R - climax) / .8, 0, 1)
+        tt = np.arange(n) / R - climax                          # the hammer: music drops out so the blow rings, then swells back
+        lift = 1 + .45 * np.clip((tt - 1.2) / 1.0, 0, 1)
+        lift *= np.where((tt > -.05) & (tt < 1.2), .12 + .88 * np.clip((tt - .55) / .65, 0, 1), 1)
     fade = np.ones(n); f = int(1.6 * R); fade[-f:] = np.linspace(1, 0, f) ** 1.5
     m = m / (np.sqrt(np.mean(m ** 2)) + 1e-6) * .065
     fx = sfx_track(cues, n)
