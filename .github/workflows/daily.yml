@@ -4,6 +4,7 @@ on:
     inputs:
       dry_run: {description: "Make but do not upload", type: boolean, default: false}
       count: {description: "How many videos (blank = today's slots)", required: false}
+      scheduled: {description: "Started by the Cloudflare timer", required: false}
 concurrency: {group: daily, cancel-in-progress: false}
 permissions: {contents: write}
 jobs:
@@ -17,9 +18,7 @@ jobs:
         with: {python-version: "3.12", cache: pip}
       - run: pip install -r requirements.txt onnxruntime && python -m playwright install --with-deps chromium
       - uses: actions/cache@v4
-        with: {path: "models\ndata/corpus", key: models-v1}
-      - name: Corpus (quote checks)
-        run: python scripts/fetch_corpus.py
+        with: {path: models, key: models-v1}
       - name: Make and publish
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -28,7 +27,7 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           YT_CHANNEL_ID: ${{ secrets.YT_CHANNEL_ID }}
           RENDER_WORKERS: "3"
-        run: python -m pipeline.main ${{ inputs.dry_run && '--dry-run' || '' }} ${{ inputs.count && format('--count {0}', inputs.count) || '' }}
+        run: python -m pipeline.main ${{ inputs.dry_run && '--dry-run' || '' }} ${{ inputs.scheduled == 'true' && '--scheduled' || '' }} ${{ inputs.count && format('--count {0}', inputs.count) || '' }}
       - name: Save state
         if: always()
         run: |
