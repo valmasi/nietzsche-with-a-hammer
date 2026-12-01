@@ -1,0 +1,39 @@
+name: Daily videos
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run: {description: "Make but do not upload", type: boolean, default: false}
+      count: {description: "How many videos (blank = today's slots)", required: false}
+concurrency: {group: daily, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt onnxruntime && python -m playwright install --with-deps chromium
+      - uses: actions/cache@v4
+        with: {path: "models\ndata/corpus", key: models-v1}
+      - name: Corpus (quote checks)
+        run: python scripts/fetch_corpus.py
+      - name: Make and publish
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_CHANNEL_ID: ${{ secrets.YT_CHANNEL_ID }}
+          RENDER_WORKERS: "3"
+        run: python -m pipeline.main ${{ inputs.dry_run && '--dry-run' || '' }} ${{ inputs.count && format('--count {0}', inputs.count) || '' }}
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "channel-bot"; git config user.email "channel-bot@users.noreply.github.com"
+          git add state data/art.json; git diff --cached --quiet || (git commit -m "State: $(date -u +%F)" && git push)
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: videos, path: "out/*/video.mp4\nout/*/sheet.jpg\nout/*/review.json\nout/*/script.json", retention-days: 7}

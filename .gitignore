@@ -1,0 +1,10 @@
+.env
+.venv/
+out/
+secrets/
+__pycache__/
+*.pyc
+state/*.tmp
+models/
+data/corpus/
+assets/art/lib/*.depth.png.tmp

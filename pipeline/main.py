@@ -1,0 +1,96 @@
+"""The daily run: learn from the numbers -> for each of today's slots: write -> make -> check -> upload to YouTube with a scheduled
+publish time (all of a day's videos come from one run, so one timer start is enough).
+python -m pipeline.main [--dry-run] [--scheduled] [--count N] [--format F --topic T]"""
+import argparse, datetime as dt, json, sys, traceback
+from .core import *
+from . import learn, writer, make, qa, youtube
+
+HELD = STATE / "held_on.txt"
+
+
+def slots_for(day):
+    """The publish times (UTC) for a day: the first per_day of slots_utc (an hour of 0 means midnight after that day)."""
+    P = CFG["publish"]
+    out = []
+    for h in P["slots_utc"][:P["per_day"]]:
+        d = day + dt.timedelta(days=1) if h < 6 else day
+        out.append(dt.datetime(d.year, d.month, d.day, h, 7, tzinfo=dt.timezone.utc))
+    return out
+
+
+def made_for(day):
+    return [h for h in history() if h.get("for_day") == str(day)]
+
+
+def meta(s):
+    tags = [t.strip().lower() for t in s.get("tags", []) if t.strip()][:12]
+    desc = (f"{s.get('description', '').strip()}\n\n{CFG['brand']['name']}: Nietzsche's real words, checked against the German original, "
+            f"in our own translation, with the story behind them. Paintings: public-domain works of the Romantic era.\n\n#nietzsche #philosophy #shorts")
+    return {"title": s["title"].strip()[:95], "description": desc, "tags": tags}
+
+
+def one(args, day, k, when):
+    vid_id = f"{day}-{k + 1}"
+    out = ROOT / "out" / vid_id
+    out.mkdir(parents=True, exist_ok=True)
+    script = load(out / "script.json")
+    if not script or not script.get("lines"):
+        log(f"writing video {k + 1}")
+        script = writer.write(args.format, args.topic)
+        script["seed"] = k * 13 + day.toordinal() % 11
+        save(out / "script.json", script)
+    log(f"script: [{script['format']}] {script['title']} | {script['lines'][0]['say']}")
+    info = make.make(out, script)
+    bad, view = qa.gate(out, script, info["duration"])
+    save(out / "review.json", view)
+    log(f"viewer score {view['score']} (hook {view['hook']}, audio {view['audio']}); blockers: {bad or 'none'}")
+    m = meta(script); save(out / "meta.json", m)
+    entry = {"id": vid_id, "date": str(today()), "for_day": str(day), "slot": when.isoformat(), "title": m["title"], "format": script["format"],
+             "topic_id": script.get("topic_id"), "hook": script["lines"][0]["say"], "hook_type": script.get("hook_type"),
+             "sids": script.get("sids", []), "music_mood": script.get("music_mood"), "music": info.get("music"), "seconds": info["duration"],
+             "paintings": [L.get("art") for L in script["lines"] if L.get("art")], "critic": script.get("critic", {}).get("scores"),
+             "viewer_score": view["score"], "cost_usd": round(spent["usd"], 3)}
+    if args.dry_run:
+        log(f"DRY RUN: {out / 'video.mp4'}  gate: {'PASS' if not bad else bad}")
+        return entry
+    public = not bad and CFG["publish"]["mode"] == "auto"
+    if youtube.connected():
+        entry["youtube"] = youtube.upload(out / "video.mp4", m, public, publish_at=when if public else None)
+        log(f"YouTube {'SCHEDULED ' + when.isoformat() if public else 'PRIVATE'}: https://youtube.com/shorts/{entry['youtube']}")
+    entry["status"] = "scheduled" if public else "private"
+    with open(HISTORY, "a", encoding="utf8") as f: f.write(json.dumps(entry, ensure_ascii=False) + "\n")
+    if bad: raise Hold(f"video {vid_id} uploaded as PRIVATE for review:\n- " + "\n- ".join(bad))
+    return entry
+
+
+def main():
+    a = argparse.ArgumentParser()
+    a.add_argument("--dry-run", action="store_true"); a.add_argument("--scheduled", action="store_true")
+    a.add_argument("--count", type=int); a.add_argument("--format"); a.add_argument("--topic")
+    args = a.parse_args()
+    (STATE / "last_error.md").unlink(missing_ok=True)
+    if (ROOT / "PAUSE").exists(): return log("PAUSE file present: nothing done")
+    day = today()
+    slots = slots_for(day)
+    done = len(made_for(day))
+    todo = list(enumerate(slots))[done:][: args.count or len(slots)]
+    if not todo: return log("today's videos are already made")
+    if not args.dry_run and youtube.connected():
+        cid, name = youtube.my_channel()
+        want = os.environ.get("YT_CHANNEL_ID")
+        if not cid or (want and want != cid): sys.exit(f"Signed in to the wrong YouTube channel ({name}); expected {want}")
+    try: learn.update()
+    except Exception as e: log(f"learning skipped: {str(e)[:200]}")
+    errors = []
+    for k, when in todo:
+        if day_spent() > day_cap() - .6: errors.append(f"budget: stopped before video {k + 1} (${day_spent():.2f} spent today)"); break
+        spent["usd"] = 0.0
+        try: one(args, day, k, when)
+        except Hold as e: errors.append(str(e)); log(f"HELD: {e}")
+        except Exception as e: errors.append(f"video {k + 1} failed: {type(e).__name__}: {str(e)[:500]}"); traceback.print_exc()
+    if errors:
+        (STATE / "last_error.md").write_text("**Some of today's videos need attention.**\n\n- " + "\n- ".join(errors) + "\n", encoding="utf8")
+        sys.exit(2)
+
+
+if __name__ == "__main__": main()

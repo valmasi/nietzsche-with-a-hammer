@@ -1,0 +1,773 @@
+{
+ "GD-Sprueche-8": {
+  "german": "Aus der Kriegsschule des Lebens. — Was mich nicht umbringt, macht mich stärker.",
+  "english": "From life's school of war. — What does not kill me makes me stronger.",
+  "cite": "Twilight of the Idols (1888), Maxims and Arrows §8",
+  "short": "What does not kill me makes me stronger.",
+  "themes": [
+   "resilience",
+   "suffering",
+   "strength",
+   "overcoming",
+   "adversity"
+  ],
+  "context": "Appearing among the opening collection of aphorisms in 'Maxims and Arrows', this dictum reflects Nietzsche's view that enduring severe trial and resistance breeds psychological and spiritual fortitude.",
+  "translation_notes": "'Kriegsschule' literally means 'military academy' or 'school of war', while 'umbringt' is the standard, blunt German verb for 'kills' or 'destroys'.",
+  "sid": "GD-Sprueche-8",
+  "book": "Twilight of the Idols",
+  "year": 1888,
+  "verified": 1.0
+ },
+ "GD-Sprueche-12": {
+  "german": "Hat man sein warum ? des Lebens, so verträgt man sich fast mit jedem wie ? — Der Mensch strebt nicht nach Glück; nur der Engländer thut das.",
+  "english": "If you have your why of life, you can endure almost any how. — Man does not strive for happiness; only the Englishman does that.",
+  "cite": "Twilight of the Idols (1888), Maxims and Arrows §12",
+  "short": "If you have your why of life, you can endure almost any how.",
+  "themes": [
+   "purpose",
+   "meaning",
+   "suffering",
+   "utilitarianism",
+   "happiness",
+   "resilience"
+  ],
+  "context": "Located among the opening aphorisms of Twilight of the Idols, this maxim skewers British utilitarianism by asserting that human beings demand overarching purpose rather than mere pleasure or comfort.",
+  "translation_notes": "Nietzsche uses the substantivized interrogatives 'warum ?' and 'wie ?' with original spaced punctuation; 'sich vertragen mit' means to tolerate, get along with, or bear, translated here as 'endure'.",
+  "sid": "GD-Sprueche-12",
+  "book": "Twilight of the Idols",
+  "year": 1888,
+  "verified": 1.0
+ },
+ "GD-Sprueche-33": {
+  "german": "Wie wenig gehört zum Glücke! Der Ton eines Dudelsacks. — Ohne Musik wäre das Leben ein Irrthum.",
+  "english": "How little is required for happiness! The sound of a bagpipe. — Without music, life would be a mistake.",
+  "cite": "Twilight of the Idols (1888), Maxims and Arrows §33",
+  "short": "Without music, life would be a mistake.",
+  "themes": [
+   "music",
+   "happiness",
+   "art",
+   "aesthetics",
+   "existence"
+  ],
+  "context": "Appearing in the opening collection of aphorisms, this remark underscores Nietzsche's enduring conviction that aesthetic experience—specifically music—provides an indispensable justification for existence.",
+  "translation_notes": "'Irrthum' (the archaic 19th-century spelling of 'Irrtum') can mean 'error', 'delusion', or 'mistake'; 'mistake' was chosen because it retains the sharp, colloquial punch of the German aphorism.",
+  "sid": "GD-Sprueche-33",
+  "book": "Twilight of the Idols",
+  "year": 1888,
+  "verified": 1.0
+ },
+ "GD-Sprueche-34": {
+  "german": "Das Sitzfleisch ist gerade die Sünde wider den heiligen Geist. Nur die ergangenen Gedanken haben Werth.",
+  "english": "A sedentary life is the real sin against the Holy Spirit. Only thoughts arrived at by walking have value.",
+  "cite": "Twilight of the Idols (1888), Maxims and Arrows §34",
+  "short": "Only thoughts arrived at by walking have value.",
+  "themes": [
+   "walking",
+   "thought",
+   "body",
+   "creativity",
+   "intellect"
+  ],
+  "context": "In the opening aphorisms of the book, Nietzsche rejects Gustave Flaubert's claim that writing requires sitting down, asserting that vibrant thinking demands physical movement and fresh air.",
+  "translation_notes": "German 'Sitzfleisch' literally denotes 'sitting flesh' (sedentariness or chair-bound endurance); 'ergangenen' comes from 'ergehen' in the sense of walking to attain or generate something, contrasting desk-bound scholasticism with dynamic, embodied thinking.",
+  "sid": "GD-Sprueche-34",
+  "book": "Twilight of the Idols",
+  "year": 1888,
+  "verified": 1.0
+ },
+ "GD-Sprueche-26": {
+  "german": "Ich misstraue allen Systematikern und gehe ihnen aus dem Weg. Der Wille zum System ist ein Mangel an Rechtschaffenheit.",
+  "english": "I distrust all systematizers and stay out of their way. The will to a system is a lack of integrity.",
+  "cite": "Twilight of the Idols (1888), Maxims and Arrows §26",
+  "short": "The will to a system is a lack of integrity.",
+  "themes": [
+   "philosophy",
+   "systems",
+   "dogmatism",
+   "honesty",
+   "integrity",
+   "truth"
+  ],
+  "context": "In this opening maxim, Nietzsche attacks philosophers like Kant and Hegel whose impulse to build all-encompassing systems forces dynamic reality into rigid, dishonest mental cages.",
+  "translation_notes": "'Rechtschaffenheit' carries nuances of uprightness, rectitude, and probity; translating it as 'integrity' captures Nietzsche's demand for intellectual honesty over philosophical tidiness.",
+  "sid": "GD-Sprueche-26",
+  "book": "Twilight of the Idols",
+  "year": 1888,
+  "verified": 1.0
+ },
+ "JGB-146": {
+  "german": "Wer mit Ungeheuern kämpft, mag zusehn, dass er nicht dabei zum Ungeheuer wird. Und wenn du lange in einen Abgrund blickst, blickt der Abgrund auch in dich hinein.",
+  "english": "Whoever battles with monsters should take care that he does not thereby become a monster. And when you gaze long into an abyss, the abyss also gazes right into you.",
+  "cite": "Beyond Good and Evil (1886), Epigrams and Interludes §146",
+  "short": "When you gaze long into an abyss, the abyss also gazes right into you.",
+  "themes": [
+   "abyss",
+   "conflict",
+   "corruption",
+   "morality",
+   "psychology",
+   "self-preservation"
+  ],
+  "context": "Located in Part IV ('Epigrams and Interludes'), this famous aphorism warns that obsessively confronting moral or existential darkness risks letting that darkness reshape and hollow out one's own character.",
+  "translation_notes": "The modal phrase 'mag zusehn' carries the sense of a stern advisory caution ('should take care' or 'ought to watch out'). The directional particle 'hinein' in 'hineinblickt' literally means 'gazing inside / into the depths of', emphasizing penetration into one's inner being rather than merely looking back.",
+  "sid": "JGB-146",
+  "book": "Beyond Good and Evil",
+  "year": 1886,
+  "verified": 1.0
+ },
+ "JGB-156": {
+  "german": "Der Irrsinn ist bei Einzelnen etwas Seltenes, — aber bei Gruppen, Parteien, Völkern, Zeiten die Regel.",
+  "english": "Madness is something rare in individuals—but in groups, parties, nations, and epochs, it is the rule.",
+  "cite": "Beyond Good and Evil (1886), Epigrams and Interludes §156",
+  "short": "Madness is rare in individuals, but in groups it is the rule.",
+  "themes": [
+   "madness",
+   "herd mentality",
+   "conformity",
+   "individualism",
+   "politics",
+   "psychology"
+  ],
+  "context": "Located in Chapter IV ('Epigrams and Interludes'), this aphorism reflects Nietzsche's critique of mass psychology and the pervasive irrationality that emerges when individuals dissolve into collective identities.",
+  "translation_notes": "'Irrsinn' corresponds closely to 'madness' or 'insanity', while 'Zeiten' literally means 'times', which is best conveyed in English as 'epochs' or 'ages' to maintain the escalating scope of human collectives.",
+  "sid": "JGB-156",
+  "book": "Beyond Good and Evil",
+  "year": 1886,
+  "verified": 1.0
+ },
+ "JGB-153": {
+  "german": "Was aus Liebe gethan wird, geschieht immer jenseits von Gut und Böse.",
+  "english": "Whatever is done out of love always takes place beyond good and evil.",
+  "cite": "Beyond Good and Evil (1886), Aphorisms and Interludes §153",
+  "short": "Whatever is done out of love always takes place beyond good and evil.",
+  "themes": [
+   "love",
+   "morality",
+   "beyond good and evil",
+   "ethics",
+   "action"
+  ],
+  "context": "Appearing as an isolated maxim in the fourth chapter ('Aphorisms and Interludes'), this line asserts that acts genuinely driven by love transcend conventional moral categories.",
+  "translation_notes": "'Gethan' is the archaic 19th-century spelling of 'getan' (done). 'Geschieht' indicates happening or taking place, emphasizing that love fundamentally bypasses the dualistic framework of standard moral judgments.",
+  "sid": "JGB-153",
+  "book": "Beyond Good and Evil",
+  "year": 1886,
+  "verified": 1.0
+ },
+ "JGB-183": {
+  "german": "„Nicht dass du mich belogst, sondern dass ich dir nicht mehr glaube, hat mich erschüttert.“",
+  "english": "Not that you lied to me, but that I no longer believe you, has shaken me.",
+  "cite": "Beyond Good and Evil (1886), Chapter IV: Epigrams and Interludes §183",
+  "short": "Not that you lied to me, but that I no longer believe you",
+  "themes": [
+   "trust",
+   "lies",
+   "deception",
+   "psychology",
+   "relationships",
+   "truth"
+  ],
+  "context": "Standing alone as a sharp psychological insight in the chapter 'Epigrams and Interludes', this aphorism observes that the true devastation of deceit lies not in the act of deception itself, but in the permanent collapse of faith in the other person.",
+  "translation_notes": "'Erschüttert' literally means shaken, jolted, or traumatized to one's foundations; rendering it as 'has shaken me' conveys the profound, visceral collapse of trust without unnecessarily embellishing Nietzsche's concise formulation.",
+  "sid": "JGB-183",
+  "book": "Beyond Good and Evil",
+  "year": 1886,
+  "verified": 1.0
+ },
+ "JGB-68": {
+  "german": "„Das habe ich gethan“ sagt mein Gedächtniss. Das kann ich nicht gethan haben — sagt mein Stolz und bleibt unerbittlich. Endlich — giebt das Gedächtniss nach.",
+  "english": "“I have done that,” says my memory. “I cannot have done that” — says my pride, and remains inexorable. Eventually — memory gives way.",
+  "cite": "Beyond Good and Evil (1886), Part IV: Epigrams and Interludes §68",
+  "short": "“I cannot have done that” — says my pride. Eventually — memory gives way.",
+  "themes": [
+   "psychology",
+   "memory",
+   "pride",
+   "self-deception",
+   "ego",
+   "human nature"
+  ],
+  "context": "Placed among the aphorisms of Part IV, this insight anticipates modern psychoanalysis by showing how self-esteem rewrites personal history to protect the ego from shame.",
+  "translation_notes": "The adjective 'unerbittlich' carries connotations of inexorable or relentlessly unyielding, while 'giebt nach' (modern 'gibt nach') conveys yielding under relentless pressure.",
+  "sid": "JGB-68",
+  "book": "Beyond Good and Evil",
+  "year": 1886,
+  "verified": 1.0
+ },
+ "JGB-108": {
+  "german": "Es giebt gar keine moralischen Phänomene, sondern nur eine moralische Ausdeutung von Phänomenen.....",
+  "english": "There are no moral phenomena at all, but only a moral interpretation of phenomena.....",
+  "cite": "Beyond Good and Evil (1886), Part IV: Epigrams and Interludes §108",
+  "short": "There are no moral phenomena at all, only a moral interpretation of phenomena.",
+  "themes": [
+   "morality",
+   "perspectivism",
+   "interpretation",
+   "epistemology",
+   "ethics",
+   "truth"
+  ],
+  "context": "Placed within the aphoristic fourth chapter, this foundational maxim summarizes Nietzsche's perspectival critique of ethics by asserting that actions and events lack objective moral qualities until humans impose evaluative interpretations onto them.",
+  "translation_notes": "'Ausdeutung' conveys an active interpretation, exegesis, or reading-into, underscoring that moral significance is artificially projected onto inherently neutral natural events rather than discovered within them.",
+  "sid": "JGB-108",
+  "book": "Beyond Good and Evil",
+  "year": 1886,
+  "verified": 1.0
+ },
+ "JGB-157": {
+  "german": "Der Gedanke an den Selbstmord ist ein starkes Trostmittel: mit ihm kommt man gut über manche böse Nacht hinweg.",
+  "english": "The thought of suicide is a potent consolation: with it, one gets safely through many a bitter night.",
+  "cite": "Beyond Good and Evil (1886), Part IV: Epigrams and Interludes §157",
+  "short": "The thought of suicide is a potent consolation",
+  "themes": [
+   "suicide",
+   "suffering",
+   "psychology",
+   "solace",
+   "endurance",
+   "resilience"
+  ],
+  "context": "Appearing in the aphoristic fourth part of Beyond Good and Evil, this psychological insight notes that having the ultimate option to end one's life can paradoxically grant the mental strength needed to endure profound despair.",
+  "translation_notes": "'Trostmittel' compounds 'Trost' (solace/consolation) and 'Mittel' (means/remedy), rendered here as 'potent consolation' to maintain the punch without duplicating Kaufmann's exact phrasing; 'böse' spans evil, malicious, or wretched, translated naturally as 'bitter.'",
+  "sid": "JGB-157",
+  "book": "Beyond Good and Evil",
+  "year": 1886,
+  "verified": 1.0
+ },
+ "JGB-221": {
+  "german": "Jede unegoistische Moral, welche sich unbedingt nimmt und an Jedermann wendet, sündigt nicht nur gegen den Geschmack: sie ist eine Aufreizung zu Unterlassungs-Sünden, eine Verführung mehr unter der Maske der Menschenfreundlichkeit — und gerade eine Verführung und Schädigung der Höheren, Seltneren, Bevorrechteten. Man muss die Moralen zwingen, sich zu allererst vor der Rangordnung zu beugen, man muss ihnen ihre Anmaassung in’s Gewissen schieben, — bis sie endlich mit einander darüber in’s Klare kommen, das es unmoralisch ist zu sagen: „was dem Einen recht ist, ist dem Andern billig“.",
+  "english": "Every unegoistic morality that takes itself as unconditional and addresses itself to everyone sins not only against taste: it is an incitement to sins of omission, one more seduction masked as philanthropy — and precisely a seduction and injury to the higher, rarer, privileged ones. Moralities must be forced first and foremost to bow before order of rank; their presumption must be driven home to their conscience — until they finally realize together that it is immoral to say: 'what is fair for one is fair for another.'",
+  "cite": "Beyond Good and Evil (1886), Part Seven: Our Virtues §221",
+  "short": "Moralities must be forced first and foremost to bow before order of rank.",
+  "themes": [
+   "morality",
+   "order of rank",
+   "egalitarianism",
+   "virtue",
+   "philanthropy",
+   "nobility"
+  ],
+  "context": "In Part Seven ('Our Virtues') of Beyond Good and Evil, Nietzsche attacks universalist, egalitarian moralities that demand the same selfless duties from everyone, arguing instead that higher individuals require a distinct ethos appropriate to their exceptional nature and responsibilities.",
+  "translation_notes": "The German proverb 'was dem Einen recht ist, ist dem Andern billig' (literally: what is right for one is fair/reasonable to the other, akin to 'what's sauce for the goose is sauce for the gander') is translated here as 'what is fair for one is fair for another' to highlight the universalist leveling that Nietzsche condemns. 'Rangordnung' is translated as 'order of rank', maintaining Nietzsche's core aristocratic concept.",
+  "sid": "JGB-221",
+  "book": "Beyond Good and Evil",
+  "year": 1886,
+  "verified": 1.0
+ },
+ "JGB-40": {
+  "german": "Alles, was tief ist, liebt die Maske; die allertiefsten Dinge haben sogar einen Hass auf Bild und Gleichniss.",
+  "english": "Everything that is profound loves a mask; the very deepest things even harbor a hatred toward image and likeness.",
+  "cite": "Beyond Good and Evil (1886), Part II: The Free Spirit, §40",
+  "short": "Everything that is profound loves a mask.",
+  "themes": [
+   "masks",
+   "depth",
+   "concealment",
+   "psychology",
+   "free spirit",
+   "truth"
+  ],
+  "context": "In Part Two of Beyond Good and Evil, Nietzsche argues that truly deep minds instinctively disguise their most vulnerable sentiments to protect their inner life from vulgar scrutiny.",
+  "translation_notes": "Gleichniss (archaic spelling of Gleichnis) can mean allegory, simile, parable, or likeness; 'likeness' pairs naturally with Bild (image), reflecting Nietzsche's insistence that profound reality resents being fixed into direct symbolic representations.",
+  "sid": "JGB-40",
+  "book": "Beyond Good and Evil",
+  "year": 1886,
+  "verified": 1.0
+ },
+ "FW-125": {
+  "german": "Gott ist todt! Gott bleibt todt! Und wir haben ihn getödtet!",
+  "english": "God is dead! God remains dead! And we have killed him!",
+  "cite": "The Gay Science (1882), Book Three, §125",
+  "short": "God is dead! God remains dead! And we have killed him!",
+  "themes": [
+   "death of god",
+   "nihilism",
+   "modernity",
+   "secularism",
+   "religion",
+   "existentialism"
+  ],
+  "context": "In Book Three of The Gay Science, Nietzsche introduces a lantern-bearing madman to announce to complacent marketplace atheists the monumental, uncomprehended collapse of the Christian-moral foundation of Western civilisation.",
+  "translation_notes": "The original 1880s text retains the archaic spelling 'todt' and 'getödtet' (modern German 'tot' and 'getötet'); rendering them straightforwardly as 'dead' and 'killed' preserves the staccato, horrifying clarity of the proclamation.",
+  "sid": "FW-125",
+  "book": "The Gay Science",
+  "year": 1882,
+  "verified": 1.0
+ },
+ "FW-108": {
+  "german": "Gott ist todt: aber so wie die Art der Menschen ist, wird es vielleicht noch Jahrtausende lang Höhlen geben, in denen man seinen Schatten zeigt. — Und wir — wir müssen auch noch seinen Schatten besiegen!",
+  "english": "God is dead: but given the nature of humanity, there will perhaps for millennia still be caves where his shadow is shown. — And we — we must conquer his shadow too!",
+  "cite": "The Gay Science (1882), Book Three, §108",
+  "short": "God is dead, and we must conquer his shadow too!",
+  "themes": [
+   "death of god",
+   "nihilism",
+   "secularism",
+   "culture",
+   "morality"
+  ],
+  "context": "This section opens Book Three of The Gay Science with the very first mention of the death of God, warning that religious habits of mind and lingering metaphysical assumptions will persist long after belief in the divine has waned.",
+  "translation_notes": "The phrase 'Art der Menschen' can mean 'the nature of human beings' or 'human ways'; 'besiegen' ('to defeat', 'overcome', 'conquer') is kept forceful to preserve the martial theme announced in the section's title, 'New Struggles' (Neue Kämpfe).",
+  "sid": "FW-108",
+  "book": "The Gay Science",
+  "year": 1882,
+  "verified": 1.0
+ },
+ "FW-341": {
+  "german": "Wie, wenn dir eines Tages oder Nachts, ein Dämon in deine einsamste Einsamkeit nachschliche und dir sagte: „Dieses Leben, wie du es jetzt lebst und gelebt hast, wirst du noch einmal und noch unzählige Male leben müssen …“ — Würdest du dich nicht niederwerfen und mit den Zähnen knirschen und den Dämon verfluchen, der so redete? Oder hast du einmal einen ungeheuren Augenblick erlebt, wo du ihm antworten würdest: „du bist ein Gott und nie hörte ich Göttlicheres!“",
+  "english": "What if, one day or night, a demon were to slip into your loneliest loneliness and say to you: “This life, as you now live it and have lived it, you will have to live once more and innumerable times more…” — Would you not throw yourself down and gnash your teeth and curse the demon who spoke thus? Or have you once experienced a tremendous moment when you would answer him: “You are a god, and never have I heard anything more divine!”",
+  "cite": "The Gay Science (1882), Book IV, §341",
+  "short": "You are a god, and never have I heard anything more divine!",
+  "themes": [
+   "eternal recurrence",
+   "amor fati",
+   "affirmation",
+   "existentialism",
+   "solitude"
+  ],
+  "context": "Serving as the penultimate aphorism of the original 1882 edition, this section first introduces Nietzsche's concept of the eternal recurrence as an ultimate existential thought experiment to test whether one can wholly affirm life.",
+  "translation_notes": "The phrase 'einsamste Einsamkeit' is translated literally as 'loneliest loneliness' to preserve Nietzsche's stark repetition, while 'ungeheuren Augenblick' is rendered as 'tremendous moment' to capture both its overwhelming magnitude and its terrifying intensity.",
+  "sid": "FW-341",
+  "book": "The Gay Science",
+  "year": 1882,
+  "verified": 1.0
+ },
+ "FW-276": {
+  "german": "Ich will immer mehr lernen, das Nothwendige an den Dingen als das Schöne sehen: — so werde ich Einer von Denen sein, welche die Dinge schön machen. Amor fati: das sei von nun an meine Liebe! … Und, Alles in Allem und Grossen: ich will irgendwann einmal nur noch ein Ja-sagender sein!",
+  "english": "I want to learn more and more to see what is necessary in things as what is beautiful: so shall I be one of those who make things beautiful. Amor fati: let that be my love from now on! … And, all in all and on a grand scale: at some point I want to be nothing but a Yes-sayer!",
+  "cite": "The Gay Science (1882), Book IV, §276",
+  "short": "Amor fati: let that be my love from now on!",
+  "themes": [
+   "amor fati",
+   "affirmation",
+   "fate",
+   "necessity",
+   "beauty",
+   "life-affirmation"
+  ],
+  "context": "Opening Book IV as a New Year's resolution, Nietzsche presents his ideal of amor fati—the ultimate philosophical affirmation that embraces fate and necessity aesthetically rather than through moral condemnation.",
+  "translation_notes": "'Ja-sagender' is translated as 'Yes-sayer' to retain Nietzsche's distinctively active, affirmative terminology, while 'das Nothwendige' is rendered as 'what is necessary' to convey ontological necessity rather than mere practical need.",
+  "sid": "FW-276",
+  "book": "The Gay Science",
+  "year": 1882,
+  "verified": 1.0
+ },
+ "FW-283": {
+  "german": "Denn, glaubt es mir! — das Geheimniss, um die grösste Fruchtbarkeit und den grössten Genuss vom Dasein einzuernten, heisst: gefährlich leben ! Baut eure Städte an den Vesuv! Schickt eure Schiffe in unerforschte Meere!",
+  "english": "For believe me! — the secret to harvesting the greatest fruitfulness and the greatest enjoyment from existence is: to live dangerously! Build your cities on Vesuvius! Send your ships into uncharted seas!",
+  "cite": "The Gay Science (1882), Book IV, §283",
+  "short": "The secret to harvesting the greatest fruitfulness from existence is: live dangerously!",
+  "themes": [
+   "danger",
+   "courage",
+   "knowledge",
+   "risk",
+   "vitality",
+   "philosophy of life"
+  ],
+  "context": "Opening Book IV ('Sanctus Januarius'), Nietzsche outlines the traits of 'preparatory human beings' who must reject comfortable bourgeois security and court risk to pursue genuine intellectual heroism.",
+  "translation_notes": "The agricultural verb 'einzuernten' evokes an active reaping or harvesting of life's bounty; 'an den Vesuv' translates naturally as 'on Vesuvius' (referencing the active volcano overlooking the Bay of Naples).",
+  "sid": "FW-283",
+  "book": "The Gay Science",
+  "year": 1882,
+  "verified": 1.0
+ },
+ "FW-270": {
+  "german": "Was sagt dein Gewissen? — „Du sollst der werden, der du bist.“",
+  "english": "What does your conscience say? — “You shall become who you are.”",
+  "cite": "The Gay Science (1882), Book III, §270",
+  "short": "You shall become who you are.",
+  "themes": [
+   "becoming",
+   "conscience",
+   "self-realization",
+   "identity",
+   "individuality",
+   "authenticity"
+  ],
+  "context": "At the close of Book III, Nietzsche reframes conscience away from traditional moral guilt into an affirmative imperative to realize one's singular potential, echoing the ancient poet Pindar.",
+  "translation_notes": "The phrase adapts Pindar's dictum (Pythian 2.72); 'der werden, der du bist' literally means 'become the one that you are', translated concisely here as 'become who you are'.",
+  "sid": "FW-270",
+  "book": "The Gay Science",
+  "year": 1882,
+  "verified": 1.0
+ },
+ "FW-290": {
+  "german": "Eins ist Noth. — Seinem Charakter „Stil geben“ — eine grosse und seltene Kunst! Sie übt Der, welcher Alles übersieht, was seine Natur an Kräften und Schwächen bietet, und es dann einem künstlerischen Plane einfügt, bis ein Jedes als Kunst und Vernunft erscheint und auch die Schwäche noch das Auge entzückt.",
+  "english": "One thing is needful. — To 'give style' to one's character — a great and rare art! It is practiced by anyone who surveys everything their nature offers in strengths and weaknesses, and then integrates it into an artistic plan until each part appears as art and reason, and even weakness still delights the eye.",
+  "cite": "The Gay Science (1882), Book IV, §290",
+  "short": "To 'give style' to one's character — a great and rare art!",
+  "themes": [
+   "style",
+   "character",
+   "aesthetics",
+   "self-fashioning",
+   "individuality",
+   "art"
+  ],
+  "context": "In Book IV of The Gay Science, Nietzsche proposes an aesthetic model of self-creation, urging individuals to actively shape their flaws and strengths into a coherent artistic whole rather than repress them.",
+  "translation_notes": "The opening formula 'Eins ist Noth' deliberately echoes the famous Lutheran Bible formulation of Luke 10:42 ('One thing is needful'). 'Einfügen' is rendered as 'integrates' to capture the architectural discipline of fitting raw psychological materials into an overarching artistic design.",
+  "sid": "FW-290",
+  "book": "The Gay Science",
+  "year": 1882,
+  "verified": 1.0
+ },
+ "EH-Klug-10": {
+  "german": "Meine Formel für die Grösse am Menschen ist amor fati : dass man Nichts anders haben will, vorwärts nicht, rückwärts nicht, in alle Ewigkeit nicht. Das Nothwendige nicht bloss ertragen, noch weniger verhehlen — aller Idealismus ist Verlogenheit vor dem Nothwendigen —, sondern es lieben …",
+  "english": "My formula for greatness in a human being is amor fati: wanting nothing to be different, not forwards, not backwards, not in all eternity. Not merely to endure what is necessary, still less to conceal it—all idealism is mendacity in the face of necessity—but to love it…",
+  "cite": "Ecce Homo (1888), Why I Am So Clever §10",
+  "short": "My formula for greatness in a human being is amor fati.",
+  "themes": [
+   "amor fati",
+   "fate",
+   "greatness",
+   "necessity",
+   "idealism",
+   "affirmation"
+  ],
+  "context": "At the conclusion of the chapter 'Why I Am So Clever' in his intellectual autobiography Ecce Homo, Nietzsche synthesizes his life's physical and spiritual discipline into the ultimate principle of radical life-affirmation.",
+  "translation_notes": "The Latin phrase 'amor fati' (love of fate) is preserved as Nietzsche used it; 'Verlogenheit' is translated as 'mendacity' to convey the deliberate, self-deceptive dishonesty Nietzsche attributes to philosophical and religious idealism.",
+  "sid": "EH-Klug-10",
+  "book": "Ecce Homo",
+  "year": 1888,
+  "verified": 1.0
+ },
+ "EH-Schicksal-1": {
+  "german": "Es wird sich einmal an meinen Namen die Erinnerung an etwas Ungeheures anknüpfen, — an eine Krisis, wie es keine auf Erden gab, an die tiefste Gewissens-Collision, an eine Entscheidung heraufbeschworen gegen Alles, was bis dahin geglaubt, gefordert, geheiligt worden war. Ich bin kein Mensch, ich bin Dynamit.",
+  "english": "One day the memory of something monstrous will be linked to my name—to a crisis such as the earth has never known, to the deepest collision of conscience, to a decision summoned against all that had until then been believed, demanded, held sacred. I am not a human being, I am dynamite.",
+  "cite": "Ecce Homo (1888), Why I Am a Destiny §1",
+  "short": "I am not a human being, I am dynamite.",
+  "themes": [
+   "destiny",
+   "morality",
+   "crisis",
+   "revaluation of values",
+   "truth"
+  ],
+  "context": "In the opening paragraph of the final chapter of his intellectual autobiography, Nietzsche presents his confrontation with millennia of moral tradition as an epoch-shattering explosive event rather than a detached philosophical inquiry.",
+  "translation_notes": "The German 'Ungeheures' suggests both immense scale and something monstrous or uncanny, while 'Mensch' is rendered as 'human being' to preserve the ontological contrast rather than merely gendered phrasing, leading into the explosive metaphor of 'Dynamit'.",
+  "sid": "EH-Schicksal-1",
+  "book": "Ecce Homo",
+  "year": 1888,
+  "verified": 1.0
+ },
+ "EH-Vorwort-4": {
+  "german": "Man vergilt einem Lehrer schlecht, wenn man immer nur der Schüler bleibt. Und warum wollt ihr nicht an meinem Kranze rupfen?",
+  "english": "One repays a teacher badly if one always remains nothing but a student. And why do you not want to pluck at my wreath?",
+  "cite": "Ecce Homo (1888), Preface §4",
+  "short": "One repays a teacher badly if one always remains nothing but a student.",
+  "themes": [
+   "education",
+   "discipleship",
+   "independence",
+   "zarathustra",
+   "thinking",
+   "teachers"
+  ],
+  "context": "In the Preface to Ecce Homo, Nietzsche quotes Zarathustra's farewell speech to his disciples to show that unlike religious founders or dogmatists, he demands intellectual independence and resistance from those who follow him.",
+  "translation_notes": "'Schüler' is translated as 'student' (or pupil), and 'rupfen' conveys tearing, plucking, or pulling apart pieces of a victor's or poet's wreath ('Kranz') in critique or challenge.",
+  "sid": "EH-Vorwort-4",
+  "book": "Ecce Homo",
+  "year": 1888,
+  "verified": 1.0
+ },
+ "Za-I-Vorrede-3": {
+  "german": "Ich lehre euch den Übermenschen. Der Mensch ist Etwas, das überwunden werden soll. Was habt ihr gethan, ihn zu überwinden?",
+  "english": "I teach you the overman. Man is something that must be overcome. What have you done to overcome him?",
+  "cite": "Thus Spoke Zarathustra (1883), Prologue §3",
+  "short": "Man is something that must be overcome.",
+  "themes": [
+   "overman",
+   "self-overcoming",
+   "evolution",
+   "human nature",
+   "zarathustra"
+  ],
+  "context": "Upon descending his mountain solitude into the crowded marketplace, Zarathustra delivers his opening address to humanity, presenting the Overman as the goal that justifies and surpasses human existence.",
+  "translation_notes": "'Übermensch' is translated as 'overman' rather than 'superman' to avoid comic-book baggage and emphasize self-transcendence, while 'soll' conveys a teleological imperative ('is to be' or 'must be').",
+  "sid": "Za-I-Vorrede-3",
+  "book": "Thus Spoke Zarathustra",
+  "year": 1883,
+  "verified": 1.0
+ },
+ "Za-I-Vorrede-4": {
+  "german": "Der Mensch ist ein Seil, geknüpft zwischen Thier und Übermensch, — ein Seil über einem Abgrunde. Ein gefährliches Hinüber, ein gefährliches Auf-dem-Wege, ein gefährliches Zurückblicken, ein gefährliches Schaudern und Stehenbleiben. Was gross ist am Menschen, das ist, dass er eine Brücke und kein Zweck ist: was geliebt werden kann am Menschen, das ist, dass er ein Übergang und ein Untergang ist.",
+  "english": "Man is a rope, tied between beast and Overman—a rope over an abyss. A dangerous crossing over, a dangerous being-on-the-way, a dangerous glancing back, a dangerous shuddering and standing still. What is great in man is that he is a bridge and not an end: what can be loved in man is that he is a crossing over and an undoing.",
+  "cite": "Thus Spoke Zarathustra (1883), Prologue §4",
+  "short": "Man is a rope, tied between beast and Overman—a rope over an abyss.",
+  "themes": [
+   "overman",
+   "humanity",
+   "bridge",
+   "becoming",
+   "abyss",
+   "transformation"
+  ],
+  "context": "In the town marketplace during the opening prologue, Zarathustra proclaims to the crowd that humanity is not a finished destination, but an unstable transitional bridge toward the Overman.",
+  "translation_notes": "Übermensch is rendered as 'Overman' rather than 'Superman' to maintain Nietzsche's theme of overcoming. 'Zweck' is translated as 'end' in the philosophical sense of a final goal, while the wordplay between 'Übergang' and 'Untergang' is preserved by matching their movement-based imagery ('crossing over' and 'undoing' / going under).",
+  "sid": "Za-I-Vorrede-4",
+  "book": "Thus Spoke Zarathustra",
+  "year": 1883,
+  "verified": 1.0
+ },
+ "Za-I-Vorrede-5": {
+  "german": "Ich sage euch: man muss noch Chaos in sich haben, um einen tanzenden Stern gebären zu können. Ich sage euch: ihr habt noch Chaos in euch.",
+  "english": "I say to you: one must still have chaos within oneself to be able to give birth to a dancing star. I say to you: you still have chaos within you.",
+  "cite": "Thus Spoke Zarathustra (1883), Prologue §5",
+  "short": "One must still have chaos within oneself to give birth to a dancing star.",
+  "themes": [
+   "chaos",
+   "creativity",
+   "self-overcoming",
+   "the last man",
+   "greatness",
+   "art",
+   "individuality"
+  ],
+  "context": "Zarathustra warns the marketplace crowd against devolving into complacent, comfort-seeking 'last men' and urges them to harness their inner turmoil to create greatness before that creative vitality is lost.",
+  "translation_notes": "'gebären' literally means to give birth or bring forth; rendered simply as 'give birth' to preserve the organic, creative imagery of generating brilliance from raw inner disorder.",
+  "sid": "Za-I-Vorrede-5",
+  "book": "Thus Spoke Zarathustra",
+  "year": 1883,
+  "verified": 1.0
+ },
+ "Za-I-Lesen": {
+  "german": "Von allem Geschriebenen liebe ich nur Das, was Einer mit seinem Blute schreibt. … Ich würde nur an einen Gott glauben, der zu tanzen verstünde.",
+  "english": "Of all that is written, I love only what someone writes with his blood. … I would believe only in a god who knew how to dance.",
+  "cite": "Thus Spoke Zarathustra (1883), Part I, On Reading and Writing",
+  "short": "I would believe only in a god who knew how to dance.",
+  "themes": [
+   "writing",
+   "authenticity",
+   "dance",
+   "laughter",
+   "spirituality",
+   "creativity"
+  ],
+  "context": "In this early discourse from Part I, Zarathustra attacks frivolous, bloodless scholarship and solemn religiosity, praising instead visceral sincerity, lightness, and overcoming the spirit of gravity.",
+  "translation_notes": "The subjunctive 'verstünde' (from verstehen) implies an unreal condition ('knew how to' or 'understood how to dance') rather than mere capability, while 'Das, was Einer mit seinem Blute schreibt' uses the impersonal pronoun 'Einer' ('someone' or 'a person') with capitalized 'Das' for emphasis.",
+  "sid": "Za-I-Lesen",
+  "book": "Thus Spoke Zarathustra",
+  "year": 1883,
+  "verified": 1.0
+ },
+ "Za-I-Freund": {
+  "german": "In seinem Freunde soll man seinen besten Feind haben. Du sollst ihm am nächsten mit dem Herzen sein, wenn du ihm widerstrebst.",
+  "english": "In one's friend one should have one's best enemy. You ought to be closest to him with your heart when you resist him.",
+  "cite": "Thus Spoke Zarathustra (1883), Part I, On the Friend",
+  "short": "In one's friend one should have one's best enemy.",
+  "themes": [
+   "friendship",
+   "conflict",
+   "agon",
+   "honesty",
+   "self-overcoming",
+   "growth"
+  ],
+  "context": "Delivered as one of Zarathustra's early speeches to his followers in Part I, this passage redefines friendship not as passive comfort or flattery, but as an agonistic partnership where mutual challenge fosters greatness.",
+  "translation_notes": "\"widerstrebst\" combines opposing, defying, and resisting; translating it directly as 'resist' preserves the physical and spiritual tension of the German without overcomplicating the sentence.",
+  "sid": "Za-I-Freund",
+  "book": "Thus Spoke Zarathustra",
+  "year": 1883,
+  "verified": 1.0
+ },
+ "Za-I-Fliegen": {
+  "german": "Fliehe, mein Freund, in deine Einsamkeit: ich sehe dich von giftigen Fliegen zerstochen. Fliehe dorthin, wo rauhe, starke Luft weht!",
+  "english": "Flee, my friend, into your solitude: I see you stung all over by poisonous flies. Flee to where a rough, strong air blows!",
+  "cite": "Thus Spoke Zarathustra (1883), Part I, On the Flies of the Marketplace",
+  "short": "Flee, my friend, into your solitude.",
+  "themes": [
+   "solitude",
+   "crowds",
+   "mediocrity",
+   "independence",
+   "creativity",
+   "envy"
+  ],
+  "context": "Addressing his disciples in Part I, Zarathustra warns creative thinkers to retreat from the noisy marketplace, where petty people, sensationalist actors, and buzzing envy slowly poison noble spirits.",
+  "translation_notes": "The participle 'zerstochen' conveys being punctured or stung all over by swarming insects; 'rauhe, starke Luft' refers literally to 'rough, strong air,' evoking the bracing, rugged atmosphere of alpine heights far above the suffocating social rabble.",
+  "sid": "Za-I-Fliegen",
+  "book": "Thus Spoke Zarathustra",
+  "year": 1883,
+  "verified": 1.0
+ },
+ "Za-III-Gesicht-1": {
+  "german": "Muth aber ist der beste Todtschläger, Muth, der angreift: der schlägt noch den Tod todt, denn er spricht: „War das das Leben? Wohlan! Noch Ein Mal!“",
+  "english": "Courage, however, is the best slayer, courage that attacks: it strikes even death dead, for it declares: \"Was that life? Well then! Once more!\"",
+  "cite": "Thus Spoke Zarathustra (1884), Part III, On the Vision and the Riddle §1",
+  "short": "Courage strikes even death dead: \"Was that life? Well then! Once more!\"",
+  "themes": [
+   "courage",
+   "eternal recurrence",
+   "death",
+   "affirmation",
+   "amor fati",
+   "overcoming"
+  ],
+  "context": "Aboard a ship, Zarathustra narrates his vision of climbing a rugged mountain path against the crippling Spirit of Gravity, introducing courage as the defiant force capable of welcoming the eternal return of existence.",
+  "translation_notes": "\"Todtschläger\" literally denotes a manslaughterer or bludgeon/blackjack, but Nietzsche uses it figuratively alongside the cognate verb in \"schlägt noch den Tod todt\" (strikes death dead); \"Wohlan!\" is an energetic, resolute interjection rendered here as \"Well then!\"",
+  "sid": "Za-III-Gesicht-1",
+  "book": "Thus Spoke Zarathustra",
+  "year": 1883,
+  "verified": 1.0
+ },
+ "M-573": {
+  "german": "Die Schlange, welche sich nicht häuten kann, geht zu Grunde. Ebenso die Geister, welche man verhindert, ihre Meinungen zu wechseln; sie hören auf, Geist zu sein.",
+  "english": "The snake that cannot shed its skin perishes. So too the minds that are prevented from changing their opinions; they cease to be mind.",
+  "cite": "Daybreak (1881), Book V, §573",
+  "short": "The snake that cannot shed its skin perishes; so too minds prevented from changing.",
+  "themes": [
+   "change",
+   "free spirit",
+   "growth",
+   "dogmatism",
+   "opinions",
+   "intellect"
+  ],
+  "context": "In the concluding book of Daybreak, Nietzsche uses biological shedding as an analogy to argue that genuine intellect requires regular abandonment and renewal of convictions.",
+  "translation_notes": "The noun 'Geist' encompasses both 'spirit' and 'mind'; 'mind' was chosen here to pair naturally with 'opinions' (Meinungen), while preserving the shift from plural 'Geister' (intellects/minds) to singular mass noun 'Geist' (intellect/vital mind).",
+  "sid": "M-573",
+  "book": "Daybreak",
+  "year": 1881,
+  "verified": 1.0
+ },
+ "MA-483": {
+  "german": "Ueberzeugungen sind gefährlichere Feinde der Wahrheit, als Lügen.",
+  "english": "Convictions are more dangerous enemies of truth than lies.",
+  "cite": "Human, All Too Human (1878), Section IX, Man Alone with Himself §483",
+  "short": "Convictions are more dangerous enemies of truth than lies.",
+  "themes": [
+   "truth",
+   "conviction",
+   "lies",
+   "dogmatism",
+   "skepticism",
+   "intellectual honesty"
+  ],
+  "context": "In the closing chapter of Human, All Too Human, Nietzsche highlights that unyielding intellectual certainty resists revision and halts inquiry far more effectively than deliberate untruths do.",
+  "translation_notes": "'Ueberzeugungen' retains its 19th-century spelling with 'Ue' and translates straightforwardly to 'convictions', denoting fixed, unexamined certitudes rather than mere opinions.",
+  "sid": "MA-483",
+  "book": "Human, All Too Human",
+  "year": 1878,
+  "verified": 1.0
+ },
+ "GM-I-10": {
+  "german": "Der Sklavenaufstand in der Moral beginnt damit, dass das Ressentiment selbst schöpferisch wird und Werthe gebiert: das Ressentiment solcher Wesen, denen die eigentliche Reaktion, die der That versagt ist, die sich nur durch eine imaginäre Rache schadlos halten. Während alle vornehme Moral aus einem triumphirenden Ja-sagen zu sich selber herauswächst, sagt die Sklaven-Moral von vornherein Nein zu einem „Ausserhalb“, zu einem „Anders“, zu einem „Nicht-selbst“: und dies Nein ist ihre schöpferische That.",
+  "english": "The slave revolt in morality begins when ressentiment itself turns creative and gives birth to values: the ressentiment of beings denied true reaction, that of deed, who compensate themselves only through an imaginary revenge. While all noble morality springs from a triumphant Yes-saying to itself, slave morality from the outset says No to an 'outside,' to an 'other,' to a 'not-self': and this No is its creative act.",
+  "cite": "On the Genealogy of Morals (1887), First Essay §10",
+  "short": "The slave revolt in morality begins when ressentiment itself turns creative.",
+  "themes": [
+   "master-slave morality",
+   "ressentiment",
+   "revenge",
+   "values",
+   "psychology"
+  ],
+  "context": "In the First Essay comparing noble and plebeian modes of evaluation, Nietzsche pinpoints the psychological root of Judeo-Christian ethics as a reactive inversion fueled by suppressed malice.",
+  "translation_notes": "Nietzsche deliberately preserves the French term 'Ressentiment' rather than standard German ('Groll' or 'Rachsucht') to designate a specific, festering psychic poison of the disenfranchised. 'Sich schadlos halten' literally means to indemnify or hold oneself harmless, translated here as 'compensate themselves' to capture the imaginary restitution sought through moral condemnation.",
+  "sid": "GM-I-10",
+  "book": "On the Genealogy of Morals",
+  "year": 1887,
+  "verified": 1.0
+ },
+ "GM-III-28": {
+  "german": "Und, um es noch zum Schluss zu sagen, was ich Anfangs sagte: lieber will noch der Mensch das Nichts wollen, als nicht wollen…",
+  "english": "And, to say once more at the conclusion what I said at the start: man would still rather will nothingness than not will…",
+  "cite": "On the Genealogy of Morals (1887), Third Essay §28",
+  "short": "man would still rather will nothingness than not will",
+  "themes": [
+   "nihilism",
+   "will",
+   "ascetic ideal",
+   "suffering",
+   "meaning"
+  ],
+  "context": "In the concluding lines of the book, Nietzsche explains that asceticism captured humanity because any meaning for suffering—even self-denial and annihilation—is preferred by the human drive over having no will at all.",
+  "translation_notes": "The wordplay between 'das Nichts wollen' (to will nothingness / non-being as an object) and 'nicht wollen' (not to will / the cessation of volition) is essential; 'will... noch' is translated as 'would still rather will' to convey the stubborn persistence of willing even in self-negation.",
+  "sid": "GM-III-28",
+  "book": "On the Genealogy of Morals",
+  "year": 1887,
+  "verified": 1.0
+ },
+ "AC-2": {
+  "german": "Was ist gut? — Alles, was das Gefühl der Macht, den Willen zur Macht, die Macht selbst im Menschen erhöht. Was ist schlecht? — Alles, was aus der Schwäche stammt. Was ist Glück? — Das Gefühl davon, dass die Macht wächst , dass ein Widerstand überwunden wird.",
+  "english": "What is good? — Everything that heightens the feeling of power, the will to power, power itself in man. What is bad? — Everything that stems from weakness. What is happiness? — The feeling that power is growing, that resistance is being overcome.",
+  "cite": "The Antichrist (1888), §2",
+  "short": "What is happiness? The feeling that power is growing, that resistance is being overcome.",
+  "themes": [
+   "will to power",
+   "happiness",
+   "morality",
+   "strength",
+   "power",
+   "revaluation of values"
+  ],
+  "context": "At the start of The Antichrist, Nietzsche sets out his foundational definitions for a radical revaluation of values, defining goodness, badness, and happiness purely in terms of power and overcoming resistance.",
+  "translation_notes": "Nietzsche uses 'schlecht' (bad) rather than 'böse' (evil), deliberately returning to the aristocratic noble mode of valuation he outlined in On the Genealogy of Morality, where 'bad' signifies weakness, impotence, or wretchedness rather than sin.",
+  "sid": "AC-2",
+  "book": "The Antichrist",
+  "year": 1888,
+  "verified": 1.0
+ },
+ "GT-5": {
+  "german": "Denn dies muss uns vor allem, zu unserer Erniedrigung und Erhöhung, deutlich sein, dass die ganze Kunstkomödie durchaus nicht für uns, etwa unsrer Besserung und Bildung wegen, aufgeführt wird, ja dass wir ebensowenig die eigentlichen Schöpfer jener Kunstwelt sind: wohl aber dürfen wir von uns selbst annehmen, dass wir für den wahren Schöpfer derselben schon Bilder und künstlerische Projectionen sind und in der Bedeutung von Kunstwerken unsre höchste Würde haben — denn nur als aesthetisches Phänomen ist das Dasein und die Welt ewig gerechtfertigt : — während freilich unser Bewusstsein über diese unsre Bedeutung kaum ein andres ist als es die auf Leinwand gemalten Krieger von der auf ihr dargestellten Schlacht haben.",
+  "english": "For this above all must be clear to us, to our humiliation and exaltation: that the entire comedy of art is by no means performed for us, say for the sake of our moral betterment and education, nor indeed are we the actual creators of that world of art; rather, we are entitled to assume of ourselves that we are already images and artistic projections for its true creator, and that our highest dignity lies in our significance as works of art—for only as an aesthetic phenomenon is existence and the world eternally justified:—even though our awareness of this significance of ours is scarcely any different from that which warriors painted on a canvas have of the battle depicted upon it.",
+  "cite": "The Birth of Tragedy (1872), §5",
+  "short": "Only as an aesthetic phenomenon is existence and the world eternally justified.",
+  "themes": [
+   "art",
+   "aesthetics",
+   "justification of existence",
+   "tragedy",
+   "metaphysics",
+   "illusion"
+  ],
+  "context": "In resolving the riddle of the lyric poet, Nietzsche rejects moralistic justifications of life, arguing that humanity and the world find eternal meaning solely as the aesthetic spectacle of a primal cosmic creator.",
+  "translation_notes": "'Besserung und Bildung' denotes moral improvement and cultural cultivation; 'Dasein' is rendered as 'existence'; and 'Kunstkomödie' ('comedy of art') reflects Nietzsche's dramatic view of the cosmos as a play enacted by and for the primordial artist.",
+  "sid": "GT-5",
+  "book": "The Birth of Tragedy",
+  "year": 1872,
+  "verified": 1.0
+ },
+ "M-Vorrede-5": {
+  "german": "Man ist nicht umsonst Philologe gewesen, man ist es vielleicht noch, das will sagen, ein Lehrer des langsamen Lesens: — endlich schreibt man auch langsam.",
+  "english": "One was not a philologist for nothing, one perhaps still is, which is to say: a teacher of slow reading: — in the end, one also writes slowly.",
+  "cite": "Daybreak (1881), Preface §5",
+  "short": "a teacher of slow reading: in the end, one also writes slowly",
+  "themes": [
+   "reading",
+   "writing",
+   "philology",
+   "slowness",
+   "style",
+   "patience"
+  ],
+  "context": "Added in the autumn of 1886 for the second edition of Daybreak, this closing passage of the preface appeals to readers to resist modern hurriedness and engage with his philosophical texts through the disciplined, delicate art of slow reading.",
+  "translation_notes": "The impersonal 'Man' was preserved as 'One' to retain Nietzsche's detached, aphoristic voice. 'Philologe' reflects both his academic training as a classical philologist and his broader definition of the craft as the slow, goldsmith-like art of interpreting words.",
+  "sid": "M-Vorrede-5",
+  "book": "Daybreak",
+  "year": 1881,
+  "verified": 1.0
+ },
+ "Za-I-Verwandlungen": {
+  "german": "Unschuld ist das Kind und Vergessen, ein Neubeginnen, ein Spiel, ein aus sich rollendes Rad, eine erste Bewegung, ein heiliges Ja-sagen. Ja, zum Spiele des Schaffens, meine Brüder, bedarf es eines heiligen Ja-sagens: seinen Willen will nun der Geist, seine Welt gewinnt sich der Weltverlorene.",
+  "english": "The child is innocence and forgetting, a new beginning, a game, a wheel rolling out of itself, a first movement, a sacred Yes-saying. Yes, for the game of creation, my brothers, a sacred Yes-saying is needed: the spirit now wills its own will, the one lost to the world wins his own world.",
+  "cite": "Thus Spoke Zarathustra (1883), Part I, On the Three Metamorphoses",
+  "short": "The child is innocence and forgetting, a new beginning, a sacred Yes-saying.",
+  "themes": [
+   "transformation",
+   "creativity",
+   "affirmation",
+   "freedom",
+   "innocence",
+   "will to power"
+  ],
+  "context": "This passage concludes Zarathustra's very first discourse in Part I, describing how the spirit, after enduring duty as a camel and fighting for freedom as a lion, culminates in the childlike state of spontaneous self-creation.",
+  "translation_notes": "'Ein heiliges Ja-sagen' is rendered as 'a sacred Yes-saying' rather than merely 'a sacred Yes' to preserve Nietzsche's nominalized verb emphasizing affirmation as an active, ongoing deed; 'ein aus sich rollendes Rad' literally denotes a wheel rolling out of itself, capturing spontaneous, unforced agency.",
+  "sid": "Za-I-Verwandlungen",
+  "book": "Thus Spoke Zarathustra",
+  "year": 1883,
+  "verified": 1.0
+ }
+}

@@ -1,0 +1,39 @@
+"""Script -> finished video: AI paintings, narration, timing, picture, sound. Every stage is saved, so a re-run only redoes what changed.
+python -m pipeline.make out/<folder>     (the folder holds script.json)"""
+import json, pathlib, sys
+from . import art, compose, sound, stage, voice
+from .core import *
+
+
+def make(out, script=None, workers=None):
+    out = pathlib.Path(out); out.mkdir(parents=True, exist_ok=True)
+    script = script or load(out / "script.json")
+    script = art.resolve(script, out)
+    save(out / "script.json", script)
+    lines = [L["say"].strip() for L in script["lines"]]
+    vo = load(out / "voice.json")
+    if not vo or vo.get("lines") != lines:
+        log("narration")
+        for p in out.glob("voice_raw*.wav"): p.unlink()
+        vo = voice.narrate(lines, out, [], voice=script.get("voice"))
+        vo["lines"] = lines
+        save(out / "voice.json", vo)
+    voice._model.clear()
+    spec, cues, climax, spans = compose.build(script, vo)
+    save(out / "spec.json", spec)
+    save(out / "cues.json", cues)
+    log(f"sound ({len(cues)} cues)")
+    snd = sound.mix(out / "voice.wav", cues, spec["duration"], out, script.get("music_mood", "brooding"), script.get("seed", 0), climax,
+                    script.get("avoid_music", ()), spans)
+    log(f"picture ({spec['duration']:.1f}s)")
+    stage.frames(spec, out, workers, log)
+    sound.mux(out / "silent.mp4", out / "mix.wav", out / "video.mp4")
+    (out / "silent.mp4").unlink()
+    times = [(s["s"] + s["e"]) / 2 for s in spec["shots"]] + ([spec["hammer"]["t"] + .25] if spec.get("hammer") else [])
+    stage.stills(spec, sorted(times), out / "stills", sheet=out / "sheet.jpg", cols=5, scale=.34)
+    log(f"done: {out / 'video.mp4'}")
+    return {"duration": spec["duration"], "climax": climax, **snd}
+
+
+if __name__ == "__main__":
+    print(make(sys.argv[1]))

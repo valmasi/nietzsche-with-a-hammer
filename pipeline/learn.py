@@ -1,0 +1,117 @@
+"""The daily learning loop: read every recent video's numbers, score it against the channel's own average,
+update what the writer should favour (themes, hooks, shapes, music), and rewrite the playbook in plain words."""
+import datetime as dt, json, math
+from .core import *
+from . import youtube
+
+METRICS = STATE / "metrics.json"
+LEARN = STATE / "learn.json"
+PLAYBOOK = STATE / "playbook.md"
+MATURE_DAYS = 2            # a short's numbers settle after about two days
+
+
+def collect():
+    """Refresh the numbers of videos published in the last 30 days."""
+    hist = [h for h in history() if h.get("youtube")]
+    since = str(today() - dt.timedelta(days=30))
+    recent = [h for h in hist if h["date"] >= since]
+    M = load(METRICS, {})
+    yt_ids = [h["youtube"] for h in recent if h.get("youtube")]
+    if yt_ids and youtube.connected():
+        try:
+            pub = youtube.stats(yt_ids)
+            ana = youtube.analytics(yt_ids, min(h["date"] for h in recent))
+            for h in recent:
+                v = h.get("youtube")
+                if v: M.setdefault(h["id"], {})["yt"] = {**pub.get(v, {}), **ana.get(v, {})}
+        except Exception as e: log(f"  YouTube numbers unavailable: {str(e)[:160]}")
+    for h in recent: M.setdefault(h["id"], {})["checked"] = str(today())
+    save(METRICS, M)
+    return M
+
+
+def _rank(vals):
+    """Each value's percentile among the others (0..1); robust to a few viral outliers."""
+    s = sorted(vals)
+    return [(sum(x < v for x in s) + .5 * sum(x == v for x in s)) / len(s) for v in vals] if len(s) > 1 else [.5] * len(s)
+
+
+def scores(M):
+    """One score per mature video: reach (views), holding power (watch %), and how much people act (likes, shares, saves, follows)."""
+    hist = {h["id"]: h for h in history()}
+    rows = []
+    for vid, m in M.items():
+        h = hist.get(vid)
+        if not h or (today() - dt.date.fromisoformat(h["date"])).days < MATURE_DAYS: continue
+        yt, ig = m.get("yt", {}), m.get("ig", {})
+        views = (yt.get("views") or yt.get("viewCount") or 0) + (ig.get("views") or ig.get("reach") or 0)
+        hold = yt.get("averageViewPercentage")
+        if hold is None and ig.get("ig_reels_avg_watch_time") and h.get("seconds"): hold = 100 * ig["ig_reels_avg_watch_time"] / 1000 / h["seconds"]
+        act = (yt.get("likes") or yt.get("likeCount") or 0) + 3 * (yt.get("shares") or 0) + 5 * (yt.get("subscribersGained") or 0) \
+            + (ig.get("likes") or 0) + 3 * (ig.get("shares") or 0) + 3 * (ig.get("saved") or 0)
+        rows.append({"id": vid, "views": views, "hold": hold or 0, "act": act / max(1, views)})
+    if not rows: return {}
+    rv, rh, ra = _rank([math.log1p(r["views"]) for r in rows]), _rank([r["hold"] for r in rows]), _rank([r["act"] for r in rows])
+    return {r["id"]: round(.45 * a + .35 * b + .2 * c, 3) for r, a, b, c in zip(rows, rv, rh, ra)}
+
+
+def update_bandits(sc):
+    hist = {h["id"]: h for h in history()}
+    L = {}
+    for vid, s in sc.items():
+        h = hist[vid]
+        for dim, key in (("format", "format"), ("hook", "hook_type"), ("mood", "music_mood"), ("topic", "topic_id")):
+            if h.get(key):
+                d = L.setdefault(dim, {}).setdefault(h[key], {"n": 0, "sum": 0.0})
+                d["n"] += 1; d["sum"] = round(d["sum"] + s, 3)
+    L["updated"] = str(today())
+    save(LEARN, L)
+    return L
+
+
+def rewrite_playbook(M, sc):
+    """Ask the analyst to turn the numbers into short, testable lessons for the writer."""
+    hist = [h for h in history() if h["id"] in sc]
+    if len(hist) < 4: return False
+    table = []
+    for h in sorted(hist, key=lambda x: x["date"])[-40:]:
+        m = M.get(h["id"], {}); yt, ig = m.get("yt", {}), m.get("ig", {})
+        table.append({"date": h["date"], "slot": h.get("slot"), "score": sc[h["id"]], "format": h.get("format"), "topic": h.get("topic_id"),
+                      "hook": h.get("hook"), "hook_type": h.get("hook_type"), "mood": h.get("music_mood"), "seconds": h.get("seconds"),
+                      "yt_views": yt.get("views") or yt.get("viewCount"), "yt_avg_view_pct": yt.get("averageViewPercentage"),
+                      "yt_subs": yt.get("subscribersGained"), "yt_shares": yt.get("shares"), "ig_views": ig.get("views"), "ig_saves": ig.get("saved"),
+                      "ig_shares": ig.get("shares"), "ig_avg_watch_ms": ig.get("ig_reels_avg_watch_time"), "viewer_score": h.get("viewer_score")})
+    old = PLAYBOOK.read_text(encoding="utf8") if PLAYBOOK.exists() else "(empty)"
+    prompt = f"""You run analytics for a YouTube Shorts channel about Nietzsche (moving oil paintings, real quotes, his life). Each row is one video;
+score = 0..1 versus the channel's own other videos (45% reach, 35% watch %, 20% likes/shares/saves/follows per view).
+
+Write the new playbook the script writer will read before writing tomorrow's video. Rules:
+- At most 12 bullets, under 220 words in total, plain English.
+- Only lessons the data supports; say how strong the evidence is (e.g. "3 of 3 top videos..."). Keep an old lesson only if the data still backs it.
+- Cover: hooks that stop the scroll, formats and topics that work, length and pacing, endings, music mood, publish slot.
+- End with "Next experiments:" and 2 concrete things to test (one bold, one small), so the channel keeps learning.
+- Never recommend clickbait, lies, misquoting Nietzsche, shaming or copying another creator.
+
+Current playbook:
+{old}
+
+Data:
+{json.dumps(table, ensure_ascii=False)}"""
+    text, _ = ask(CFG["models"]["think"], prompt, temperature=.3, think="medium")
+    PLAYBOOK.write_text(text.strip() + "\n", encoding="utf8")
+    with open(STATE / "playbook_log.md", "a", encoding="utf8") as f: f.write(f"\n## {today()}\n{text.strip()}\n")
+    return True
+
+
+def update():
+    """Run before writing: never blocks the day's video."""
+    try:
+        M = collect()
+        sc = scores(M)
+        if sc:
+            update_bandits(sc)
+            rewrite_playbook(M, sc)
+            log(f"learning: {len(sc)} mature videos scored")
+        else: log("learning: no mature videos yet")
+    except Hold: raise
+    except Exception as e: log(f"learning skipped: {str(e)[:200]}")

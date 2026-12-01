@@ -1,0 +1,38 @@
+{
+ "brooding_cello": {
+  "mood": "brooding",
+  "file": "brooding_cello.wav",
+  "prompt": "Instrumental only, no vocals, no singing, no choir words. Dark, brooding chamber score about 90 seconds long: a low solo cello over a sustained string drone and sparse, heavy piano notes in a cold stone hall; slow and intimate, a quiet pulse, rising tension that never fully resolves. 58 BPM, C minor. 19th-century Romantic colour, made to sit under a deep spoken voice.",
+  "source": "Lyria (Google), generated for this channel"
+ },
+ "sublime_summit": {
+  "mood": "sublime",
+  "file": "sublime_summit.wav",
+  "prompt": "Instrumental only, no vocals, no singing. Sublime Romantic orchestral piece about 90 seconds long: starts with lonely horns and misty strings like dawn above a sea of fog, slowly building to a vast, awe-struck swell with timpani rolls, then settles into stillness. 66 BPM, D minor turning to D major. Late-Romantic, Wagnerian colour, under a spoken voice.",
+  "source": "Lyria (Google), generated for this channel"
+ },
+ "tragic_piano": {
+  "mood": "tragic",
+  "file": "tragic_piano.wav",
+  "prompt": "Instrumental only, no vocals, no singing. Tragic solo piano nocturne about 90 seconds long, in the spirit of 1880s German Romantic piano music: a slow, aching melody in the left hand's shadow, rubato, lots of space, a distant string pad entering halfway. 54 BPM, E minor. Intimate and sorrowful, made to sit under a spoken voice.",
+  "source": "Lyria (Google), generated for this channel"
+ },
+ "tension_pulse": {
+  "mood": "tension",
+  "file": "tension_pulse.wav",
+  "prompt": "Instrumental only, no vocals, no singing. Dark cinematic tension cue about 90 seconds long: a low heartbeat-like timpani pulse, col legno strings ticking like a clock, deep brass swells and dissonant high violin harmonics building slowly toward a breaking point. 70 BPM, minor. Sparse enough for a spoken voice on top.",
+  "source": "Lyria (Google), generated for this channel"
+ },
+ "defiant_rise": {
+  "mood": "defiant",
+  "file": "defiant_rise.wav",
+  "prompt": "Instrumental only, no vocals, no singing. Defiant, powerful orchestral build about 90 seconds long: low strings ostinato and war drums rising from darkness, brass entering with a proud, unbreakable theme, a huge cathartic peak after the halfway point, then a firm, noble resolution. 80 BPM, B-flat minor. Under a spoken voice.",
+  "source": "Lyria (Google), generated for this channel"
+ },
+ "tender_strings": {
+  "mood": "tender",
+  "file": "tender_strings.wav",
+  "prompt": "Instrumental only, no vocals, no singing. Tender, bittersweet string quartet and piano about 90 seconds long, like an old letter read by candlelight: warm cello and viola, a fragile violin melody, gentle and nostalgic, slowly brightening. 60 BPM, A-flat major. Under a spoken voice.",
+  "source": "Lyria (Google), generated for this channel"
+ }
+}

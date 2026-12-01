@@ -1,0 +1,54 @@
+# Everything you might want to change lives here.
+brand:
+  name: "Nietzsche With a Hammer"
+  tagline: "Philosophy with a hammer."
+  voice: "Orus"                  # Gemini TTS voice (owner picks from out/voices/); AI listener ranked Charon, Orus top
+  speed: 1.0                     # speech speed (1.0 = natural)
+  voice_style: >-
+    A deep, gravelly baritone narrator telling one listener something true and unsettling, late at night,
+    by candlelight. Intimate, measured and intense; never theatrical, never salesy. Unhurried but not slow:
+    sentences land with weight, the last words of a sentence drop lower, a touch of grit on emphasised words.
+    When he reads Nietzsche's own words he slows down a little and lets them ring.
+
+video:
+  fps: 30
+  words_min: 75                  # Hammer / Read This When / He Never Said That: ~35-55 s
+  words_max: 135
+  words_max_long: 240            # The Life / Misunderstood: up to ~100 s
+  seconds_max: 115
+
+formats:                         # rotation; the learner shifts weights toward what keeps people watching
+  hammer:        {weight: 1.0, words: [80, 130], label: "The Hammer"}
+  never_said:    {weight: 1.0, words: [75, 120], label: "He Never Said That"}
+  life:          {weight: 1.0, words: [150, 230], label: "The Life"}
+  read_when:     {weight: 1.0, words: [75, 120], label: "Read This When…"}
+  misunderstood: {weight: 1.0, words: [150, 230], label: "Misunderstood"}
+
+art:
+  ai_images_max: 3               # AI oil paintings per video; the rest come from the free museum library
+  ai_style: >-
+    A 19th-century Romantic oil painting in the manner of Caspar David Friedrich and Arnold Böcklin:
+    visible brushwork and canvas texture, dark moody palette of deep umber, slate blue and cold grey with one source of
+    warm amber light, atmospheric fog, dramatic sky, sublime and melancholic. No text, no letters, no signature, no frame.
+    Not photographic, not digital art.
+
+publish:
+  mode: "auto"                   # auto = public when every gate passes | review = upload private and ask
+  per_day: 2                     # owner: 2 a day for the first 2 weeks, then 4
+  slots_utc: [16, 20, 0, 12]     # the first per_day of these are used
+  category_id: "27"              # Education
+  language: "en"
+
+# Hard spend limits (USD at list price). The Gemini key is shared with SongSpark, Plainly AI Daily and No Friction No Fire.
+max_usd_per_run: 2.50
+max_usd_per_day: 2.50            # owner's budget: £2 a day for everything
+day_cap_overrides: {"2026-12-01": 4.00, "2026-12-02": 4.00}   # build days: samples, voice auditions, music, art descriptions
+
+models:
+  write: "gemini-4-hydrogen"
+  think: "gemini-3.8-flash"
+  review: "gemini-3.8-flash"
+  cheap: "gemini-3.5-flash-lite"
+  tts: "gemini-3.8-flash-tts"
+  image: "gemini-nano-banana-2.1"
+  music: "lyria-3.5"
