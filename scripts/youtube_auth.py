@@ -9,7 +9,7 @@ cs = sorted((R / "secrets").glob("client_secret*.json")) or sorted((R.parent / "
 if not cs: sys.exit("No OAuth client found: put the client_secret JSON (Desktop app type) in secrets/.")
 c = json.loads(cs[-1].read_text()).get("installed") or sys.exit("The OAuth client must be of type 'Desktop app'.")
 state, got = secrets.token_urlsafe(16), {}
-NAME = next((a for a in sys.argv[1:] if not a.startswith("--")), "the new motivation channel")
+NAME = next((a for a in sys.argv[1:] if not a.startswith("--")), "Nietzsche With a Hammer")
 
 
 class H(http.server.BaseHTTPRequestHandler):
@@ -36,7 +36,7 @@ if "refresh_token" not in t: sys.exit(f"No refresh token returned: {t.get('error
 ch = requests.get("https://www.googleapis.com/youtube/v3/channels", params=dict(part="snippet", mine="true"),
                   headers={"Authorization": "Bearer " + t["access_token"]}, timeout=30).json().get("items", [])
 if not ch: sys.exit("That account has no YouTube channel. Create it, then run this again and pick it.")
-taken = {"UCpnW9SsE-JPBW6xi2JhAZ6w": "Plainly AI Daily", "UChjckA-hcn-GK0OM8ELo9eQ": "X-Ray Atlas"}
+taken = {"UCpnW9SsE-JPBW6xi2JhAZ6w": "Plainly AI Daily", "UChjckA-hcn-GK0OM8ELo9eQ": "X-Ray Atlas", "UCk_gp_ouSa5iFwwiuoj5NsQ": "No Friction No Fire"}
 if ch[0]["id"] in taken: sys.exit(f"That was {taken[ch[0]['id']]}, not the new channel. Nothing saved. Run again and choose the new channel.")
 env = R / ".env"
 lines = env.read_text().splitlines() if env.exists() else []
