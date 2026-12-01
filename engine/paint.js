@@ -191,8 +191,10 @@ function drawHook(t) {
 }
 
 function drawCaptions(t) {
-  for (const c of S.caps) {
-    if (t < c.s - .02 || t > c.e) continue;
+  // only one caption at a time: the newest that has started (otherwise the old one lingers for a frame under the new one)
+  let cur = null;
+  for (const c of S.caps) if (t >= c.s - .02) cur = c;
+  for (const c of cur && t <= cur.e ? [cur] : []) {
     const pop = sg(t, c.s - .02, c.s + .09, out3);
     const px = 84, font = fontPx('Cinzel', 800, px);
     const L = wrap(c.words, 820, font);
