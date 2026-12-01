@@ -2,7 +2,7 @@
 brand:
   name: "Nietzsche With a Hammer"
   tagline: "Philosophy with a hammer."
-  voice: "Orus"                  # Gemini TTS voice (owner picks from out/voices/); AI listener ranked Charon, Orus top
+  voice: "Charon"                # owner chose Charon on 2026-12-01 (auditions in samples/)
   speed: 1.0                     # speech speed (1.0 = natural)
   voice_style: >-
     A deep, gravelly baritone narrator telling one listener something true and unsettling, late at night,
