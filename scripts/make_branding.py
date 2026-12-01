@@ -42,9 +42,9 @@ def banner():
         x = (2560 - tw) / 2
         for ch in text:
             d.text((x, y), ch, font=font, fill=fill); x += d.textlength(ch, font=font) + spacing
-    centre("NIETZSCHE WITH A HAMMER", 560, cinzel(118, 800), IVORY, 6)
+    centre("NIETZSCHE WITH A HAMMER", 592, cinzel(78, 800), IVORY, 4)
     d.rectangle((1230, 715, 1330, 719), fill=GOLD)
-    centre("HIS REAL WORDS  ·  WHAT THEY MEAN  ·  THE LIFE BEHIND THEM", 750, cinzel(40, 600), GOLD, 4)
+    centre("HIS REAL WORDS  ·  WHAT THEY MEAN  ·  THE LIFE BEHIND THEM", 755, cinzel(34, 600), GOLD, 3)
     bg.save(OUT / "banner.png")
 
 
