@@ -111,7 +111,10 @@ tags: 8 lowercase search phrases. pinned_comment: one short question that invite
 
 def recent_block():
     hs = history()[-20:]
-    return "\n".join(f"- {h.get('date')}: [{h.get('format')}] {h.get('title')} | hook: {h.get('hook')}" for h in hs) or "None yet."
+    out = "\n".join(f"- {h.get('date')}: [{h.get('format')}] {h.get('title')} | hook: {h.get('hook')}" for h in hs) or "None yet."
+    used = sorted({p for h in history()[-6:] for p in h.get("paintings", []) if p and not str(p).startswith("ai")})
+    if used: out += "\nPaintings used in the last 6 videos (do NOT use them again yet): " + ", ".join(used)
+    return out
 
 
 def _brief_text(b):
