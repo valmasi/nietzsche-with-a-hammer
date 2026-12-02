@@ -1,5 +1,8 @@
 name: Daily videos
 on:
+  schedule:                     # backups to the Cloudflare timer (12:19/14:19); a run does nothing once today's videos are made
+    - cron: "41 12 * * *"
+    - cron: "47 14 * * *"
   workflow_dispatch:
     inputs:
       dry_run: {description: "Make but do not upload", type: boolean, default: false}
