@@ -1,0 +1,27 @@
+{
+ "format": {
+  "misunderstood": {
+   "n": 1,
+   "sum": 0.5
+  }
+ },
+ "hook": {
+  "contradiction": {
+   "n": 1,
+   "sum": 0.5
+  }
+ },
+ "mood": {
+  "brooding": {
+   "n": 1,
+   "sum": 0.5
+  }
+ },
+ "topic": {
+  "last_man": {
+   "n": 1,
+   "sum": 0.5
+  }
+ },
+ "updated": "2026-12-03"
+}
