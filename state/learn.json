@@ -2,54 +2,82 @@
  "format": {
   "misunderstood": {
    "n": 1,
-   "sum": 0.533
+   "sum": 0.45
   },
   "life": {
    "n": 1,
-   "sum": 0.442
+   "sum": 0.64
   },
   "hammer": {
    "n": 1,
-   "sum": 0.525
+   "sum": 0.62
+  },
+  "never_said": {
+   "n": 1,
+   "sum": 0.135
+  },
+  "read_when": {
+   "n": 1,
+   "sum": 0.655
   }
  },
  "hook": {
   "contradiction": {
-   "n": 1,
-   "sum": 0.533
+   "n": 2,
+   "sum": 1.105
   },
   "shock_fact": {
    "n": 1,
-   "sum": 0.442
+   "sum": 0.64
   },
   "you": {
    "n": 1,
-   "sum": 0.525
+   "sum": 0.62
+  },
+  "myth": {
+   "n": 1,
+   "sum": 0.135
   }
  },
  "mood": {
   "brooding": {
    "n": 2,
-   "sum": 1.058
+   "sum": 1.07
   },
   "tragic": {
    "n": 1,
-   "sum": 0.442
+   "sum": 0.64
+  },
+  "defiant": {
+   "n": 1,
+   "sum": 0.135
+  },
+  "tender": {
+   "n": 1,
+   "sum": 0.655
   }
  },
  "topic": {
   "last_man": {
    "n": 1,
-   "sum": 0.533
+   "sum": 0.45
   },
   "unsold": {
    "n": 1,
-   "sum": 0.442
+   "sum": 0.64
   },
   "MA-483": {
    "n": 1,
-   "sum": 0.525
+   "sum": 0.62
+  },
+  "moral_system": {
+   "n": 1,
+   "sum": 0.135
+  },
+  "overthink": {
+   "n": 1,
+   "sum": 0.655
   }
  },
- "updated": "2026-12-04"
+ "updated": "2026-12-05"
 }
