@@ -22,6 +22,23 @@ def made_for(day):
     return [h for h in history() if h.get("for_day") == str(day)]
 
 
+def open_slots(day, slots):
+    """The slots still without a public video. A slot is filled by its publish time, never by counting videos: a held video
+    (no entry, or uploaded private) leaves its own slot open, so a spare run fills that slot and not the next one."""
+    filled = {h.get("slot") for h in made_for(day) if h.get("status") == "scheduled"}
+    return [(k, w) for k, w in enumerate(slots) if w.isoformat() not in filled]
+
+
+def video_id(day, k):
+    """day-N, then day-Nb, day-Nc... if a video with that id is already in the history (e.g. a held one that went up private).
+    An id with no history entry is reused, so a crashed attempt resumes from its folder."""
+    taken = {h.get("id") for h in history()}
+    base = f"{day}-{k + 1}"
+    for suffix in [""] + list("bcdefgh"):
+        if base + suffix not in taken: return base + suffix
+    return f"{base}-{dt.datetime.now(dt.timezone.utc):%H%M%S}"
+
+
 def meta(s):
     tags = [t.strip().lower() for t in s.get("tags", []) if t.strip()][:12]
     desc = (f"{s.get('description', '').strip()}\n\n{CFG['brand']['name']}: Nietzsche's real words, checked against the German original, "
@@ -30,7 +47,7 @@ def meta(s):
 
 
 def one(args, day, k, when):
-    vid_id = f"{day}-{k + 1}"
+    vid_id = video_id(day, k)
     out = ROOT / "out" / vid_id
     out.mkdir(parents=True, exist_ok=True)
     script = load(out / "script.json")
@@ -72,8 +89,7 @@ def main():
     if (ROOT / "PAUSE").exists(): return log("PAUSE file present: nothing done")
     day = today()
     slots = slots_for(day)
-    done = len(made_for(day))
-    todo = list(enumerate(slots))[done:][: args.count or len(slots)]
+    todo = open_slots(day, slots)[: args.count or len(slots)]
     if not todo: return log("today's videos are already made")
     if not args.dry_run and youtube.connected():
         cid, name = youtube.my_channel()
