@@ -86,7 +86,7 @@
  },
  "2026-12-04-2": {
   "yt": {
-   "viewCount": 105,
+   "viewCount": 108,
    "likeCount": 2,
    "commentCount": 0
   },
@@ -110,9 +110,25 @@
  },
  "2026-12-05-2": {
   "yt": {
-   "viewCount": 880,
+   "viewCount": 886,
    "likeCount": 13,
    "commentCount": 1
+  },
+  "checked": "2026-12-06"
+ },
+ "2026-12-06-1": {
+  "yt": {
+   "viewCount": 82,
+   "likeCount": 1,
+   "commentCount": 0
+  },
+  "checked": "2026-12-06"
+ },
+ "2026-12-06-2": {
+  "yt": {
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
   },
   "checked": "2026-12-06"
  }
