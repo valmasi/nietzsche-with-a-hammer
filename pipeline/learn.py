@@ -42,11 +42,16 @@ def scores(M):
     rows = []
     for vid, m in M.items():
         h = hist.get(vid)
-        if not h or (today() - dt.date.fromisoformat(h["date"])).days < MATURE_DAYS: continue
+        if not h: continue
+        aired = dt.date.fromisoformat((h.get("slot") or h["date"])[:10])
+        if (today() - aired).days < MATURE_DAYS: continue
         yt, ig = m.get("yt", {}), m.get("ig", {})
         views = (yt.get("views") or yt.get("viewCount") or 0) + (ig.get("views") or ig.get("reach") or 0)
         hold = yt.get("averageViewPercentage")
         if hold is None and ig.get("ig_reels_avg_watch_time") and h.get("seconds"): hold = 100 * ig["ig_reels_avg_watch_time"] / 1000 / h["seconds"]
+        # YouTube Analytics lags 2-3 days behind the public counters: a video with no watch % yet is not scored,
+        # or it would rank last on holding power (and on follows) and teach the learner a false lesson.
+        if hold is None: continue
         act = (yt.get("likes") or yt.get("likeCount") or 0) + 3 * (yt.get("shares") or 0) + 5 * (yt.get("subscribersGained") or 0) \
             + (ig.get("likes") or 0) + 3 * (ig.get("shares") or 0) + 3 * (ig.get("saved") or 0)
         rows.append({"id": vid, "views": views, "hold": hold or 0, "act": act / max(1, views)})
@@ -88,6 +93,8 @@ score = 0..1 versus the channel's own other videos (45% reach, 35% watch %, 20% 
 Write the new playbook the script writer will read before writing tomorrow's video. Rules:
 - At most 12 bullets, under 220 words in total, plain English.
 - Only lessons the data supports; say how strong the evidence is (e.g. "3 of 3 top videos..."). Keep an old lesson only if the data still backs it.
+- Never say "ban", "drop", "never" or "always" about a format, hook type, mood, slot or length seen in fewer than 3 scored videos:
+  call it a lean and keep testing it. Do not judge a publish slot until each slot has at least 3 scored videos.
 - Cover: hooks that stop the scroll, formats and topics that work, length and pacing, endings, music mood, publish slot.
 - End with "Next experiments:" and 2 concrete things to test (one bold, one small), so the channel keeps learning.
 - Never recommend clickbait, lies, misquoting Nietzsche, shaming or copying another creator.
