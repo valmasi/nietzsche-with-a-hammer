@@ -2,98 +2,98 @@
  "format": {
   "misunderstood": {
    "n": 2,
-   "sum": 0.789
+   "sum": 0.772
   },
   "life": {
    "n": 1,
-   "sum": 0.643
+   "sum": 0.664
   },
   "hammer": {
    "n": 2,
-   "sum": 0.94
+   "sum": 0.886
   },
   "never_said": {
    "n": 1,
-   "sum": 0.25
+   "sum": 0.379
   },
   "read_when": {
    "n": 1,
-   "sum": 0.879
+   "sum": 0.8
   }
  },
  "hook": {
   "contradiction": {
    "n": 2,
-   "sum": 1.386
+   "sum": 1.279
   },
   "shock_fact": {
    "n": 1,
-   "sum": 0.643
+   "sum": 0.664
   },
   "you": {
    "n": 2,
-   "sum": 0.94
+   "sum": 0.886
   },
   "myth": {
    "n": 1,
-   "sum": 0.25
+   "sum": 0.379
   },
   "question": {
    "n": 1,
-   "sum": 0.282
+   "sum": 0.293
   }
  },
  "mood": {
   "brooding": {
    "n": 2,
-   "sum": 1.286
+   "sum": 1.229
   },
   "tragic": {
    "n": 1,
-   "sum": 0.643
+   "sum": 0.664
   },
   "defiant": {
    "n": 2,
-   "sum": 0.411
+   "sum": 0.515
   },
   "tender": {
    "n": 1,
-   "sum": 0.879
+   "sum": 0.8
   },
   "sublime": {
    "n": 1,
-   "sum": 0.282
+   "sum": 0.293
   }
  },
  "topic": {
   "last_man": {
    "n": 1,
-   "sum": 0.507
+   "sum": 0.479
   },
   "unsold": {
    "n": 1,
-   "sum": 0.643
+   "sum": 0.664
   },
   "MA-483": {
    "n": 1,
-   "sum": 0.779
+   "sum": 0.75
   },
   "moral_system": {
    "n": 1,
-   "sum": 0.25
+   "sum": 0.379
   },
   "overthink": {
    "n": 1,
-   "sum": 0.879
+   "sum": 0.8
   },
   "amor_fati": {
    "n": 1,
-   "sum": 0.282
+   "sum": 0.293
   },
   "FW-290": {
    "n": 1,
-   "sum": 0.161
+   "sum": 0.136
   }
  },
- "updated": "2026-12-06"
+ "updated": "2026-12-07"
 }

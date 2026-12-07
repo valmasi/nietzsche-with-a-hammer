@@ -1,10 +1,10 @@
-* **Publish Slot**: Keep 20:07 UTC. Both 500+ view videos aired here (2 of 4), whereas 16:07 never exceeded 283 views (0 of 3).
-* **Length & Pacing**: Stick to 40–47 seconds. Our top 2 videos sit in this pocket (2 of 2 scored above 0.77). Scripts over 75 seconds consistently flop (0 of 2 in top 3; both scored under 0.51).
-* **Music Mood**: Use tender, brooding, or tragic audio (4 of 4 scored above 0.50). Strictly ban defiant tracks (2 of 2 finished dead last at 0.25 and 0.16).
-* **Hooks**: Lead with contradiction or biographical shock facts (2 of top 3). Avoid rhetorical questions and abstract myths (2 of bottom 3, both scoring under 0.29).
-* **Formats & Topics**: Double down on personal relief ("read_when") and vulnerable biography ("life") (scores 0.88 and 0.64). Drop "misunderstood" and "never_said" (0 of 3 reached top 3).
-* **Endings**: Cut immediately once the core insight lands. All 3 subscriber gains came strictly from under-47-second scripts (2 of 2 earned subs); longer videos earned zero (0 of 5).
+* **Publish Slot**: Favor 20:07 UTC. It produced both 500+ view videos (2 of 4), while 16:07 plateaued under 285 views (0 of 3). 
+* **Length & Pacing**: Lean toward 40–47 seconds; our top performers sit here (2 of 2 scored ≥0.75). Lean away from scripts over 75 seconds (2 of 2 scored under 0.50).
+* **Music Mood**: Lean toward tender, brooding, or tragic audio (4 of 5 scored ≥0.47). Lean away from defiant tracks (2 of 2 finished bottom two).
+* **Hooks**: Lean into contradictions and biographical shock facts (2 of 3 scored ≥0.66). Direct-address "You" is mixed (1 of 2 succeeded). Lean away from abstract myths and questions (2 of 2 scored <0.38).
+* **Formats & Topics**: Lean toward personal relief ("read_when") and vulnerable biography ("life") (scores 0.80 and 0.66). Lean away from "misunderstood" (2 of 2 scored <0.48). Keep testing "hammer" (1 of 2 reached the top two).
+* **Endings**: Cut immediately once the insight lands. Videos under 47 seconds drove 4 of 5 total subscribers (2 of 2 gained subs); longer scripts rarely convert (1 of 5 gained subs).
 
 Next experiments:
-* Bold: Test an ultra-compact 35-second biographical Short ("life") about Nietzsche's physical collapse over tragic music at 20:07 UTC.
-* Small: Test a direct-address ("You...") hook paired with tender music instead of defiant audio on an under-45s script.
+* Bold: Test a 35-second biographical Short ("life") about Nietzsche’s physical collapse using tragic audio at 20:07 UTC.
+* Small: Test a "You..." hook paired with tender music under 45 seconds to break the tie on direct-address hooks.
