@@ -128,7 +128,7 @@
  },
  "2026-12-05-2": {
   "yt": {
-   "viewCount": 939,
+   "viewCount": 940,
    "likeCount": 13,
    "commentCount": 1
   },
@@ -136,7 +136,7 @@
  },
  "2026-12-06-1": {
   "yt": {
-   "viewCount": 185,
+   "viewCount": 184,
    "likeCount": 3,
    "commentCount": 0
   },
@@ -144,7 +144,7 @@
  },
  "2026-12-06-2": {
   "yt": {
-   "viewCount": 227,
+   "viewCount": 229,
    "likeCount": 6,
    "commentCount": 0
   },
@@ -152,9 +152,25 @@
  },
  "2026-12-06-1b": {
   "yt": {
-   "viewCount": 85,
+   "viewCount": 87,
    "likeCount": 6,
    "commentCount": 1
+  },
+  "checked": "2026-12-07"
+ },
+ "2026-12-07-1": {
+  "yt": {
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  "checked": "2026-12-07"
+ },
+ "2026-12-07-2": {
+  "yt": {
+   "viewCount": 0,
+   "likeCount": 0,
+   "commentCount": 0
   },
   "checked": "2026-12-07"
  }
