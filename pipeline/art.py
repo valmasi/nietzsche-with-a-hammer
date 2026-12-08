@@ -1,6 +1,6 @@
 """Pictures for each shot: library paintings (public domain) or AI oil paintings, cropped to 9:16 around their focus,
 with a depth map for the 2.5D camera. Returns what the engine needs (data URLs + camera move)."""
-import base64, io, json, pathlib
+import base64, io, json, pathlib, re, unicodedata
 import numpy as np
 from PIL import Image
 from .core import *
@@ -23,8 +23,26 @@ def catalogue(min_score=6):
         if m.get("has_text_or_frame"): continue
         out.append({"id": k, "what": m.get("subject", "")[:140], "themes": m.get("themes", [])[:6], "mood": m.get("mood"),
                     "light": m.get("light"), "people": m.get("people"), "by": (m.get("artist") or "")[:40],
-                    "nietzsche": m.get("set") == "Nietzsche and his circle"})
+                    "who": m.get("who", ""), "nietzsche": is_nietzsche(m)})
     return out
+
+
+def is_nietzsche(m):
+    """A real picture of Nietzsche himself (not just one from the 'Nietzsche and his circle' set)."""
+    return m.get("set") == "Nietzsche and his circle" and (m.get("who") or "").startswith("Friedrich Nietzsche")
+
+
+def _fold(s):
+    return unicodedata.normalize("NFKD", s.lower()).encode("ascii", "ignore").decode()
+
+
+def names_sitter(m, text):
+    """True if a picture may sit under this narration: anonymous pictures and Nietzsche's own always may; a portrait of
+    another named person (Schopenhauer, his sister, a Böcklin sitter...) only when the narration names that person."""
+    keys = m.get("who_keys") or []
+    if not m.get("who") or not keys: return True
+    t = _fold(text)
+    return any(re.search(r"\b" + re.escape(_fold(k)), t) for k in keys)
 
 
 def _paths(ref):

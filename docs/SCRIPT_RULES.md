@@ -35,6 +35,8 @@
   Real photos of Nietzsche (marked nietzsche) are powerful at the hook or when the story is about him — use them, but at most twice.
   Never show a portrait of another identifiable person (a Rembrandt self-portrait, a named sitter) unless the line is about that
   person: viewers will think it is someone in the story. Prefer landscapes, ruins, seas, storms and small or anonymous figures.
+  The catalogue marks these "PORTRAIT OF <name>": use one only on a line that says that name (code drops it otherwise). Schopenhauer
+  is NOT Nietzsche; his sister Elisabeth is not his mother, Lou or a friend; nobody in the catalogue is Overbeck, Paul Rée alone or Peter Gast.
 - `move`: push (slow push-in, intimacy), pull (reveal), pan_r / pan_l (journey), rise (look up: awe), drift (dreamy).
 - `fx`: dust (default), embers (fire, passion, war, anger), snow (winter, loneliness), ash (death, ruins), rain (grief), none.
 - `grade`: cold (default), night, warm (hope, love, a turn to the light), ember (fire, rage), mono (old photos), neutral.

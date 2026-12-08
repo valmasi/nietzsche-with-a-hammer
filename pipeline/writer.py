@@ -82,7 +82,11 @@ def _schema():
 
 
 def _catalogue_text():
-    return "\n".join(f"{c['id']} | {'NIETZSCHE/real photo | ' if c['nietzsche'] else ''}{c['what']} | {', '.join(c['themes'])} | {c['mood']}, {c['light']}"
+    def tag(c):
+        if c["nietzsche"]: return "NIETZSCHE/real photo | "
+        if c["who"]: return f"PORTRAIT OF {c['who'].upper()}: only on a line that names them | "
+        return ""
+    return "\n".join(f"{c['id']} | {tag(c)}{c['what']} | {', '.join(c['themes'])} | {c['mood']}, {c['light']}"
                      for c in art.catalogue())
 
 
@@ -221,6 +225,16 @@ def clean(b, s):
         elif a: bad.append(f"unknown painting {a}") if not lines else None
         lines.append(x)
     if not lines: return s, ["no lines"]
+    # a portrait of a named person (Schopenhauer, his sister, a painter's sitter...) only under narration that names them:
+    # the picture holds until the next one, so check every line it sits under. A wrong one is dropped, not shown.
+    for i, L in enumerate(lines):
+        a = L.get("art")
+        if not a or a == "ai" or a not in lib: continue
+        j = i + 1
+        while j < len(lines) and not lines[j].get("art"): j += 1
+        if not art.names_sitter(lib[a], " ".join(M["say"] for M in lines[i:j])):
+            log(f"  dropped {a} ({lib[a]['who']}): the narration under it does not name them")
+            L.pop("art")
     if "art" not in lines[0]: bad.append("first line has no painting")
     if sum(1 for L in lines if L.get("art") == "ai") > CFG["art"]["ai_images_max"]:
         n = 0

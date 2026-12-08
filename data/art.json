@@ -27,7 +27,11 @@
   "focus_y": 0.35,
   "vertical_ok": true,
   "has_text_or_frame": false,
-  "score": 9
+  "score": 9,
+  "who": "Arthur Schopenhauer (not Nietzsche)",
+  "who_keys": [
+   "schopenhauer"
+  ]
  },
  "c18a2ef223": {
   "title": "File:Edvard Munch Friedrich Nietzsche Thielska 292.tif",
@@ -56,7 +60,9 @@
   "focus_y": 0.35,
   "vertical_ok": true,
   "has_text_or_frame": false,
-  "score": 9
+  "score": 9,
+  "who": "Friedrich Nietzsche",
+  "who_keys": []
  },
  "66a9dbb6da": {
   "title": "File:Lou Andreas-Salome.jpg",
@@ -85,7 +91,12 @@
   "focus_y": 0.4,
   "vertical_ok": true,
   "has_text_or_frame": false,
-  "score": 7
+  "score": 7,
+  "who": "Lou Andreas-Salomé",
+  "who_keys": [
+   "lou",
+   "salom"
+  ]
  },
  "f6f69fa10e": {
   "title": "File:Nietzsche1861.jpg",
@@ -113,7 +124,9 @@
   "focus_y": 0.45,
   "vertical_ok": true,
   "has_text_or_frame": true,
-  "score": 7
+  "score": 7,
+  "who": "Friedrich Nietzsche",
+  "who_keys": []
  },
  "7485c8aa88": {
   "title": "File:Nietzsche187a.jpg",
@@ -142,7 +155,9 @@
   "focus_y": 0.35,
   "vertical_ok": true,
   "has_text_or_frame": false,
-  "score": 9
+  "score": 9,
+  "who": "Friedrich Nietzsche",
+  "who_keys": []
  },
  "2e14f4e95e": {
   "title": "File:Nietzsche1882.jpg",
@@ -172,7 +187,9 @@
   "focus_y": 0.25,
   "vertical_ok": true,
   "has_text_or_frame": false,
-  "score": 9
+  "score": 9,
+  "who": "Friedrich Nietzsche",
+  "who_keys": []
  },
  "b6d7f99ca6": {
   "title": "File:Nietzsche paul-ree lou-von-salome188.jpg",
@@ -203,7 +220,13 @@
   "focus_y": 0.5,
   "vertical_ok": true,
   "has_text_or_frame": false,
-  "score": 8
+  "score": 8,
+  "who": "Lou Andreas-Salomé, Paul Rée and Friedrich Nietzsche",
+  "who_keys": [
+   "lou",
+   "salom",
+   "ree"
+  ]
  },
  "6bb211cbac": {
   "title": "File:RichardWagner.jpg",
@@ -232,7 +255,11 @@
   "focus_y": 0.38,
   "vertical_ok": true,
   "has_text_or_frame": false,
-  "score": 8
+  "score": 8,
+  "who": "Richard Wagner",
+  "who_keys": [
+   "wagner"
+  ]
  },
  "a1ca346862": {
   "title": "File:Caspar David Friedrich - A Walk at Dusk - Google Art Project.jpg",
@@ -1574,7 +1601,11 @@
   "focus_y": 0.38,
   "vertical_ok": true,
   "has_text_or_frame": true,
-  "score": 6
+  "score": 6,
+  "who": "Frau Böcklin, the painter's wife",
+  "who_keys": [
+   "bocklin"
+  ]
  },
  "c308f4b05d": {
   "title": "File:Böcklin-Mappe 1901 Pieta.jpg",
@@ -1631,7 +1662,11 @@
   "focus_y": 0.32,
   "vertical_ok": true,
   "has_text_or_frame": false,
-  "score": 6
+  "score": 6,
+  "who": "Wilhelmine Wiggenhauser",
+  "who_keys": [
+   "wiggenhauser"
+  ]
  },
  "ddd8d6f1a4": {
   "title": "File:Böcklin - Bildnis Anna Elisabeth Burckhardt-Brenner, 1868-69, 885.jpg",
@@ -1658,7 +1693,12 @@
   "focus_y": 0.35,
   "vertical_ok": true,
   "has_text_or_frame": true,
-  "score": 6
+  "score": 6,
+  "who": "Anna Elisabeth Burckhardt-Brenner",
+  "who_keys": [
+   "burckhardt-brenner",
+   "anna elisabeth"
+  ]
  },
  "23d8793da7": {
   "title": "File:Böcklin - Quellnymphe mit Füllhorn (Flora), 1866, 2333.jpg",
@@ -1745,7 +1785,12 @@
   "focus_y": 0.35,
   "vertical_ok": true,
   "has_text_or_frame": false,
-  "score": 7
+  "score": 7,
+  "who": "Clara Bruckmann-Böcklin",
+  "who_keys": [
+   "clara",
+   "bruckmann"
+  ]
  },
  "f58f4f7c2d": {
   "title": "File:Böcklin - Clio, 1875, G 1972.6.jpg",
@@ -1803,7 +1848,11 @@
   "focus_y": 0.35,
   "vertical_ok": true,
   "has_text_or_frame": true,
-  "score": 8
+  "score": 8,
+  "who": "Adolph Bayersdorfer, an art historian",
+  "who_keys": [
+   "bayersdorfer"
+  ]
  },
  "5ae25c11ab": {
   "title": "File:Boecklin jubilaeum austellung in Basel Kunsthalle 1897 affiche, Arnold Boecklin.jpg",
@@ -1860,7 +1909,12 @@
   "focus_y": 0.35,
   "vertical_ok": true,
   "has_text_or_frame": false,
-  "score": 7
+  "score": 7,
+  "who": "Fritz Burckhardt-Brenner",
+  "who_keys": [
+   "burckhardt-brenner",
+   "fritz burckhardt"
+  ]
  },
  "98db40550e": {
   "title": "File:Böcklin Im Albanergebirge 1851.jpg",
@@ -2064,7 +2118,11 @@
   "focus_y": 0.32,
   "vertical_ok": true,
   "has_text_or_frame": false,
-  "score": 7
+  "score": 7,
+  "who": "Karl Wallenreiter, a singer",
+  "who_keys": [
+   "wallenreiter"
+  ]
  },
  "8eac81335a": {
   "title": "File:Arnold Böcklin - Spring Evening - Google Art Project.jpg",
@@ -3993,7 +4051,11 @@
   "focus_y": 0.28,
   "vertical_ok": true,
   "has_text_or_frame": false,
-  "score": 6
+  "score": 6,
+  "who": "Fleetwood Hesketh",
+  "who_keys": [
+   "hesketh"
+  ]
  },
  "58bd0715bd": {
   "title": "File:An Academy by Lamplight MET MM25188.jpg",
@@ -4108,7 +4170,12 @@
   "focus_y": 0.25,
   "vertical_ok": true,
   "has_text_or_frame": false,
-  "score": 7
+  "score": 7,
+  "who": "Jesus Christ",
+  "who_keys": [
+   "jesus",
+   "christ"
+  ]
  },
  "0480305463": {
   "title": "File:(Albi) Saint Pierre (copie) - Georges de La Tour - MTL inv.161.jpg",
@@ -4480,7 +4547,11 @@
   "focus_y": 0.35,
   "vertical_ok": true,
   "has_text_or_frame": true,
-  "score": 6
+  "score": 6,
+  "who": "Laetitia Raviola",
+  "who_keys": [
+   "raviola"
+  ]
  },
  "25b4b9d74e": {
   "title": "File:Hodler - Die Jungfrau über dem Nebelmeer - 1908.jpeg",
@@ -4655,7 +4726,13 @@
   "focus_y": 0.35,
   "vertical_ok": true,
   "has_text_or_frame": false,
-  "score": 8
+  "score": 8,
+  "who": "Judith (or Artemisia)",
+  "who_keys": [
+   "judith",
+   "artemisia",
+   "holofernes"
+  ]
  },
  "abef54b254": {
   "title": "File:Rembrandt Harmensz van Rijn - Return of the Prodigal Son - Google Art Project.jpg",
@@ -4745,7 +4822,11 @@
   "focus_y": 0.28,
   "vertical_ok": true,
   "has_text_or_frame": false,
-  "score": 9
+  "score": 9,
+  "who": "Rembrandt (self-portrait)",
+  "who_keys": [
+   "rembrandt"
+  ]
  },
  "c4b4423793": {
   "title": "File:La ronda de noche, por Rembrandt van Rijn.jpg",
@@ -4834,7 +4915,11 @@
   "focus_y": 0.51,
   "vertical_ok": true,
   "has_text_or_frame": true,
-  "score": 8
+  "score": 8,
+  "who": "Rembrandt (self-portrait)",
+  "who_keys": [
+   "rembrandt"
+  ]
  },
  "b6239a7332": {
   "title": "File:BoschTheCrucifixionOfStJulia.jpg",
@@ -5218,7 +5303,12 @@
   "focus_y": 0.35,
   "vertical_ok": true,
   "has_text_or_frame": true,
-  "score": 6
+  "score": 6,
+  "who": "Elisabeth Förster-Nietzsche, his sister",
+  "who_keys": [
+   "elisabeth",
+   "sister"
+  ]
  },
  "b50cf9f103": {
   "title": "File:Elisabeth förster 1894a.JPG",
@@ -5247,7 +5337,12 @@
   "focus_y": 0.35,
   "vertical_ok": true,
   "has_text_or_frame": false,
-  "score": 6
+  "score": 6,
+  "who": "Elisabeth Förster-Nietzsche, his sister",
+  "who_keys": [
+   "elisabeth",
+   "sister"
+  ]
  },
  "4e093aa7e5": {
   "title": "File:Sick Nietzsche, Hans Olde.jpg",
@@ -5276,7 +5371,9 @@
   "focus_y": 0.35,
   "vertical_ok": true,
   "has_text_or_frame": false,
-  "score": 7
+  "score": 7,
+  "who": "Friedrich Nietzsche (sick, with a woman caring for him)",
+  "who_keys": []
  },
  "d58d8cc654": {
   "title": "File:La legende du Juif errant 1862 (125363780).jpg",
