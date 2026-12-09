@@ -2,106 +2,118 @@
  "format": {
   "misunderstood": {
    "n": 3,
-   "sum": 1.239
+   "sum": 1.358
   },
   "life": {
-   "n": 1,
-   "sum": 0.617
+   "n": 2,
+   "sum": 0.946
   },
   "hammer": {
-   "n": 2,
-   "sum": 0.739
+   "n": 3,
+   "sum": 1.121
   },
   "never_said": {
    "n": 1,
-   "sum": 0.283
+   "sum": 0.354
   },
   "read_when": {
-   "n": 2,
-   "sum": 1.622
+   "n": 3,
+   "sum": 2.221
   }
  },
  "hook": {
   "contradiction": {
-   "n": 2,
-   "sum": 1.211
+   "n": 3,
+   "sum": 1.505
   },
   "shock_fact": {
    "n": 2,
-   "sum": 1.056
+   "sum": 1.175
   },
   "you": {
-   "n": 2,
-   "sum": 0.739
+   "n": 3,
+   "sum": 1.379
   },
   "myth": {
-   "n": 2,
-   "sum": 1.127
+   "n": 3,
+   "sum": 1.554
   },
   "question": {
    "n": 1,
-   "sum": 0.367
+   "sum": 0.387
   }
  },
  "mood": {
   "brooding": {
-   "n": 2,
-   "sum": 1.116
+   "n": 3,
+   "sum": 1.554
   },
   "tragic": {
-   "n": 1,
-   "sum": 0.617
+   "n": 2,
+   "sum": 0.946
   },
   "defiant": {
    "n": 2,
-   "sum": 0.339
+   "sum": 0.396
   },
   "tender": {
-   "n": 3,
-   "sum": 2.061
+   "n": 4,
+   "sum": 2.717
   },
   "sublime": {
    "n": 1,
-   "sum": 0.367
+   "sum": 0.387
   }
  },
  "topic": {
   "last_man": {
    "n": 1,
-   "sum": 0.433
+   "sum": 0.475
   },
   "unsold": {
    "n": 1,
-   "sum": 0.617
+   "sum": 0.679
   },
   "MA-483": {
    "n": 1,
-   "sum": 0.683
+   "sum": 0.729
   },
   "moral_system": {
    "n": 1,
-   "sum": 0.283
+   "sum": 0.354
   },
   "overthink": {
    "n": 1,
-   "sum": 0.778
+   "sum": 0.763
   },
   "amor_fati": {
    "n": 1,
-   "sum": 0.367
+   "sum": 0.387
   },
   "FW-290": {
    "n": 1,
-   "sum": 0.056
+   "sum": 0.042
   },
   "lost_why": {
    "n": 1,
-   "sum": 0.844
+   "sum": 0.85
   },
   "metamorphoses": {
    "n": 1,
-   "sum": 0.439
+   "sum": 0.496
+  },
+  "childhood": {
+   "n": 1,
+   "sum": 0.267
+  },
+  "change": {
+   "n": 1,
+   "sum": 0.608
+  },
+  "GM-III-28": {
+   "n": 1,
+   "sum": 0.35
   }
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-09"
 }
