@@ -1,11 +1,11 @@
 {
  "2026-12-01-1": {
   "yt": {
-   "viewCount": 203,
+   "viewCount": 204,
    "likeCount": 10,
    "commentCount": 1,
-   "views": 203,
-   "engagedViews": 127,
+   "views": 202,
+   "engagedViews": 126,
    "estimatedMinutesWatched": 88,
    "averageViewDuration": 40,
    "averageViewPercentage": 52.73,
@@ -14,11 +14,11 @@
    "subscribersGained": 0,
    "comments": 1
   },
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "2026-12-02-1": {
   "yt": {
-   "viewCount": 290,
+   "viewCount": 297,
    "likeCount": 7,
    "commentCount": 0,
    "views": 289,
@@ -31,32 +31,32 @@
    "subscribersGained": 0,
    "comments": 0
   },
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "2026-12-02-2": {
   "yt": {
    "viewCount": 557,
    "likeCount": 8,
    "commentCount": 0,
-   "views": 552,
-   "engagedViews": 260,
-   "estimatedMinutesWatched": 133,
+   "views": 556,
+   "engagedViews": 261,
+   "estimatedMinutesWatched": 134,
    "averageViewDuration": 28,
-   "averageViewPercentage": 68.62,
+   "averageViewPercentage": 68.74,
    "likes": 8,
    "shares": 0,
    "subscribersGained": 2,
    "comments": 0
   },
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "2026-12-03-1": {
   "yt": {
-   "viewCount": 94,
+   "viewCount": 95,
    "likeCount": 2,
    "commentCount": 0,
-   "views": 94,
-   "engagedViews": 48,
+   "views": 93,
+   "engagedViews": 47,
    "estimatedMinutesWatched": 24,
    "averageViewDuration": 28,
    "averageViewPercentage": 55.76,
@@ -65,7 +65,7 @@
    "subscribersGained": 0,
    "comments": 0
   },
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "2026-12-03-2": {
   "yt": {
@@ -73,8 +73,8 @@
    "likeCount": 52,
    "commentCount": 1,
    "views": 918,
-   "engagedViews": 537,
-   "estimatedMinutesWatched": 286,
+   "engagedViews": 536,
+   "estimatedMinutesWatched": 285,
    "averageViewDuration": 30,
    "averageViewPercentage": 64.07,
    "likes": 52,
@@ -82,16 +82,16 @@
    "subscribersGained": 1,
    "comments": 1
   },
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "2026-12-04-2": {
   "yt": {
-   "viewCount": 117,
+   "viewCount": 118,
    "likeCount": 2,
    "commentCount": 0,
-   "views": 118,
-   "engagedViews": 69,
-   "estimatedMinutesWatched": 46,
+   "views": 116,
+   "engagedViews": 68,
+   "estimatedMinutesWatched": 45,
    "averageViewDuration": 38,
    "averageViewPercentage": 48.69,
    "likes": 2,
@@ -99,7 +99,7 @@
    "subscribersGained": 1,
    "comments": 0
   },
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "2026-12-04-2b": {
   "yt": {
@@ -116,139 +116,182 @@
    "subscribersGained": 0,
    "comments": 0
   },
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "2026-12-05-1": {
   "yt": {
-   "viewCount": 1070,
+   "viewCount": 1071,
    "likeCount": 34,
    "commentCount": 2,
-   "views": 1066,
-   "engagedViews": 469,
-   "estimatedMinutesWatched": 245,
+   "views": 1068,
+   "engagedViews": 471,
+   "estimatedMinutesWatched": 246,
    "averageViewDuration": 28,
-   "averageViewPercentage": 65.26,
-   "likes": 33,
+   "averageViewPercentage": 65.22,
+   "likes": 34,
    "shares": 4,
    "subscribersGained": 5,
    "comments": 2
   },
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "2026-12-05-2": {
   "yt": {
-   "viewCount": 953,
+   "viewCount": 954,
    "likeCount": 13,
    "commentCount": 1,
-   "views": 946,
-   "engagedViews": 596,
-   "estimatedMinutesWatched": 330,
+   "views": 949,
+   "engagedViews": 598,
+   "estimatedMinutesWatched": 331,
    "averageViewDuration": 31,
-   "averageViewPercentage": 45.69,
+   "averageViewPercentage": 45.52,
    "likes": 13,
    "shares": 0,
    "subscribersGained": 2,
    "comments": 1
   },
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "2026-12-06-1": {
   "yt": {
    "viewCount": 208,
    "likeCount": 3,
    "commentCount": 0,
-   "views": 183,
-   "engagedViews": 114,
-   "estimatedMinutesWatched": 65,
-   "averageViewDuration": 33,
-   "averageViewPercentage": 46.96,
+   "views": 207,
+   "engagedViews": 124,
+   "estimatedMinutesWatched": 74,
+   "averageViewDuration": 35,
+   "averageViewPercentage": 49.25,
    "likes": 3,
    "shares": 0,
    "subscribersGained": 0,
    "comments": 0
   },
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "2026-12-06-2": {
   "yt": {
    "viewCount": 298,
    "likeCount": 10,
    "commentCount": 1,
-   "views": 226,
-   "engagedViews": 117,
-   "estimatedMinutesWatched": 43,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 54.230000000000004,
-   "likes": 6,
-   "shares": 0,
+   "views": 279,
+   "engagedViews": 149,
+   "estimatedMinutesWatched": 57,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 56.99000000000001,
+   "likes": 8,
+   "shares": 1,
    "subscribersGained": 3,
-   "comments": 0
+   "comments": 1
   },
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "2026-12-06-1b": {
   "yt": {
-   "viewCount": 164,
+   "viewCount": 179,
    "likeCount": 9,
    "commentCount": 1,
-   "views": 84,
-   "engagedViews": 42,
-   "estimatedMinutesWatched": 19,
-   "averageViewDuration": 25,
-   "averageViewPercentage": 48.37,
-   "likes": 6,
+   "views": 149,
+   "engagedViews": 83,
+   "estimatedMinutesWatched": 46,
+   "averageViewDuration": 32,
+   "averageViewPercentage": 61.86000000000001,
+   "likes": 8,
    "shares": 0,
-   "subscribersGained": 1,
+   "subscribersGained": 2,
    "comments": 1
   },
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "2026-12-07-1": {
   "yt": {
-   "viewCount": 1332,
+   "viewCount": 1386,
    "likeCount": 27,
-   "commentCount": 0
+   "commentCount": 0,
+   "views": 1189,
+   "engagedViews": 769,
+   "estimatedMinutesWatched": 667,
+   "averageViewDuration": 50,
+   "averageViewPercentage": 70.46,
+   "likes": 24,
+   "shares": 0,
+   "subscribersGained": 5,
+   "comments": 0
   },
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "2026-12-07-2": {
   "yt": {
-   "viewCount": 551,
-   "likeCount": 20,
-   "commentCount": 0
+   "viewCount": 682,
+   "likeCount": 24,
+   "commentCount": 0,
+   "views": 308,
+   "engagedViews": 202,
+   "estimatedMinutesWatched": 75,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 51.35000000000001,
+   "likes": 14,
+   "shares": 6,
+   "subscribersGained": 2,
+   "comments": 0
   },
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "2026-12-07-1b": {
   "yt": {
-   "viewCount": 41,
+   "viewCount": 48,
    "likeCount": 2,
-   "commentCount": 0
+   "commentCount": 0,
+   "views": 37,
+   "engagedViews": 18,
+   "estimatedMinutesWatched": 11,
+   "averageViewDuration": 38,
+   "averageViewPercentage": 80.23,
+   "likes": 2,
+   "shares": 0,
+   "subscribersGained": 0,
+   "comments": 0
   },
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "2026-12-08-1": {
   "yt": {
-   "viewCount": 357,
-   "likeCount": 7,
+   "viewCount": 375,
+   "likeCount": 8,
    "commentCount": 0
   },
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "2026-12-08-2": {
   "yt": {
-   "viewCount": 73,
-   "likeCount": 4,
+   "viewCount": 123,
+   "likeCount": 6,
    "commentCount": 0
   },
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "2026-12-08-2b": {
   "yt": {
-   "viewCount": 14,
-   "likeCount": 0,
+   "viewCount": 61,
+   "likeCount": 1,
    "commentCount": 0
   },
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
+ },
+ "2026-12-09-1": {
+  "yt": {
+   "viewCount": 156,
+   "likeCount": 4,
+   "commentCount": 0
+  },
+  "checked": "2026-12-10"
+ },
+ "2026-12-09-2": {
+  "yt": {
+   "viewCount": 149,
+   "likeCount": 6,
+   "commentCount": 0
+  },
+  "checked": "2026-12-10"
  }
 }

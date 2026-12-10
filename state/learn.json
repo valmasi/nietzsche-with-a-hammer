@@ -2,118 +2,130 @@
  "format": {
   "misunderstood": {
    "n": 3,
-   "sum": 1.358
+   "sum": 1.14
   },
   "life": {
-   "n": 2,
-   "sum": 0.946
+   "n": 3,
+   "sum": 1.717
   },
   "hammer": {
-   "n": 3,
-   "sum": 1.121
+   "n": 4,
+   "sum": 1.724
   },
   "never_said": {
    "n": 1,
-   "sum": 0.354
+   "sum": 0.26
   },
   "read_when": {
-   "n": 3,
-   "sum": 2.221
+   "n": 4,
+   "sum": 2.66
   }
  },
  "hook": {
   "contradiction": {
-   "n": 3,
-   "sum": 1.505
+   "n": 4,
+   "sum": 1.979
   },
   "shock_fact": {
-   "n": 2,
-   "sum": 1.175
+   "n": 3,
+   "sum": 1.521
   },
   "you": {
    "n": 3,
-   "sum": 1.379
+   "sum": 1.311
   },
   "myth": {
    "n": 3,
-   "sum": 1.554
+   "sum": 1.563
   },
   "question": {
-   "n": 1,
-   "sum": 0.387
+   "n": 2,
+   "sum": 1.127
   }
  },
  "mood": {
   "brooding": {
-   "n": 3,
-   "sum": 1.554
+   "n": 5,
+   "sum": 2.623
   },
   "tragic": {
-   "n": 2,
-   "sum": 0.946
+   "n": 3,
+   "sum": 1.717
   },
   "defiant": {
    "n": 2,
-   "sum": 0.396
+   "sum": 0.337
   },
   "tender": {
    "n": 4,
-   "sum": 2.717
+   "sum": 2.534
   },
   "sublime": {
    "n": 1,
-   "sum": 0.387
+   "sum": 0.29
   }
  },
  "topic": {
   "last_man": {
    "n": 1,
-   "sum": 0.475
+   "sum": 0.393
   },
   "unsold": {
    "n": 1,
-   "sum": 0.679
+   "sum": 0.597
   },
   "MA-483": {
    "n": 1,
-   "sum": 0.729
+   "sum": 0.667
   },
   "moral_system": {
    "n": 1,
-   "sum": 0.354
+   "sum": 0.26
   },
   "overthink": {
    "n": 1,
-   "sum": 0.763
+   "sum": 0.72
   },
   "amor_fati": {
    "n": 1,
-   "sum": 0.387
+   "sum": 0.29
   },
   "FW-290": {
    "n": 1,
-   "sum": 0.042
+   "sum": 0.077
   },
   "lost_why": {
    "n": 1,
-   "sum": 0.85
+   "sum": 0.79
   },
   "metamorphoses": {
    "n": 1,
-   "sum": 0.496
+   "sum": 0.457
   },
   "childhood": {
    "n": 1,
-   "sum": 0.267
+   "sum": 0.283
   },
   "change": {
    "n": 1,
-   "sum": 0.608
+   "sum": 0.567
   },
   "GM-III-28": {
    "n": 1,
-   "sum": 0.35
+   "sum": 0.513
+  },
+  "turin": {
+   "n": 1,
+   "sum": 0.837
+  },
+  "comfort": {
+   "n": 1,
+   "sum": 0.583
+  },
+  "M-Vorrede-5": {
+   "n": 1,
+   "sum": 0.467
   }
  },
- "updated": "2026-12-09"
+ "updated": "2026-12-10"
 }
