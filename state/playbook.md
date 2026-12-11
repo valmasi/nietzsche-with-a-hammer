@@ -1,10 +1,10 @@
-* **Publish Slot**: Both slots work (8 vs 7 tested). 16:07 produced the top scores (0.837, 0.790) and most subs (12 of 23); 20:07 offers reliable baseline reach.
-* **Length & Pacing**: Keep most scripts under 47 seconds (5 of 6 scored ≥0.567). Over 69 seconds usually struggles (4 of 5 scored <0.50), though gripping biographical stories can break out (1 of 5 hit 0.837).
-* **Formats & Topics**: Prioritize "read_when" for consistency (4 of 4 scored ≥0.567, 11 subs, 17 shares). "Life" holds viral upside (1 of 3 scored 0.837). Lean away from "misunderstood" (3 of 3 scored <0.50). "Hammer" is mixed (2 of 4 scored ≥0.513).
-* **Hooks**: "Contradiction" hooks drive top shares (12 shares across 2 videos). "You" angles lean reliable (2 of 3 scored ≥0.567). Keep testing "question" hooks (2 tested: 0.837 vs 0.290).
-* **Endings**: Cut cleanly the moment the core quote lands; concise pacing under 47 seconds captured 13 of 23 subscribers.
-* **Music Mood**: Tender music delivers the highest consistency (3 of 4 scored ≥0.567). Tragic music can peak high (1 of 3 hit 0.837). Lean away from defiant music (2 of 2 scored ≤0.260; keep testing).
+* **Publish Slot**: Both slots work (9 tested each). 16:07 drives channel peaks (0.822, 0.806) and 14 of 25 subscribers; 20:07 provides steady views.
+* **Length & Pacing**: Keep philosophical scripts under 47 seconds (5 of 5 scored ≥0.586). Over 60 seconds struggles (4 of 7 scored <0.50) unless biographical (3 of 4 "life" videos scored ≥0.561).
+* **Formats & Topics**: Prioritize "read_when" for consistency (4 of 5 scored ≥0.586, 18 shares). "Life" brings strong reach (3 of 4 scored ≥0.561, 7 subs). Lean away from "misunderstood" (3 of 3 scored <0.48). "Hammer" is volatile (2 of 5 scored ≥0.644).
+* **Hooks**: "Myth" hooks lead performance (3 of 4 scored ≥0.639). "Contradiction" drives shares when short (12 shares in 2 videos). "You" is volatile (2 of 4 scored ≥0.631). Keep testing "question" hooks (2 tested: 0.822 vs 0.383).
+* **Music Mood**: Brooding (3 of 5 scored ≥0.586) and tender (4 of 7 scored ≥0.631) are reliable. Tragic supports biography (2 of 3 scored ≥0.561). Lean away from defiant music (2 of 2 scored ≤0.281; keep testing).
+* **Endings**: Cut immediately when the quote lands; crisp pacing under 47 seconds won 13 of 25 subscribers.
 
 Next experiments:
-* **Bold**: Test a fast-paced 42-second biographical "life" video using tragic music at 16:07.
-* **Small**: Test a "you" hook in a 40-second "read_when" video paired with brooding music at 20:07.
+* **Bold**: Test a 42-second biographical "life" short with tragic music and a myth hook at 16:07.
+* **Small**: Test a 40-second "read_when" script with brooding music and a myth hook at 20:07.
