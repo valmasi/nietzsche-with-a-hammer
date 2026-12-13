@@ -3,7 +3,7 @@ publish time (all of a day's videos come from one run, so one timer start is eno
 python -m pipeline.main [--dry-run] [--scheduled] [--count N] [--format F --topic T]"""
 import argparse, datetime as dt, json, sys, traceback
 from .core import *
-from . import learn, writer, make, qa, youtube
+from . import learn, writer, make, qa, youtube, seo
 
 HELD = STATE / "held_on.txt"
 
@@ -40,10 +40,11 @@ def video_id(day, k):
 
 
 def meta(s):
-    tags = [t.strip().lower() for t in s.get("tags", []) if t.strip()][:12]
+    """Title (+ its best topic hashtag), description ending in hashtags earned by this video's content, and search tags (seo.py)."""
     desc = (f"{s.get('description', '').strip()}\n\n{CFG['brand']['name']}: Nietzsche's real words, checked against the German original, "
-            f"in our own translation, with the story behind them. Paintings: public-domain works of the Romantic era.\n\n#nietzsche #philosophy #shorts")
-    return {"title": s["title"].strip()[:95], "description": desc, "tags": tags}
+            f"in our own translation, with the story behind them. Paintings: public-domain works of the Romantic era.\n\n"
+            + " ".join("#" + t for t in seo.hashtags(s)))
+    return {"title": seo.title(s), "description": desc, "tags": seo.tags(s)}
 
 
 def one(args, day, k, when):
