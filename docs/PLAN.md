@@ -44,7 +44,7 @@ The opportunity [fact]: no Nietzsche-only channel dominates. Nietzsche is the to
 | Nietzsche himself | Real PD photos: Schultze 1882, Hartmann c.1875, Munch's 1906 portrait | PD |
 | 2.5D camera | Depth Anything V2 **Small** (CPU, seconds per image) + our own displacement shader | Apache-2.0 (the larger models are non-commercial, so we avoid them) |
 | Fonts | Cormorant Garamond (quotes), Cinzel (titles), UnifrakturMaguntia (German line), Anton/Inter (captions) | OFL |
-| Music | Original Lyria score library (weekly) + Nietzsche's **own piano compositions** rendered from public-domain scores (IMSLP → FluidSynth) | Avoid PD classical *recordings*: Content ID makes false claims, and a claimed Short over 60 s is blocked |
+| Music | Human-composed Kevin MacLeod tracks (incompetech.com, CC BY 4.0; assets/music/library.json), credited in every description. No AI music since 2026-12-14 (owner): YouTube stopped paying subscription royalties on fully AI-generated music on 4 Dec 2026 | Avoid PD classical *recordings*: Content ID makes false claims, and a claimed Short over 60 s is blocked |
 | Sound effects | Synthesised in code (as in No Friction No Fire) + Freesound CC0 only; Sonniss GDC kept out of public repos | |
 | Film look | Generated: ffmpeg grain, own .cube LUT (cold shadows, amber highlights), canvas dust/fog/embers | No licence risk |
 | Word timing | faster-whisper / forced alignment (script text is known) | MIT |
@@ -136,8 +136,8 @@ The renderer, upload code, learning loop, Cloudflare timer and YouTube OAuth app
 | Narration: 3.8 Flash TTS, 2 takes | $0.16 | $0.32 |
 | 2–3 AI oil paintings per video (Nano Banana 2.1, 1K) | $0.40 | $0.40 |
 | AI viewer QA | $0.12 | $0.12 |
-| Music (Lyria library, weekly ÷ 7) | $0.07 | $0.07 |
-| **Total** | **≈ $1.11 (£0.88)** | **≈ $1.27 (£1.00)** |
+| Music (CC BY library) | $0 | $0 |
+| **Total** | **≈ $1.04 (£0.82)** | **≈ $1.20 (£0.95)** |
 
 \* Google doubles the 3.8 TTS and Flash prices on 1 Jan.
 

@@ -39,11 +39,17 @@ def video_id(day, k):
     return f"{base}-{dt.datetime.now(dt.timezone.utc):%H%M%S}"
 
 
-def meta(s):
+def music_credit(track):
+    """The licence line a library track needs in the description (CC BY: title, author, source, licence)."""
+    v = load(ROOT / "assets/music/library.json", {}).get(track or "", {})
+    return f"Music: {v['credit']}\n\n" if v.get("credit") else ""
+
+
+def meta(s, music=None):
     """Title (+ its best topic hashtag), description ending in hashtags earned by this video's content, and search tags (seo.py)."""
     desc = (f"{s.get('description', '').strip()}\n\n{CFG['brand']['name']}: Nietzsche's real words, checked against the German original, "
             f"in our own translation, with the story behind them. Paintings: public-domain works of the Romantic era.\n\n"
-            + " ".join("#" + t for t in seo.hashtags(s)))
+            + music_credit(music) + " ".join("#" + t for t in seo.hashtags(s)))
     return {"title": seo.title(s), "description": desc, "tags": seo.tags(s)}
 
 
@@ -62,7 +68,7 @@ def one(args, day, k, when):
     bad, view = qa.gate(out, script, info["duration"])
     save(out / "review.json", view)
     log(f"viewer score {view['score']} (hook {view['hook']}, audio {view['audio']}); blockers: {bad or 'none'}")
-    m = meta(script); save(out / "meta.json", m)
+    m = meta(script, info.get("music")); save(out / "meta.json", m)
     entry = {"id": vid_id, "date": str(today()), "for_day": str(day), "slot": when.isoformat(), "title": m["title"], "format": script["format"],
              "topic_id": script.get("topic_id"), "hook": script["lines"][0]["say"], "hook_type": script.get("hook_type"),
              "sids": script.get("sids", []), "music_mood": script.get("music_mood"), "music": info.get("music"), "seconds": info["duration"],

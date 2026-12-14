@@ -51,4 +51,3 @@ models:
   cheap: "gemini-3.5-flash-lite"
   tts: "gemini-3.8-flash-tts"
   image: "gemini-nano-banana-2.1"
-  music: "lyria-3.5"

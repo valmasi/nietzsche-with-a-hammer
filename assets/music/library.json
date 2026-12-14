@@ -1,38 +1,145 @@
 {
- "brooding_cello": {
+ "brooding_lost_time": {
   "mood": "brooding",
-  "file": "brooding_cello.wav",
-  "prompt": "Instrumental only, no vocals, no singing, no choir words. Dark, brooding chamber score about 90 seconds long: a low solo cello over a sustained string drone and sparse, heavy piano notes in a cold stone hall; slow and intimate, a quiet pulse, rising tension that never fully resolves. 58 BPM, C minor. 19th-century Romantic colour, made to sit under a deep spoken voice.",
-  "source": "Lyria (Google), generated for this channel"
+  "file": "brooding_lost_time.mp3",
+  "title": "Lost Time",
+  "artist": "Kevin MacLeod",
+  "instruments": "Violas, Cellos, Basses",
+  "feel": "Somber, Dark",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lost%20Time.mp3",
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Lost Time\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/"
  },
- "sublime_summit": {
-  "mood": "sublime",
-  "file": "sublime_summit.wav",
-  "prompt": "Instrumental only, no vocals, no singing. Sublime Romantic orchestral piece about 90 seconds long: starts with lonely horns and misty strings like dawn above a sea of fog, slowly building to a vast, awe-struck swell with timpani rolls, then settles into stillness. 66 BPM, D minor turning to D major. Late-Romantic, Wagnerian colour, under a spoken voice.",
-  "source": "Lyria (Google), generated for this channel"
+ "brooding_hopes": {
+  "mood": "brooding",
+  "file": "brooding_hopes.mp3",
+  "title": "SCP-x6x (Hopes)",
+  "artist": "Kevin MacLeod",
+  "instruments": "Piano, Cello",
+  "feel": "Dark, Mysterious, Somber",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/SCP-x6x.mp3",
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"SCP-x6x (Hopes)\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/"
  },
- "tragic_piano": {
+ "tragic_colorless_aura": {
   "mood": "tragic",
-  "file": "tragic_piano.wav",
-  "prompt": "Instrumental only, no vocals, no singing. Tragic solo piano nocturne about 90 seconds long, in the spirit of 1880s German Romantic piano music: a slow, aching melody in the left hand's shadow, rubato, lots of space, a distant string pad entering halfway. 54 BPM, E minor. Intimate and sorrowful, made to sit under a spoken voice.",
-  "source": "Lyria (Google), generated for this channel"
+  "file": "tragic_colorless_aura.mp3",
+  "title": "Colorless Aura",
+  "artist": "Kevin MacLeod",
+  "instruments": "Piano",
+  "feel": "Mysterious, Somber",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Colorless%20Aura.mp3",
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Colorless Aura\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/"
  },
- "tension_pulse": {
+ "tragic_disquiet": {
+  "mood": "tragic",
+  "file": "tragic_disquiet.mp3",
+  "title": "Disquiet",
+  "artist": "Kevin MacLeod",
+  "instruments": "Piano",
+  "feel": "Somber, Calming",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Disquiet.mp3",
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Disquiet\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/"
+ },
+ "tension_impending_boom": {
   "mood": "tension",
-  "file": "tension_pulse.wav",
-  "prompt": "Instrumental only, no vocals, no singing. Dark cinematic tension cue about 90 seconds long: a low heartbeat-like timpani pulse, col legno strings ticking like a clock, deep brass swells and dissonant high violin harmonics building slowly toward a breaking point. 70 BPM, minor. Sparse enough for a spoken voice on top.",
-  "source": "Lyria (Google), generated for this channel"
+  "file": "tension_impending_boom.mp3",
+  "title": "Impending Boom",
+  "artist": "Kevin MacLeod",
+  "instruments": "French Horn, Timpani, Viola, Harp",
+  "feel": "Driving, Epic, Intense, Mysterious, Suspenseful",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impending%20Boom.mp3",
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Impending Boom\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/"
  },
- "defiant_rise": {
+ "tension_crusade": {
+  "mood": "tension",
+  "file": "tension_crusade.mp3",
+  "title": "Crusade",
+  "artist": "Kevin MacLeod",
+  "instruments": "French Horns, Trombones, Percussion, Trumpets",
+  "feel": "Dark, Epic, Somber, Suspenseful",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crusade.mp3",
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Crusade\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/"
+ },
+ "defiant_rynos_theme": {
   "mood": "defiant",
-  "file": "defiant_rise.wav",
-  "prompt": "Instrumental only, no vocals, no singing. Defiant, powerful orchestral build about 90 seconds long: low strings ostinato and war drums rising from darkness, brass entering with a proud, unbreakable theme, a huge cathartic peak after the halfway point, then a firm, noble resolution. 80 BPM, B-flat minor. Under a spoken voice.",
-  "source": "Lyria (Google), generated for this channel"
+  "file": "defiant_rynos_theme.mp3",
+  "title": "Rynos Theme",
+  "artist": "Kevin MacLeod",
+  "instruments": "Violins, Violas, Cellos, Basses, Flutes, French Horns, Trombones, Tuba, Percussion, Piano",
+  "feel": "Action, Epic, Intense, Suspenseful",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Rynos%20Theme.mp3",
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Rynos Theme\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/"
  },
- "tender_strings": {
+ "defiant_noble_race": {
+  "mood": "defiant",
+  "file": "defiant_noble_race.mp3",
+  "title": "Noble Race",
+  "artist": "Kevin MacLeod",
+  "instruments": "Full Orchestra",
+  "feel": "Intense, Action, Epic, Driving, Mysterious",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Noble%20Race.mp3",
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Noble Race\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/"
+ },
+ "sublime_procession_of_the_king": {
+  "mood": "sublime",
+  "file": "sublime_procession_of_the_king.mp3",
+  "title": "Procession of the King",
+  "artist": "Kevin MacLeod",
+  "instruments": "Strings",
+  "feel": "Intense, Uplifting",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Procession%20of%20the%20King.mp3",
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Procession of the King\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/"
+ },
+ "sublime_second_coming_no_percussion": {
+  "mood": "sublime",
+  "file": "sublime_second_coming_no_percussion.mp3",
+  "title": "Second Coming - no percussion",
+  "artist": "Kevin MacLeod",
+  "instruments": "Orchestra",
+  "feel": "Epic, Uplifting",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Second%20Coming%20-%20no%20percussion.mp3",
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Second Coming - no percussion\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/"
+ },
+ "tender_reawakening": {
   "mood": "tender",
-  "file": "tender_strings.wav",
-  "prompt": "Instrumental only, no vocals, no singing. Tender, bittersweet string quartet and piano about 90 seconds long, like an old letter read by candlelight: warm cello and viola, a fragile violin melody, gentle and nostalgic, slowly brightening. 60 BPM, A-flat major. Under a spoken voice.",
-  "source": "Lyria (Google), generated for this channel"
+  "file": "tender_reawakening.mp3",
+  "title": "Reawakening",
+  "artist": "Kevin MacLeod",
+  "instruments": "Piano, Cello",
+  "feel": "Calming, Relaxed, Uplifting",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Reawakening.mp3",
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Reawakening\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/"
+ },
+ "tender_water_lily": {
+  "mood": "tender",
+  "file": "tender_water_lily.mp3",
+  "title": "Water Lily",
+  "artist": "Kevin MacLeod",
+  "instruments": "Piano, Basses, Cellos",
+  "feel": "Relaxed, Calming",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Water%20Lily.mp3",
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Water Lily\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/"
+ },
+ "tender_string_impromptu_number_1": {
+  "mood": "tender",
+  "file": "tender_string_impromptu_number_1.mp3",
+  "title": "String Impromptu Number 1",
+  "artist": "Kevin MacLeod",
+  "instruments": "Violins, Violas, Cellos, Basses",
+  "feel": "Calming, Intense, Relaxed",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/String%20Impromptu%20Number%201.mp3",
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"String Impromptu Number 1\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/"
  }
 }
