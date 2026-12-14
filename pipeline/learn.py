@@ -87,6 +87,7 @@ def rewrite_playbook(M, sc):
                       "yt_subs": yt.get("subscribersGained"), "yt_shares": yt.get("shares"), "ig_views": ig.get("views"), "ig_saves": ig.get("saved"),
                       "ig_shares": ig.get("shares"), "ig_avg_watch_ms": ig.get("ig_reels_avg_watch_time"), "viewer_score": h.get("viewer_score")})
     old = PLAYBOOK.read_text(encoding="utf8") if PLAYBOOK.exists() else "(empty)"
+    lengths = "; ".join(f"{k} {v['words'][0]}-{v['words'][1]}" for k, v in CFG["formats"].items())
     prompt = f"""You run analytics for a YouTube Shorts channel about Nietzsche (moving oil paintings, real quotes, his life). Each row is one video;
 score = 0..1 versus the channel's own other videos (45% reach, 35% watch %, 20% likes/shares/saves/follows per view).
 
@@ -96,7 +97,9 @@ Write the new playbook the script writer will read before writing tomorrow's vid
 - Never say "ban", "drop", "never" or "always" about a format, hook type, mood, slot or length seen in fewer than 3 scored videos:
   call it a lean and keep testing it. Do not judge a publish slot until each slot has at least 3 scored videos.
 - Cover: hooks that stop the scroll, formats and topics that work, length and pacing, endings, music mood, publish slot.
-- End with "Next experiments:" and 2 concrete things to test (one bold, one small), so the channel keeps learning.
+- End with "Next experiments:" and 2 concrete things to test (one bold, one small), so the channel keeps learning. Each must be
+  possible with today's format lengths (spoken words, about 3 a second): {lengths}. If an experiment in the current playbook does not
+  fit these lengths (e.g. a 42-second "life" video), replace it with one the writer can actually make.
 - Never recommend clickbait, lies, misquoting Nietzsche, shaming or copying another creator.
 
 Current playbook:

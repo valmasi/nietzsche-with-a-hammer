@@ -21,7 +21,8 @@ FORMATS = {
 }
 HOOKS = {"contradiction": "a contradiction or paradox that cannot be true at first sight",
          "shock_fact": "a shocking but true detail from the facts or the quote's context",
-         "you": "a direct challenge to the viewer ('You...')",
+         "you": "a direct challenge that names a belief the viewer holds and is about to lose ('You think...', 'You were told...'); "
+                "never a diagnosis of the viewer ('You are...', 'You keep...')",
          "myth": "a myth or famous belief about to be broken",
          "question": "a question the viewer cannot leave unanswered"}
 

@@ -17,6 +17,9 @@
 - It must make a scrolling 22-year-old stop: a contradiction, a shocking true detail, a direct "you" challenge, a myth about to be broken,
   or a question they cannot leave unanswered. Open a loop the video only closes at the end.
 - Mark 1 word (max 2) of the hook in `em`: it turns gold.
+- A "you" hook names a belief the viewer holds and is about to lose ("You think...", "You were told...", "You were taught..."), never a
+  verdict on the viewer ("You are...", "You keep..."). Evidence (2026-12-14, 24 scored videos): 5 "You think/were told" hooks averaged
+  0.68 and 63% viewed; 4 "You are/You keep" hooks averaged 0.28 and 44% viewed, and were 3 of the bottom 3.
 
 ## Shape
 - Every line is one breath: 3-16 words, said aloud naturally. Short sentences. Concrete images beat abstractions.
