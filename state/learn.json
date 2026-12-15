@@ -1,167 +1,175 @@
 {
  "format": {
   "misunderstood": {
-   "n": 3,
-   "sum": 1.41
+   "n": 4,
+   "sum": 1.589
   },
   "life": {
-   "n": 6,
-   "sum": 3.545
+   "n": 7,
+   "sum": 4.291
   },
   "hammer": {
    "n": 6,
-   "sum": 2.499
+   "sum": 2.456
   },
   "never_said": {
    "n": 2,
-   "sum": 0.755
+   "sum": 0.786
   },
   "read_when": {
    "n": 7,
-   "sum": 3.792
+   "sum": 3.877
   }
  },
  "hook": {
   "contradiction": {
-   "n": 6,
-   "sum": 3.136
+   "n": 7,
+   "sum": 3.35
   },
   "shock_fact": {
    "n": 6,
-   "sum": 2.774
+   "sum": 2.778
   },
   "you": {
    "n": 5,
-   "sum": 1.817
+   "sum": 1.902
   },
   "myth": {
    "n": 5,
-   "sum": 3.032
+   "sum": 3.008
   },
   "question": {
-   "n": 2,
-   "sum": 1.242
+   "n": 3,
+   "sum": 1.961
   }
  },
  "mood": {
   "brooding": {
-   "n": 7,
-   "sum": 3.532
+   "n": 8,
+   "sum": 3.851
   },
   "tragic": {
-   "n": 4,
-   "sum": 2.361
+   "n": 5,
+   "sum": 3.145
   },
   "defiant": {
    "n": 2,
-   "sum": 0.484
+   "sum": 0.459
   },
   "tender": {
    "n": 10,
-   "sum": 5.226
+   "sum": 5.154
   },
   "sublime": {
    "n": 1,
-   "sum": 0.398
+   "sum": 0.39
   }
  },
  "topic": {
   "last_man": {
    "n": 1,
-   "sum": 0.527
+   "sum": 0.511
   },
   "unsold": {
    "n": 1,
-   "sum": 0.633
+   "sum": 0.629
   },
   "MA-483": {
    "n": 1,
-   "sum": 0.694
+   "sum": 0.685
   },
   "moral_system": {
    "n": 1,
-   "sum": 0.338
+   "sum": 0.342
   },
   "overthink": {
    "n": 1,
-   "sum": 0.779
+   "sum": 0.771
   },
   "amor_fati": {
    "n": 1,
-   "sum": 0.398
+   "sum": 0.39
   },
   "FW-290": {
    "n": 1,
-   "sum": 0.146
+   "sum": 0.117
   },
   "lost_why": {
    "n": 1,
-   "sum": 0.815
+   "sum": 0.804
   },
   "metamorphoses": {
    "n": 1,
-   "sum": 0.485
+   "sum": 0.492
   },
   "childhood": {
    "n": 1,
-   "sum": 0.408
+   "sum": 0.412
   },
   "change": {
    "n": 1,
-   "sum": 0.652
+   "sum": 0.64
   },
   "GM-III-28": {
    "n": 1,
-   "sum": 0.727
+   "sum": 0.731
   },
   "turin": {
    "n": 1,
-   "sum": 0.844
+   "sum": 0.825
   },
   "comfort": {
    "n": 1,
-   "sum": 0.606
+   "sum": 0.598
   },
   "M-Vorrede-5": {
    "n": 1,
-   "sum": 0.446
+   "sum": 0.438
   },
   "professor": {
    "n": 1,
-   "sum": 0.667
+   "sum": 0.644
   },
   "regret": {
    "n": 1,
-   "sum": 0.34
+   "sum": 0.329
   },
   "GT-5": {
    "n": 1,
-   "sum": 0.21
+   "sum": 0.212
   },
   "war": {
    "n": 1,
-   "sum": 0.517
+   "sum": 0.502
   },
   "alone": {
    "n": 1,
-   "sum": 0.485
+   "sum": 0.487
   },
   "GD-Sprueche-33": {
    "n": 1,
-   "sum": 0.276
+   "sum": 0.273
   },
   "recurrence_rock": {
    "n": 1,
-   "sum": 0.476
+   "sum": 0.533
   },
   "tribe": {
    "n": 1,
-   "sum": 0.417
+   "sum": 0.444
   },
   "crowd": {
    "n": 1,
-   "sum": 0.115
+   "sum": 0.248
+  },
+  "perspectivism": {
+   "n": 1,
+   "sum": 0.196
+  },
+  "sister": {
+   "n": 1,
+   "sum": 0.746
   }
  },
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }
