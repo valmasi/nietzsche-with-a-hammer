@@ -19,6 +19,9 @@ Plan and research: docs/PLAN.md. Script rules (writer + critic read them): docs/
   Cormorant italic with the German in faint Fraktur and the source in gold. Keep the bottom ~400 px clear of anything important.
 - The hammer: once per video, on the heaviest word — shake, zoom punch, flash, molten cracks, signature sound (sound._hammer).
 - Nietzsche's own words get a stone-room reverb on the same narrator (sound.quote_voice).
+- Music: human-composed Kevin MacLeod tracks (CC BY, credited in each description; no AI music). A Content ID claim blocks any
+  Short over 60 s worldwide: after each upload main.guard_claims watches for a block, retires the track (state/music_blocked.json),
+  swaps the music (make.remix, no re-render) and re-uploads; the blocked copy stays private. "Hopes" was claimed 2026-12-16.
 
 ## Working on it
 - Frames without paid calls: `python tests/frames_from_script.py out/<folder>` -> preview.jpg. Look before claiming a visual fix.

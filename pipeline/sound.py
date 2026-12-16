@@ -2,7 +2,7 @@
 import json, pathlib, subprocess, wave
 import numpy as np
 from scipy import signal
-from .core import ROOT, load, log
+from .core import ROOT, STATE, load, log
 from .voice import read_wav, FF
 
 R = 48000
@@ -283,7 +283,9 @@ COMPAT = {"brooding": ["brooding", "tension", "tragic"], "sublime": ["sublime", 
 
 def pick_music(mood, seed, climax, dur, avoid=()):
     """The best-fitting track the channel has used least recently (same mood first, then compatible moods)."""
-    lib = {k: v for k, v in load(ROOT / "assets/music/library.json", {}).items() if v.get("ok", True)}
+    blocked = load(STATE / "music_blocked.json", {})                # tracks a copyright claim blocked (see main.guard_claims)
+    lib = {k: v for k, v in load(ROOT / "assets/music/library.json", {}).items() if v.get("ok", True) and k not in blocked}
+    lib = {k: v for k, v in lib.items() if k not in avoid} or lib      # avoided tracks only if nothing else is left
     from .core import history
     recent = [h.get("music") for h in history()][::-1] + list(avoid)
     def last_used(k): return recent.index(k) if k in recent else 999

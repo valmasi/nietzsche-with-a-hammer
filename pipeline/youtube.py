@@ -72,6 +72,18 @@ def upload(mp4, meta, public, publish_at=None):
     return vid
 
 
+def blocked(vid):
+    """Countries where YouTube blocks the video (a Content ID claim on a Short over 60 s blocks it almost everywhere)."""
+    it = call("GET", API + "/videos", params=dict(part="contentDetails", id=vid)).json().get("items", [])
+    return (it[0]["contentDetails"].get("regionRestriction") or {}).get("blocked", []) if it else []
+
+
+def unschedule(vid):
+    """Keep a video private and cancel its scheduled release (nothing is deleted)."""
+    call("PUT", API + "/videos", params=dict(part="status"), json={"id": vid, "status": {
+        "privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False, "embeddable": True}})
+
+
 def stats(ids):
     """Public counters (views, likes, comments) for up to 50 videos."""
     out = {}

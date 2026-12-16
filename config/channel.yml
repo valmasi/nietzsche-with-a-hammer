@@ -38,6 +38,8 @@ publish:
   slots_utc: [16, 20, 0, 12]     # the first per_day of these are used
   category_id: "27"              # Education
   language: "en"
+  claim_check_minutes: 12        # after each upload, watch this long for a Content ID block before trusting the slot
+  claim_retries: 2               # new music this many times, then keep the video private and tell the owner
 
 # Hard spend limits (USD at list price). The Gemini key is shared with SongSpark, Plainly AI Daily and No Friction No Fire.
 max_usd_per_run: 2.50

@@ -1,7 +1,7 @@
 """The daily run: learn from the numbers -> for each of today's slots: write -> make -> check -> upload to YouTube with a scheduled
 publish time (all of a day's videos come from one run, so one timer start is enough).
 python -m pipeline.main [--dry-run] [--scheduled] [--count N] [--format F --topic T]"""
-import argparse, datetime as dt, json, sys, traceback
+import argparse, datetime as dt, json, sys, time, traceback
 from .core import *
 from . import learn, writer, make, qa, youtube, seo
 
@@ -53,6 +53,54 @@ def meta(s, music=None):
     return {"title": seo.title(s), "description": desc, "tags": seo.tags(s)}
 
 
+def block_track(track, vid):
+    """Never use this music again: a copyright claim blocked a video that used it."""
+    if not track: return
+    b = load(STATE / "music_blocked.json", {})
+    if track not in b:
+        b[track] = {"video": vid, "date": str(today())}
+        save(STATE / "music_blocked.json", b)
+        log(f"music {track} blocked by a copyright claim on {vid}: removed from the library")
+
+
+def guard_claims(entry, out, script, m, when, public):
+    """YouTube checks every upload against Content ID within minutes, before it is public. If a claim blocks the video,
+    swap the music (same picture, same narration), upload again for the same slot and keep the blocked copy private."""
+    C = CFG["publish"]
+    wait, tries = C.get("claim_check_minutes", 12), C.get("claim_retries", 2)
+    for attempt in range(tries + 1):
+        vid, hit = entry["youtube"], []
+        for _ in range(max(1, wait)):
+            time.sleep(60)
+            hit = youtube.blocked(vid)
+            if hit: break
+        if not hit: return m
+        log(f"copyright claim: {vid} blocked in {len(hit)} countries (music {entry.get('music')})")
+        block_track(entry.get("music"), vid)
+        youtube.unschedule(vid)
+        entry.setdefault("claimed", []).append(vid)
+        if attempt == tries: raise Hold(f"video {entry['id']}: copyright claims blocked every music track tried ({', '.join(entry['claimed'])}); kept private")
+        info = make.remix(out, script, avoid=[entry.get("music")])
+        entry["music"] = info.get("music")
+        m = meta(script, entry["music"]); save(out / "meta.json", m)
+        entry["youtube"] = youtube.upload(out / "video.mp4", m, public, publish_at=when if public else None)
+        log(f"re-uploaded with {entry['music']}: https://youtube.com/shorts/{entry['youtube']}")
+    return m
+
+
+def sweep_claims():
+    """Recent videos a claim blocked after the fact: retire their music, so the mistake is made only once."""
+    recent = [h for h in history() if h.get("youtube") and h.get("status") == "scheduled"][-30:]
+    if not recent: return
+    ids = {h["youtube"]: h for h in recent}
+    items = youtube.call("GET", youtube.API + "/videos", params=dict(part="contentDetails", id=",".join(ids))).json().get("items", [])
+    for it in items:
+        if (it["contentDetails"].get("regionRestriction") or {}).get("blocked"):
+            h = ids[it["id"]]
+            log(f"BLOCKED by a copyright claim: {h['id']} https://youtube.com/shorts/{it['id']} (music {h.get('music')})")
+            block_track(h.get("music"), it["id"])
+
+
 def one(args, day, k, when):
     vid_id = video_id(day, k)
     out = ROOT / "out" / vid_id
@@ -81,6 +129,11 @@ def one(args, day, k, when):
     if youtube.connected():
         entry["youtube"] = youtube.upload(out / "video.mp4", m, public, publish_at=when if public else None)
         log(f"YouTube {'SCHEDULED ' + when.isoformat() if public else 'PRIVATE'}: https://youtube.com/shorts/{entry['youtube']}")
+        try: m = guard_claims(entry, out, script, m, when, public)
+        except Hold:
+            entry["status"] = "private"
+            with open(HISTORY, "a", encoding="utf8") as f: f.write(json.dumps(entry, ensure_ascii=False) + "\n")
+            raise
     entry["status"] = "scheduled" if public else "private"
     with open(HISTORY, "a", encoding="utf8") as f: f.write(json.dumps(entry, ensure_ascii=False) + "\n")
     if bad: raise Hold(f"video {vid_id} uploaded as PRIVATE for review:\n- " + "\n- ".join(bad))
@@ -104,6 +157,9 @@ def main():
         if not cid or (want and want != cid): sys.exit(f"Signed in to the wrong YouTube channel ({name}); expected {want}")
     try: learn.update()
     except Exception as e: log(f"learning skipped: {str(e)[:200]}")
+    if not args.dry_run and youtube.connected():
+        try: sweep_claims()
+        except Exception as e: log(f"claim sweep skipped: {str(e)[:200]}")
     errors = []
     for k, when in todo:
         if day_spent() > day_cap() - .6: errors.append(f"budget: stopped before video {k + 1} (${day_spent():.2f} spent today)"); break
