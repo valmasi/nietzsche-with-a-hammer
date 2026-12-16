@@ -1,175 +1,183 @@
 {
  "format": {
   "misunderstood": {
-   "n": 4,
-   "sum": 1.589
+   "n": 5,
+   "sum": 2.122
   },
   "life": {
    "n": 7,
-   "sum": 4.291
+   "sum": 4.172
   },
   "hammer": {
    "n": 6,
-   "sum": 2.456
+   "sum": 2.395
   },
   "never_said": {
-   "n": 2,
-   "sum": 0.786
+   "n": 3,
+   "sum": 1.497
   },
   "read_when": {
    "n": 7,
-   "sum": 3.877
+   "sum": 3.814
   }
  },
  "hook": {
   "contradiction": {
    "n": 7,
-   "sum": 3.35
+   "sum": 3.127
   },
   "shock_fact": {
-   "n": 6,
-   "sum": 2.778
+   "n": 7,
+   "sum": 3.398
   },
   "you": {
-   "n": 5,
-   "sum": 1.902
+   "n": 6,
+   "sum": 2.577
   },
   "myth": {
    "n": 5,
-   "sum": 3.008
+   "sum": 2.941
   },
   "question": {
    "n": 3,
-   "sum": 1.961
+   "sum": 1.957
   }
  },
  "mood": {
   "brooding": {
-   "n": 8,
-   "sum": 3.851
+   "n": 10,
+   "sum": 5.148
   },
   "tragic": {
    "n": 5,
-   "sum": 3.145
+   "sum": 3.069
   },
   "defiant": {
    "n": 2,
-   "sum": 0.459
+   "sum": 0.452
   },
   "tender": {
    "n": 10,
-   "sum": 5.154
+   "sum": 4.961
   },
   "sublime": {
    "n": 1,
-   "sum": 0.39
+   "sum": 0.37
   }
  },
  "topic": {
   "last_man": {
    "n": 1,
-   "sum": 0.511
+   "sum": 0.482
   },
   "unsold": {
    "n": 1,
-   "sum": 0.629
+   "sum": 0.596
   },
   "MA-483": {
    "n": 1,
-   "sum": 0.685
+   "sum": 0.661
   },
   "moral_system": {
    "n": 1,
-   "sum": 0.342
+   "sum": 0.343
   },
   "overthink": {
    "n": 1,
-   "sum": 0.771
+   "sum": 0.73
   },
   "amor_fati": {
    "n": 1,
-   "sum": 0.39
+   "sum": 0.37
   },
   "FW-290": {
    "n": 1,
-   "sum": 0.117
+   "sum": 0.109
   },
   "lost_why": {
    "n": 1,
-   "sum": 0.804
+   "sum": 0.791
   },
   "metamorphoses": {
    "n": 1,
-   "sum": 0.492
+   "sum": 0.457
   },
   "childhood": {
    "n": 1,
-   "sum": 0.412
+   "sum": 0.375
   },
   "change": {
    "n": 1,
-   "sum": 0.64
+   "sum": 0.634
   },
   "GM-III-28": {
    "n": 1,
-   "sum": 0.731
+   "sum": 0.718
   },
   "turin": {
    "n": 1,
-   "sum": 0.825
+   "sum": 0.823
   },
   "comfort": {
    "n": 1,
-   "sum": 0.598
+   "sum": 0.57
   },
   "M-Vorrede-5": {
    "n": 1,
-   "sum": 0.438
+   "sum": 0.432
   },
   "professor": {
    "n": 1,
-   "sum": 0.644
+   "sum": 0.623
   },
   "regret": {
    "n": 1,
-   "sum": 0.329
+   "sum": 0.305
   },
   "GT-5": {
    "n": 1,
-   "sum": 0.212
+   "sum": 0.196
   },
   "war": {
    "n": 1,
-   "sum": 0.502
+   "sum": 0.48
   },
   "alone": {
    "n": 1,
-   "sum": 0.487
+   "sum": 0.466
   },
   "GD-Sprueche-33": {
    "n": 1,
-   "sum": 0.273
+   "sum": 0.279
   },
   "recurrence_rock": {
    "n": 1,
-   "sum": 0.533
+   "sum": 0.511
   },
   "tribe": {
    "n": 1,
-   "sum": 0.444
+   "sum": 0.377
   },
   "crowd": {
    "n": 1,
-   "sum": 0.248
+   "sum": 0.318
   },
   "perspectivism": {
    "n": 1,
-   "sum": 0.196
+   "sum": 0.154
   },
   "sister": {
    "n": 1,
-   "sum": 0.746
+   "sum": 0.764
+  },
+  "dance": {
+   "n": 1,
+   "sum": 0.777
+  },
+  "god_dead": {
+   "n": 1,
+   "sum": 0.659
   }
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }
