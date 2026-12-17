@@ -1,10 +1,10 @@
-* **Publish Slot**: Both slots perform evenly (14 tested each); 16:07 yielded the highest scores (0.823, 0.791), while 20:07 edged ahead on subscribers (22 vs 21).
-* **Formats**: Prioritize biographical "life" (4 of 7 scored ≥0.596; 14 subs) and "read_when" (4 of 7 scored ≥0.570; 18 shares). "hammer" is swingy (2 of 6 ≥0.661). "misunderstood" mostly struggles (4 of 5 ≤0.482). Keep testing "never_said" after a recent breakout (1 of 3 scored 0.777).
-* **Length & Pacing**: Keep philosophical scripts under 47s (6 of 7 scored ≥0.570); the 47–60s range consistently fails (8 of 9 scored ≤0.432). Durations over 60s belong strictly to biographical "life" (4 of 7 scored ≥0.596).
-* **Hooks**: "question" powers biography (2 of 2 "life" scored ≥0.764). "myth" is dependable (3 of 5 scored ≥0.623). "contradiction" sparks shares in "read_when" (12 shares across 3 videos). "shock_fact" underperforms (5 of 7 scored ≤0.480). "you" is volatile (3 of 6 scored ≥0.634).
-* **Music Mood**: Tragic powers biography (3 of 5 scored ≥0.596; 10 subs). Brooding (5 of 10 scored ≥0.570) and tender (4 of 10 scored ≥0.623) are reliable. Defiant leans cold (2 tested ≤0.343); keep testing.
-* **Endings**: Cut instantly on the final word of the quote to maximize completion rate.
+* **Publish Slot**: Both slots perform evenly (15 tests each); 16:07 leads average score (0.524 vs 0.476), while 20:07 edges subscribers (23 vs 22).
+* **Formats**: Prioritize biographical "life" (5 of 8 scored ≥0.583; 15 subs) and "read_when" (4 of 8 ≥0.553; 18 shares). "hammer" is volatile (2 of 6 ≥0.643). "misunderstood" leans cold (4 of 5 ≤0.495). Keep testing "never_said" (1 of 3 broke out at 0.767).
+* **Length & Pacing**: Keep philosophical scripts under 47s (7 of 8 scored ≥0.457). The 47–60s dead zone struggles (8 of 9 scored ≤0.427). Reserve durations over 60s for "life" and "misunderstood".
+* **Hooks**: "question" dominates biography (2 of 2 "life" scored ≥0.780). "myth" is dependable (3 of 5 scored ≥0.615). "contradiction" sparks shares in "read_when" (12 shares across 3 videos). "shock_fact" underperforms (5 of 7 scored ≤0.477). "you" is volatile (3 of 7 ≥0.632).
+* **Music Mood**: Tragic anchors "life" (4 of 6 scored ≥0.710). Brooding (6 of 11 scored ≥0.553) and tender (4 of 10 scored ≥0.615) are solid. Defiant leans cold (2 tested ≤0.332); keep testing.
+* **Endings**: Cut immediately on the quote's final spoken word to maximize completion rate.
 
 Next experiments:
-* **Bold**: Test a 70-second (210 words) "misunderstood" short with a myth hook and brooding music at 20:07.
-* **Small**: Test a 36-second (108 words) "read_when" short with a myth hook and tender music at 16:07.
+* **Bold**: Test a 70-second (210 words) "misunderstood" short using a myth hook and brooding music at 16:07.
+* **Small**: Test a 36-second (108 words) "read_when" short using a myth hook and tender music at 20:07.
