@@ -4,6 +4,8 @@
 - Nietzsche's words appear ONLY as `kind: "quote"` lines with a `sid` from the quote bank, and their `say` must be the bank's English
   translation word for word (you may use a contiguous part of it, at least 4 words). Never put words in his mouth anywhere else,
   never paraphrase him inside quotation marks, never write "Nietzsche said..." followed by anything that is not a bank quote.
+- Explaining a quote is our voice, not his: "He meant...", "Read it again...", or just say the thought. Never "He said... be free, for your
+  own sake" when those words are ours. Code and the fact check both reject it.
 - He gave no interviews and no recording of his voice exists. Never claim otherwise.
 - Facts about his life come only from the facts you are given. No invented dates, numbers, places, dialogue or feelings stated as fact
   ("he must have felt" is allowed only as clearly marked interpretation).

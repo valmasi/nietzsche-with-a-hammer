@@ -275,7 +275,34 @@ def clean(b, s):
     return dict(s, lines=lines), bad
 
 
-FACT = S({"claims": A(S({"claim": STR, "verdict": E("supported", "unsupported", "wrong", "interpretation"), "note": STR})), "pass": BOOL, "fixes": A(STR)})
+# "He said... <words>": the narrator announcing Nietzsche's own words. "He never said" and "he did not say" do not match, and a pause
+# after "wrote" is usually just drama ("Nietzsche wrote... and nobody read"), so other verbs count only before a colon or a quote mark.
+_WHO = r"\b(?:he|nietzsche|zarathustra)(?:\s+(?:once|also|later|then|simply|actually|really|even))?\s+"
+SPEECH = re.compile(_WHO + r"(?:(?:said|says)\s*(?:\.\.\.|[…:,—“\"])|(?:wrote|writes|asked|asks|warned|warns|told us|tells us|answered|answers|called it|calls it)\s*[:“\"])"
+                    r"[\s.…:,—“\"]*(.*)$", re.I)
+
+
+def misquotes(lines):
+    """Narrator lines that put words in Nietzsche's mouth which are not in the quote bank (2026-12-21: "He said... be delivered from it,
+    for your own sake" passed the critic and the fact check). Same shape as fact-check problems, so fix_facts rewrites them."""
+    real, out = [f" {_norm(q['english'])} " for q in bank().values()], []
+    for i, L in enumerate(lines):
+        if L["kind"] != "line": continue
+        m = SPEECH.search(L["say"])
+        if not m: continue
+        said, where = m[1], L["say"]
+        if len(_norm(said).split()) < 2:                  # "He said..." and the words come in the next line
+            nxt = lines[i + 1] if i + 1 < len(lines) else None
+            if not nxt or nxt["kind"] != "line": continue
+            said, where = nxt["say"], where + " / " + nxt["say"]
+        if _norm(said) and not any(f" {_norm(said)} " in q for q in real):
+            out.append({"claim": where, "verdict": "misquote", "note": "presents words Nietzsche did not write as his own"})
+    return out
+
+
+BLOCKING = ("wrong", "unsupported", "misquote")
+
+FACT = S({"claims": A(S({"claim": STR, "verdict": E("supported", "unsupported", "wrong", "misquote", "interpretation"), "note": STR})), "pass": BOOL, "fixes": A(STR)})
 
 
 def fact_check(b, s):
@@ -285,8 +312,12 @@ def fact_check(b, s):
 translations of his German text: do not check their wording, only whether the narration around them describes them correctly.
 For every other line, list each factual claim (dates, places, people, events, what he wrote or believed, where a quote comes from) and
 judge it: supported (reliable sources agree), unsupported (no good source), wrong (sources contradict it), or interpretation (an opinion
-clearly framed as reading/meaning, acceptable if it is a fair reading that scholars would recognise).
-pass = true only if nothing is wrong or unsupported. fixes: for each problem, the corrected wording.
+clearly framed as reading/meaning, acceptable if it is a fair reading that scholars would recognise), or misquote.
+misquote: a line NOT marked [quote] that gives listeners words as something Nietzsche said, wrote, asked or told us, when those words are
+neither in a [quote] line of this script nor in the background facts (e.g. "He said... do it for your own sake"). Explaining is fine
+("He meant...", "In other words...", "Read it again..."), so are "he never said that", naming what he wrote about, and a line that
+introduces the next [quote] line.
+pass = true only if nothing is wrong, unsupported or a misquote. fixes: for each problem, the corrected wording.
 Return JSON only, in this shape: {{"claims": [{{"claim": "...", "verdict": "...", "note": "..."}}], "pass": true, "fixes": ["..."]}}
 
 SCRIPT:
@@ -301,9 +332,10 @@ Background facts the writer was given (from the Stanford Encyclopedia of Philoso
 
 def fix_facts(b, s, fc):
     prompt = f"""This script failed the fact check. Rewrite ONLY the lines with problems, using the fixes (or cutting the claim), keep
-everything else identical, and return the complete script in the same JSON format.
+everything else identical, and return the complete script in the same JSON format. A "misquote" puts our words in Nietzsche's mouth:
+rewrite it openly as our reading ("He meant...", "Read it this way...", or simply state the thought), never with "he said" or "he wrote".
 
-Problems: {json.dumps([c for c in fc.get('claims', []) if c.get('verdict') in ('wrong', 'unsupported')], ensure_ascii=False)}
+Problems: {json.dumps([c for c in fc.get('claims', []) if c.get('verdict') in BLOCKING], ensure_ascii=False)}
 Fixes: {json.dumps(fc.get('fixes', []), ensure_ascii=False)}
 
 {_brief_text(b)}
@@ -339,12 +371,14 @@ def write(fmt=None, topic=None):
         if not bad: script = s; log(f"  using the {name} script"); break
         log(f"  {name} script rejected: {bad}")
     if not script: raise Hold("no script passed the rules")
-    for attempt in range(2):
+    for attempt in range(3):
         fc = fact_check(b, script)
-        probs = [c for c in fc.get("claims", []) if c.get("verdict") in ("wrong", "unsupported")]
+        fc["claims"] = fc.get("claims", []) + misquotes(script["lines"])
+        probs = [c for c in fc["claims"] if c.get("verdict") in BLOCKING]
         log(f"  fact check: {len(fc.get('claims', []))} claims, {len(probs)} problems")
         if fc.get("pass") and not probs: break
-        if attempt == 1: raise Hold("fact check failed twice: " + "; ".join(c["claim"][:80] for c in probs[:3]))
+        for c in probs: log(f"    {c['verdict']}: {c['claim'][:140]}")
+        if attempt == 2: raise Hold("fact check failed three times: " + "; ".join(c["claim"][:80] for c in probs[:3]))
         s2, bad = clean(b, fix_facts(b, script, fc))
         if bad: raise Hold(f"fact fix broke the rules: {bad}")
         script = s2
