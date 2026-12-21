@@ -2,6 +2,7 @@
 python -m pipeline.quotes build      -> data/quotes.json from data/seeds.json (adds what is missing)
 python -m pipeline.quotes check "German text" SECTION-ID"""
 import difflib, json, re, sys, unicodedata
+import concurrent.futures as cf
 from .core import *
 
 CORPUS = ROOT / "data/corpus"
@@ -68,15 +69,23 @@ SECTION TEXT:
 
 
 def build():
-    bank = load(QUOTES, {})
+    bank, todo = load(QUOTES, {}), []
     for sid, hint in load(ROOT / "data/seeds.json"):
         if sid in bank: continue
-        text = corpus().get(sid)
-        if not text: log(f"  no section {sid} in the corpus"); continue
+        if corpus().get(sid): todo.append((sid, hint))
+        else: log(f"  no section {sid} in the corpus")
+
+    def one(job):
+        sid, hint = job
         title, year = book(sid)
         try:
-            d, _ = ask(CFG["models"]["think"], BUILD.format(book=f"{title} ({year})", sid=sid, hint=hint, text=text[:12000]), SCHEMA, temperature=.3)
-        except Exception as e: log(f"  {sid}: {e}"); continue
+            return ask(CFG["models"]["think"], BUILD.format(book=f"{title} ({year})", sid=sid, hint=hint, text=corpus()[sid][:12000]), SCHEMA, temperature=.3)[0]
+        except Exception as e: log(f"  {sid}: {e}")
+
+    with cf.ThreadPoolExecutor(6) as ex: answers = list(ex.map(one, todo))
+    for (sid, _), d in zip(todo, answers):
+        if not d: continue
+        title, year = book(sid)
         score = found(d["german"], sid)
         if score < .97: log(f"  {sid}: German not found word for word ({score:.0%}), skipped"); continue
         d.update(sid=sid, book=title, year=year, verified=round(score, 3))

@@ -34,7 +34,7 @@ art:
 
 publish:
   mode: "auto"                   # auto = public when every gate passes | review = upload private and ask
-  per_day: 2                     # owner: 2 a day for the first 2 weeks, then 4
+  per_day: 4                     # owner: 2 a day from 2026-12-02, then 4 (since 2026-12-21)
   slots_utc: [16, 20, 0, 12]     # the first per_day of these are used
   category_id: "27"              # Education
   language: "en"

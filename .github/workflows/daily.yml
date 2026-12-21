@@ -13,7 +13,7 @@ permissions: {contents: write}
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 200             # 4 videos a day take ~26 min each
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}

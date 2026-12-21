@@ -769,5 +769,445 @@
   "book": "Thus Spoke Zarathustra",
   "year": 1883,
   "verified": 1.0
+ },
+ "FW-Vorrede-3": {
+  "german": "Erst der grosse Schmerz ist der letzte Befreier des Geistes, als der Lehrmeister des grossen Verdachtes , der aus jedem U ein X macht, ein ächtes rechtes X, das heisst den vorletzten Buchstaben vor dem letzten… Erst der grosse Schmerz, jener lange langsame Schmerz, der sich Zeit nimmt, in dem wir gleichsam wie mit grünem Holze verbrannt werden, zwingt uns Philosophen, in unsre letzte Tiefe zu steigen und alles Vertrauen, alles Gutmüthige, Verschleiernde, Milde, Mittlere, wohinein wir vielleicht vordem unsre Menschlichkeit gesetzt haben, von uns zu thun. Ich zweifle, ob ein solcher Schmerz „verbessert“ —; aber ich weiss, dass er uns vertieft .",
+  "english": "Only great pain is the ultimate liberator of the spirit, serving as the schoolmaster of great suspicion who turns every U into an X—a genuine, true X, meaning the penultimate letter before the last… Only great pain, that prolonged, slow pain that takes its time, in which we are burned as if with green firewood, compels us philosophers to descend into our ultimate depth and strip away all trust, all good-naturedness, veilings, mildness, and mediocrity in which we may have formerly placed our humanity. I doubt that such pain 'improves' us—; but I know that it deepens us.",
+  "cite": "The Gay Science (2nd edition, 1887), Preface §3",
+  "short": "Only great pain is the ultimate liberator of the spirit; it deepens us.",
+  "themes": [
+   "suffering",
+   "pain",
+   "philosophy",
+   "depth",
+   "liberation",
+   "scepticism",
+   "health"
+  ],
+  "context": "Added in 1886 for the book's second edition, this preface reflects on how chronic physical agony forces a genuine thinker to shed superficial comforts and cultivate radical intellectual suspicion.",
+  "translation_notes": "Nietzsche reverses the German idiom 'jemandem ein X für ein U vormachen' (to deceive someone by altering a Roman numeral V/U to an X); here, turning every 'U into an X' implies exposing illusions and transforming unexamined assumptions into unknown variables and critical questions. 'Das Mittlere' is rendered as 'mediocrity' or the middle-of-the-road compromises of conventional life.",
+  "sid": "FW-Vorrede-3",
+  "book": "The Gay Science",
+  "year": 1887,
+  "verified": 1.0
+ },
+ "EH-Klug-1": {
+  "german": "Etwas, das fehlschlägt, um so mehr bei sich in Ehren halten, weil es fehlschlug — das gehört eher schon zu meiner Moral.",
+  "english": "To hold something that fails in all the more honour within oneself because it failed — that belongs much rather to my morality.",
+  "cite": "Ecce Homo (1888), Why I Am So Clever §1",
+  "short": "To hold something that fails in all the more honour because it failed.",
+  "themes": [
+   "failure",
+   "morality",
+   "conscience",
+   "action",
+   "self-affirmation",
+   "guilt"
+  ],
+  "context": "At the opening of 'Why I Am So Clever', Nietzsche rejects guilt and remorse, arguing that the value of an action must not be judged by bad outcomes or tainted by pangs of conscience.",
+  "translation_notes": "'bei sich in Ehren halten' means to hold in honour or cherish within oneself; translating it literally preserves the inward refusal to disown one's own actions after an unfortunate outcome ('fehlschlägt').",
+  "sid": "EH-Klug-1",
+  "book": "Ecce Homo",
+  "year": 1888,
+  "verified": 1.0
+ },
+ "WS-323": {
+  "german": "Niemals der Reue Raum geben, sondern sich sofort sagen: diess hiesse ja der ersten Dummheit eine zweite zugesellen. — Hat man Schaden gestiftet, so sinne man darauf, Gutes zu stiften.",
+  "english": "Never give room to remorse, but say to yourself at once: this would simply add a second stupidity to the first. — If you have done harm, set your mind on doing good.",
+  "cite": "The Wanderer and His Shadow (1880), §323",
+  "short": "Never give room to remorse: this would simply add a second stupidity to the first.",
+  "themes": [
+   "remorse",
+   "guilt",
+   "action",
+   "morality",
+   "psychology",
+   "self-overcoming"
+  ],
+  "context": "In this concise aphorism entitled 'Remorse', Nietzsche attacks passive guilt and self-punishment, urging instead an active, forward-looking repair through positive deeds.",
+  "translation_notes": "'Raum geben' is rendered as 'give room to' rather than the weaker 'give in to', preserving the spatial imagery of opening one's mind to a feeling; 'zugesellen' literally means 'to attach as a companion' or 'add to'; and 'stiften' indicates actively instigating or bringing about, creating a sharp parallel between causing harm ('Schaden gestiftet') and doing good ('Gutes zu stiften').",
+  "sid": "WS-323",
+  "book": "The Wanderer and His Shadow",
+  "year": 1880,
+  "verified": 1.0
+ },
+ "M-297": {
+  "german": "Man verdirbt einen Jüngling am sichersten, wenn man ihn anleitet, den Gleichdenkenden höher zu achten, als den Andersdenkenden.",
+  "english": "The surest way to corrupt a youth is to instruct him to hold those who think like him higher than those who think differently.",
+  "cite": "Daybreak (1881), §297",
+  "short": "To corrupt a youth: teach him to prefer those who think like him.",
+  "themes": [
+   "education",
+   "conformity",
+   "youth",
+   "free spirit",
+   "individuality",
+   "thinking"
+  ],
+  "context": "In this standalone aphorism entitled 'Corruptive', Nietzsche warns that dogmatic education stunts intellectual development by prizing tribal conformity over independence of mind.",
+  "translation_notes": "'Jüngling' historically denotes an adolescent or young man on the cusp of adulthood, best captured as 'youth'; 'Gleichdenkenden' and 'Andersdenkenden' literally mean 'those thinking the same' and 'those thinking differently'.",
+  "sid": "M-297",
+  "book": "Daybreak",
+  "year": 1881,
+  "verified": 1.0
+ },
+ "FW-275": {
+  "german": "Was ist das Siegel der erreichten Freiheit? — Sich nicht mehr vor sich selber schämen.",
+  "english": "What is the seal of attained freedom? — No longer feeling ashamed before oneself.",
+  "cite": "The Gay Science (1882), Book III, §275",
+  "short": "No longer feeling ashamed before oneself.",
+  "themes": [
+   "freedom",
+   "shame",
+   "self-acceptance",
+   "liberation",
+   "psychology"
+  ],
+  "context": "This aphorism serves as the concise final entry of Book III of The Gay Science, defining true emancipation not as external independence, but as complete reconciliation with one's own conscience.",
+  "translation_notes": "'Siegel' refers to a seal of authenticity or confirmation, and 'sich ... schämen vor' conveys internal self-reproach or shrinking from one's own sight, translated here straightforwardly as 'feeling ashamed before oneself'.",
+  "sid": "FW-275",
+  "book": "The Gay Science",
+  "year": 1882,
+  "verified": 1.0
+ },
+ "FW-274": {
+  "german": "Was ist dir das Menschlichste? — Jemandem Scham ersparen.",
+  "english": "What is most humane to you? — To spare someone shame.",
+  "cite": "The Gay Science (1882), Book III, §274",
+  "short": "What is most humane to you? To spare someone shame.",
+  "themes": [
+   "humanity",
+   "shame",
+   "tact",
+   "dignity",
+   "compassion",
+   "ethics"
+  ],
+  "context": "In a sequence of brief, catechistic questions concluding Book III, Nietzsche defines the height of humane conduct as preserving another person's self-respect by shielding them from humiliation.",
+  "translation_notes": "\"Das Menschlichste\" can mean both \"what is most human\" and \"what is most humane\"; translating it as \"most humane\" conveys the refined ethical sensitivity and benevolence Nietzsche implies in sparing another person's dignity.",
+  "sid": "FW-274",
+  "book": "The Gay Science",
+  "year": 1882,
+  "verified": 1.0
+ },
+ "JGB-116": {
+  "german": "Die grossen Epochen unsres Lebens liegen dort, wo wir den Muth gewinnen, unser Böses als unser Bestes umzutaufen.",
+  "english": "The great epochs of our life arrive at the point where we summon the courage to rebaptize our evil as our best.",
+  "cite": "Beyond Good and Evil (1886), Part Four: Epigrams and Interludes §116",
+  "short": "summon the courage to rebaptize our evil as our best",
+  "themes": [
+   "transformation",
+   "morality",
+   "psychology",
+   "courage",
+   "self-overcoming"
+  ],
+  "context": "Placed among the aphorisms of Part Four, this line reflects Nietzsche's core psychological claim that true personal maturation requires embracing and transmuting one's disavowed, aggressive, or 'evil' drives into vital strengths.",
+  "translation_notes": "The verb 'umzutaufen' literally means 'to rebaptize' or 'to rechristen,' deploying a provocative theological metaphor to describe the revaluation of drives conventionally condemned as sinful ('Böses') into one's most fruitful capacities ('Bestes').",
+  "sid": "JGB-116",
+  "book": "Beyond Good and Evil",
+  "year": 1886,
+  "verified": 1.0
+ },
+ "JGB-169": {
+  "german": "Viel von sich reden kann auch ein Mittel sein, sich zu verbergen.",
+  "english": "Talking a great deal about oneself can also be a means of concealing oneself.",
+  "cite": "Beyond Good and Evil (1886), Epigrams and Interludes §169",
+  "short": "Talking a great deal about oneself can also conceal oneself.",
+  "themes": [
+   "psychology",
+   "masks",
+   "deception",
+   "self-concealment",
+   "communication"
+  ],
+  "context": "Located in the collection of aphorisms in Chapter 4, this psychological insight observes that effusive self-disclosure can paradoxically function as a camouflage to shield one's genuine thoughts and vulnerability.",
+  "translation_notes": "'Mittel' is translated as 'means' rather than merely 'way' to capture the instrumental quality of the tactic, and 'sich verbergen' reflexively emphasizes the deliberate act of hiding or masking oneself.",
+  "sid": "JGB-169",
+  "book": "Beyond Good and Evil",
+  "year": 1886,
+  "verified": 1.0
+ },
+ "JGB-290": {
+  "german": "Jeder tiefe Denker fürchtet mehr das Verstanden-werden, als das Missverstanden-werden. Am Letzteren leidet vielleicht seine Eitelkeit; am Ersteren aber sein Herz, sein Mitgefühl, welches immer spricht: „ach, warum wollt ihr es auch so schwer haben, wie ich?“",
+  "english": "Every profound thinker fears being understood more than being misunderstood. From the latter his vanity perhaps suffers; from the former, however, his heart, his compassion, which constantly says: 'Ah, why do you too want to have it as hard as I do?'",
+  "cite": "Beyond Good and Evil (1886), Part IX: What Is Noble? §290",
+  "short": "Every profound thinker fears being understood more than being misunderstood.",
+  "themes": [
+   "philosophy",
+   "suffering",
+   "solitude",
+   "compassion",
+   "vanity",
+   "depth"
+  ],
+  "context": "Located in the final part of Beyond Good and Evil ('What Is Noble?'), this aphorism reflects on the existential isolation of true thinkers, suggesting that their greatest dread is not injured ego from neglect, but the painful knowledge that anyone who truly grasps their path must endure the same severe suffering.",
+  "translation_notes": "Nietzsche hyphenates the verbal nouns 'Verstanden-werden' and 'Missverstanden-werden' to emphasize the passive experience of being apprehended by another mind, rendered here as gerunds ('being understood' / 'being misunderstood'). 'Mitgefühl' is translated as 'compassion' rather than 'pity' (Mitleid) to highlight fellow-feeling and shared suffering, and the colloquial idiom 'es so schwer haben' is kept direct ('have it as hard').",
+  "sid": "JGB-290",
+  "book": "Beyond Good and Evil",
+  "year": 1886,
+  "verified": 1.0
+ },
+ "FW-173": {
+  "german": "Wer sich tief weiss, bemüht sich um Klarheit; wer der Menge tief scheinen möchte, bemüht sich um Dunkelheit. Denn die Menge hält Alles für tief, dessen Grund sie nicht sehen kann: sie ist so furchtsam und geht so ungern in’s Wasser.",
+  "english": "Whoever knows himself to be deep strives for clarity; whoever wants to seem deep to the crowd strives for obscurity. For the crowd takes everything whose bottom it cannot see to be deep: it is so timid and so reluctant to go into the water.",
+  "cite": "The Gay Science (1882), Book III, §173",
+  "short": "Whoever knows himself to be deep strives for clarity",
+  "themes": [
+   "clarity",
+   "obscurity",
+   "depth",
+   "the crowd",
+   "style",
+   "intellect"
+  ],
+  "context": "In Book III of The Gay Science, Nietzsche mocks philosophical obscurantism, arguing that truly profound minds aim for transparency while pretenders cultivate murkiness to exploit the crowd's fear of the unknown.",
+  "translation_notes": "'Wer sich tief weiss' literally means 'whoever knows himself [to be] deep'. 'Grund' plays on both 'bottom' (of a body of water) and 'ground/reason', reinforcing the concluding metaphor of wading into murky water.",
+  "sid": "FW-173",
+  "book": "The Gay Science",
+  "year": 1882,
+  "verified": 1.0
+ },
+ "FW-312": {
+  "german": "Ich habe meinem Schmerze einen Namen gegeben und rufe ihn „Hund“, — er ist ebenso treu, ebenso zudringlich und schamlos, ebenso unterhaltend, ebenso klug, wie jeder andere Hund — und ich kann ihn anherrschen und meine bösen Launen an ihm auslassen: wie es Andere mit ihren Hunden, Dienern und Frauen machen.",
+  "english": "I have given my pain a name and call it “dog”—it is just as faithful, just as obtrusive and shameless, just as entertaining, just as clever as any other dog—and I can bark at it and vent my bad moods on it, as others do with their dogs, servants, and wives.",
+  "cite": "The Gay Science (1882), Book IV, §312",
+  "short": "I have given my pain a name and call it “dog”",
+  "themes": [
+   "pain",
+   "suffering",
+   "psychology",
+   "humor",
+   "coping",
+   "self-mastery"
+  ],
+  "context": "In Book IV ('Sanctus Januarius'), Nietzsche personifies his chronic physical suffering as a domestic pet to domesticate and master it with ironic detachment.",
+  "translation_notes": "'Anherrschen' literally means to address harshly or order around aggressively like a master; rendering it with 'bark at' retains both the canine motif and the domineering tone. 'Zudringlich' is translated as 'obtrusive' or 'pushy' to convey the relentless, uninvited persistence of physical pain.",
+  "sid": "FW-312",
+  "book": "The Gay Science",
+  "year": 1882,
+  "verified": 1.0
+ },
+ "MA-71": {
+  "german": "Dazu giebt er dem Menschen die Hoffnung: sie ist in Wahrheit das übelste der Uebel, weil sie die Qual der Menschen verlängert.",
+  "english": "To this end he gives man hope: it is in truth the most evil of evils, because it prolongs human torment.",
+  "cite": "Human, All Too Human (1878), §71",
+  "short": "Hope is in truth the most evil of evils, because it prolongs human torment.",
+  "themes": [
+   "hope",
+   "suffering",
+   "mythology",
+   "illusion",
+   "pessimism",
+   "existentialism"
+  ],
+  "context": "Reinterpreting the myth of Pandora's jar in the second chapter of the book, Nietzsche unmasks hope not as a divine consolation, but as a cruel device designed to keep mortals enduring endless suffering.",
+  "translation_notes": "The superlative 'übelste der Uebel' directly echoes the noun 'Uebel' (evils, ills, banes); rendering it as 'the most evil of evils' retains the stylistic polyptoton better than the idiomatic but flatter 'the worst of evils'.",
+  "sid": "MA-71",
+  "book": "Human, All Too Human",
+  "year": 1878,
+  "verified": 1.0
+ },
+ "Za-I-Baum": {
+  "german": "Aber es ist mit dem Menschen wie mit dem Baume. Je mehr er hinauf in die Höhe und Helle will, um so stärker streben seine Wurzeln erdwärts, abwärts, in’s Dunkle, Tiefe, — in’s Böse.",
+  "english": "Yet it is with man as with the tree. The more he wants to rise upward into height and light, the more forcefully his roots strive earthward, downward, into the dark, the deep, — into evil.",
+  "cite": "Thus Spoke Zarathustra (1883), Part I, On the Tree on the Mountainside",
+  "short": "The more he rises toward light, the deeper his roots strive into darkness.",
+  "themes": [
+   "ambition",
+   "evil",
+   "growth",
+   "psychology",
+   "self-overcoming",
+   "shadow",
+   "sublimation"
+  ],
+  "context": "Zarathustra consoles an ambitious youth overwhelmed by his own inner turmoil, illustrating that any profound ascent toward spiritual nobility inevitably draws energy from and descends into one's darkest, most primal depths.",
+  "translation_notes": "Nietzsche pairs 'Höhe und Helle' (height and brightness/light) with 'Dunkle, Tiefe, — in’s Böse' (the dark, the deep, — into evil). Translating 'in’s Böse' as 'into evil' preserves the deliberate moral shock value Zarathustra delivers to reveal that creative elevation cannot sever itself from base, dangerous drives.",
+  "sid": "Za-I-Baum",
+  "book": "Thus Spoke Zarathustra",
+  "year": 1883,
+  "verified": 1.0
+ },
+ "Za-I-Schaffender": {
+  "german": "Frei wovon? Was schiert das Zarathustra! Hell aber soll mir dein Auge künden: frei wozu ?",
+  "english": "Free from what? What does Zarathustra care about that! Brightly, however, your eye should announce to me: free for what?",
+  "cite": "Thus Spoke Zarathustra (1883), Part I, On the Way of the Creator",
+  "short": "Free from what? What does Zarathustra care! Free for what?",
+  "themes": [
+   "freedom",
+   "creation",
+   "individuality",
+   "purpose",
+   "solitude",
+   "self-overcoming"
+  ],
+  "context": "Speaking to those who wish to leave the herd for solitude, Zarathustra warns that negative freedom (emancipation from a master) is empty without positive freedom (creative purpose and self-legislation).",
+  "translation_notes": "\"Was schiert das Zarathustra\" uses the slightly archaic colloquial verb 'scheren' meaning 'to concern' or 'to care about'; 'künden' is an elevated, archaic poetic verb meaning to herald, announce, or proclaim, contrasting deliberate purpose with mere liberation.",
+  "sid": "Za-I-Schaffender",
+  "book": "Thus Spoke Zarathustra",
+  "year": 1883,
+  "verified": 1.0
+ },
+ "FW-239": {
+  "german": "Ein einziger freudloser Mensch genügt schon, um einem ganzen Hausstande dauernden Missmuth und trüben Himmel zu machen; und nur durch ein Wunder geschieht es, dass dieser Eine fehlt! — Das Glück ist lange nicht eine so ansteckende Krankheit, — woher kommt das?",
+  "english": "A single joyless person is quite enough to cast lasting discontent and overcast skies over an entire household; and only by a miracle is this one person ever missing! — Happiness is nowhere near as contagious a disease — why is that?",
+  "cite": "The Gay Science (1882), Book III, §239",
+  "short": "A single joyless person suffices to bring lasting gloom upon an entire household.",
+  "themes": [
+   "joy",
+   "unhappiness",
+   "psychology",
+   "contagion",
+   "family",
+   "human nature"
+  ],
+  "context": "In Book III of The Gay Science, Nietzsche reflects on domestic and interpersonal dynamics, wondering why negative temperaments spread so effortlessly compared to the fragile transmission of joy.",
+  "translation_notes": "'Missmuth' (modern 'Missmut') denotes ill humor, peevishness, or discontent; paired with 'trüben Himmel' ('cloudy skies'), it establishes a metaphor of domestic weather that was kept literal as 'discontent and overcast skies'.",
+  "sid": "FW-239",
+  "book": "The Gay Science",
+  "year": 1882,
+  "verified": 1.0
+ },
+ "M-560": {
+  "german": "Man kann wie ein Gärtner mit seinen Trieben schalten und, was Wenige wissen, die Keime des Zornes, des Mitleidens, des Nachgrübelns, der Eitelkeit so fruchtbar und nutzbringend ziehen wie ein schönes Obst an Spalieren… Diess Alles steht uns frei: aber wie Viele wissen denn davon, dass uns diess frei steht? Glauben nicht die Meisten an sich wie an vollendete ausgewachsene Thatsachen ?",
+  "english": "One can deal with one's drives like a gardener and, as few know, cultivate the shoots of anger, pity, brooding, and vanity as fruitfully and profitably as fine fruit on an espalier… All this is open to us: but how many even know that this is open to us? Do not most people believe in themselves as completed, fully grown facts?",
+  "cite": "Daybreak (1881), Book V, §560",
+  "short": "One can cultivate one's drives like a gardener.",
+  "themes": [
+   "drives",
+   "self-cultivation",
+   "psychology",
+   "character",
+   "growth",
+   "agency",
+   "freedom"
+  ],
+  "context": "Near the end of Book V of Daybreak, Nietzsche challenges the fatalistic dogma—notably held by Schopenhauer—that human character is fixed and unalterable, arguing instead that our drives can be pruned, cultivated, and shaped like a garden.",
+  "translation_notes": "'Mit seinen Trieben schalten' conveys disposing of, directing, or managing one's drives, rendered here as 'deal with' or manage. 'Triebe' is kept as 'drives' in line with standard Nietzschean psychology, and 'Spalieren' is rendered accurately as 'espalier' (trellis-trained fruit trees).",
+  "sid": "M-560",
+  "book": "Daybreak",
+  "year": 1881,
+  "verified": 1.0
+ },
+ "MA-638": {
+  "german": "Wer nur einigermaassen zur Freiheit der Vernunft gekommen ist, kann sich auf Erden nicht anders fühlen, denn als Wanderer, — wenn auch nicht als Reisender nach einem letzten Ziele: denn dieses giebt es nicht. Wohl aber will er zusehen und die Augen dafür offen haben, was Alles in der Welt eigentlich vorgeht; desshalb darf er sein Herz nicht allzufest an alles Einzelne anhängen; es muss in ihm selber etwas Wanderndes sein, das seine Freude an dem Wechsel und der Vergänglichkeit habe.",
+  "english": "Whoever has attained even to some degree the freedom of reason can feel on earth as nothing other than a wanderer—though not as a traveler toward a final destination: for no such thing exists. Yet he certainly wants to look on and keep his eyes open to everything that actually goes on in the world; therefore he must not attach his heart too firmly to any individual thing; there must be something wandering within him that takes its joy in change and transience.",
+  "cite": "Human, All Too Human (1878), §638",
+  "short": "Whoever has attained any freedom of reason can only feel like a wanderer on earth.",
+  "themes": [
+   "free spirit",
+   "reason",
+   "transience",
+   "freedom",
+   "philosophy of life",
+   "detachment"
+  ],
+  "context": "As the concluding aphorism of the first volume of Human, All Too Human, this passage establishes the iconic Nietzschean metaphor of the free spirit as an unmoored wanderer who renounces teleological finality to embrace the flux of existence.",
+  "translation_notes": "Nietzsche deliberately contrasts 'Wanderer' (one who roams without a set destination) with 'Reisender' (a traveler heading toward an endpoint), highlighting his rejection of teleological metaphysics ('ein letztes Ziel').",
+  "sid": "MA-638",
+  "book": "Human, All Too Human",
+  "year": 1878,
+  "verified": 1.0
+ },
+ "Za-II-Mitleidige": {
+  "german": "Seit es Menschen giebt, hat der Mensch sich zu wenig gefreut: Das allein, meine Brüder, ist unsre Erbsünde! Und lernen wir besser uns freuen, so verlernen wir am besten, Andern wehe zu thun und Wehes auszudenken.",
+  "english": "Ever since human beings have existed, man has rejoiced far too little: that alone, my brothers, is our original sin! And if we learn better how to rejoice, we unlearn best of all how to cause pain to others and devise hurt.",
+  "cite": "Thus Spoke Zarathustra (1883), Part II, On the Pitying",
+  "short": "If we learn better how to rejoice, we unlearn causing pain to others.",
+  "themes": [
+   "joy",
+   "pity",
+   "suffering",
+   "original sin",
+   "cruelty",
+   "morality"
+  ],
+  "context": "Zarathustra challenges the moral elevation of pity and shared suffering, arguing that malice and cruelty are rooted in humanity's historic inability to cultivate joy.",
+  "translation_notes": "'Erbsünde' is the standard theological term for 'original sin' (literally 'inherited sin'), which Nietzsche intentionally redefines from disobedience into a chronic deficit of joy; 'sich freuen' emphasizes actively rejoicing rather than passive pleasure.",
+  "sid": "Za-II-Mitleidige",
+  "book": "Thus Spoke Zarathustra",
+  "year": 1883,
+  "verified": 1.0
+ },
+ "Za-II-Taranteln": {
+  "german": "Denn dass der Mensch erlöst werde von der Rache : das ist mir die Brücke zur höchsten Hoffnung und ein Regenbogen nach langen Unwettern.",
+  "english": "For that man be delivered from revenge: that to me is the bridge to the highest hope and a rainbow after long tempests.",
+  "cite": "Thus Spoke Zarathustra (1883), Part II, On the Tarantulas",
+  "short": "That man be delivered from revenge: that to me is the bridge to the highest hope.",
+  "themes": [
+   "revenge",
+   "justice",
+   "equality",
+   "ressentiment",
+   "redemption",
+   "hope"
+  ],
+  "context": "Zarathustra exposes the preachers of equality as bitter tarantulas whose thirst for justice is merely concealed ressentiment, arguing that human flourishing requires transcending vengefulness.",
+  "translation_notes": "The verb 'erlöst' evokes religious salvation or redemption (Erlösung), which Nietzsche deliberately reclaims from Christian theology to mean liberation from the poison of revenge itself; 'Unwettern' denotes violent storms or tempests.",
+  "sid": "Za-II-Taranteln",
+  "book": "Thus Spoke Zarathustra",
+  "year": 1883,
+  "verified": 1.0
+ },
+ "JGB-94": {
+  "german": "Reife des Mannes: das heisst den Ernst wiedergefunden haben, den man als Kind hatte, beim Spiel.",
+  "english": "A man's maturity: that means to have regained the seriousness one had as a child, at play.",
+  "cite": "Beyond Good and Evil (1886), Epigrams and Interludes §94",
+  "short": "Maturity: regaining the seriousness one had as a child, at play.",
+  "themes": [
+   "maturity",
+   "childhood",
+   "play",
+   "seriousness",
+   "psychology",
+   "becoming"
+  ],
+  "context": "Located in the aphoristic fourth chapter, 'Epigrams and Interludes', this maxim paradoxically redefines adulthood not as joyless duty, but as reclaiming the complete, absorbed devotion found in children's play.",
+  "translation_notes": "'Reife des Mannes' translates literally to 'maturity/ripeness of the man' (used in 19th-century German to signify reaching true adulthood); 'Ernst' (seriousness/earnestness) is preserved to maintain the stark, deliberate contrast with 'beim Spiel' (at play).",
+  "sid": "JGB-94",
+  "book": "Beyond Good and Evil",
+  "year": 1886,
+  "verified": 1.0
+ },
+ "EH-Weise-2": {
+  "german": "So in der That erscheint mir jetzt jene lange Krankheits-Zeit: ich entdeckte das Leben gleichsam neu, mich selber eingerechnet, ich schmeckte alle guten und selbst kleinen Dinge, wie sie Andre nicht leicht schmecken könnten, — ich machte aus meinem Willen zur Gesundheit, zum Leben , meine Philosophie… Denn man gebe Acht darauf: die Jahre meiner niedrigsten Vitalität waren es, wo ich aufhörte , Pessimist zu sein: der Instinkt der Selbst-Wiederherstellung verbot mir eine Philosophie der Armuth und Entmuthigung…",
+  "english": "That is indeed how that long period of sickness now appears to me: I discovered life afresh, as it were, myself included; I savoured all good and even small things in a way others could not easily savour them, — I made my will to health, to life, into my philosophy… For mark this well: the years of my lowest vitality were precisely when I ceased to be a pessimist; the instinct of self-restoration forbade me a philosophy of destitution and discouragement…",
+  "cite": "Ecce Homo (1888), Why I Am So Wise §2",
+  "short": "I made my will to health, to life, into my philosophy.",
+  "themes": [
+   "health",
+   "sickness",
+   "convalescence",
+   "pessimism",
+   "vitality",
+   "resilience"
+  ],
+  "context": "In the opening chapter of his intellectual autobiography, Nietzsche reflects on his long chronic illness, arguing that his physiological crisis forced an instinctive recovery that cured him of philosophical pessimism.",
+  "translation_notes": "\"Schmeckte\" is rendered as 'savoured' to capture both tasting and deeply appreciating life's nuanced pleasures, while \"Selbst-Wiederherstellung\" is translated as 'self-restoration' to convey the physiological drive of convalescence.",
+  "sid": "EH-Weise-2",
+  "book": "Ecce Homo",
+  "year": 1888,
+  "verified": 1.0
+ },
+ "FW-338": {
+  "german": "Das, woran wir am tiefsten und persönlichsten leiden, ist fast allen Anderen unverständlich und unzugänglich: darin sind wir dem Nächsten verborgen, und wenn er mit uns aus Einem Topfe isst. Ueberall aber, wo wir als Leidende bemerkt werden, wird unser Leiden flach ausgelegt; es gehört zum Wesen der mitleidigen Affection, dass sie das fremde Leid des eigentlich Persönlichen entkleidet : — unsre „Wohlthäter“ sind mehr als unsre Feinde die Verkleinerer unsres Werthes und Willens.",
+  "english": "What we suffer from most deeply and personally is incomprehensible and inaccessible to almost everyone: in this we remain hidden from our neighbour, even if he eats from the very same pot with us. But wherever we are noticed as sufferers, our suffering is interpreted shallowly; it belongs to the essence of the affect of pity that it strips another's distress of what is genuinely personal:—more than our enemies, our 'benefactors' are the diminishers of our worth and will.",
+  "cite": "The Gay Science (1882), Book IV, §338",
+  "short": "What we suffer from most deeply and personally is incomprehensible to almost everyone.",
+  "themes": [
+   "pity",
+   "suffering",
+   "individuality",
+   "solitude",
+   "compassion",
+   "morality"
+  ],
+  "context": "In Book IV of The Gay Science, Nietzsche launches a sharp critique of the cult of pity, arguing that intense suffering is an idiosyncratic, necessary driver of personal depth and renewal which sympathetic onlookers invariably misjudge and cheapen.",
+  "translation_notes": "\"Nächsten\" has been rendered as \"neighbour\" to retain the implicit critique of Christian altruism (neighbourly love); \"mitleidigen Affection\" is translated as \"affect of pity\" to capture its physiological and psychological character rather than merely passive sympathy; and \"Verkleinerer\" is translated as \"diminishers\" to preserve Nietzsche's active accusatory tone.",
+  "sid": "FW-338",
+  "book": "The Gay Science",
+  "year": 1882,
+  "verified": 1.0
  }
 }

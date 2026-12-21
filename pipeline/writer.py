@@ -38,37 +38,50 @@ def _pick(arms, stats, recent, k=1):
     return [a for _, a in sorted(scored, reverse=True)[:k]]
 
 
+def _fresh(ids, hist):
+    """Never-used options first, otherwise the ones that have waited longest (a third of them, so the order is not fixed).
+    A small library must not repeat a story within days just because a random draw landed on it (2026-12-19: 'war' again after 10 days)."""
+    last = {}
+    for i, h in enumerate(hist):
+        for x in [h.get("topic_id"), *h.get("sids", [])]: last[x] = i
+    new = [x for x in ids if x not in last]
+    return random.choice(new or sorted(ids, key=lambda x: last[x])[:max(1, len(ids) // 3)])
+
+
+# never drawn on their own as a bare Hammer quote: JGB-157 is on suicide (SCRIPT_RULES: avoid it), MA-71 calls hope an evil
+# and needs the careful frame of the "hope" concept in data/topics.json
+AVOID = {"JGB-157", "MA-71"}
+
+
+def _next(items, topic, hist):
+    by = {x["id"]: x for x in items}
+    return by.get(topic) or by[_fresh(list(by), hist)]
+
+
 def bank(): return load(ROOT / "data/quotes.json", {})
 def fakes(): return load(ROOT / "data/fakes.json", [])
 
 
 def brief(fmt=None, topic=None):
     L, hist = load(LEARN, {}), history()
-    recent_topics = {h.get("topic_id") for h in hist[-30:]}
-    recent_sids = {s for h in hist[-20:] for s in h.get("sids", [])}
     fmt = fmt or _pick(list(FORMATS), L.get("format", {}), {h.get("format") for h in hist[-2:]})[0]
     T = load(TOPICS)
     b = {"format": fmt, "hooks": _pick(list(HOOKS), L.get("hook", {}), {h.get("hook_type") for h in hist[-3:]}, 3)}
     B = bank()
     if fmt == "life":
-        opts = [x for x in T["life"] if x["id"] not in recent_topics] or T["life"]
-        t = next((x for x in T["life"] if x["id"] == topic), None) or random.choice(opts)
+        t = _next(T["life"], topic, hist)
         b.update(topic_id=t["id"], topic=t["title"], facts=t["facts"], sources=t["sources"], sids=[s for s in t["quotes"] if s in B])
     elif fmt == "misunderstood":
-        opts = [x for x in T["concepts"] if x["id"] not in recent_topics] or T["concepts"]
-        t = next((x for x in T["concepts"] if x["id"] == topic), None) or random.choice(opts)
+        t = _next(T["concepts"], topic, hist)
         b.update(topic_id=t["id"], topic=t["title"], angle=t["angle"], sids=[s for s in t["sids"] if s in B])
     elif fmt == "read_when":
-        opts = [x for x in T["situations"] if x["id"] not in recent_topics] or T["situations"]
-        t = next((x for x in T["situations"] if x["id"] == topic), None) or random.choice(opts)
+        t = _next(T["situations"], topic, hist)
         b.update(topic_id=t["id"], topic="Read this when " + t["when"], sids=[s for s in t["sids"] if s in B])
     elif fmt == "never_said":
-        opts = [x for x in fakes() if x["id"] not in recent_topics] or fakes()
-        t = next((x for x in fakes() if x["id"] == topic), None) or random.choice(opts)
+        t = _next(fakes(), topic, hist)
         b.update(topic_id=t["id"], topic="He never said: " + t["fake"][:60], fake=t, sids=[s for s in t["related"] if s in B] or ["GD-Sprueche-8"])
     else:
-        opts = [s for s in B if s not in recent_sids and s not in recent_topics] or list(B)
-        sid = topic if topic in B else random.choice(opts)
+        sid = topic if topic in B else _fresh([s for s in B if s not in AVOID], hist)
         b.update(topic_id=sid, topic=B[sid]["short"], sids=[sid])
     b["quotes"] = {s: {k: B[s][k] for k in ("english", "german", "cite", "context", "short")} for s in b["sids"]}
     return b

@@ -9,11 +9,12 @@ HELD = STATE / "held_on.txt"
 
 
 def slots_for(day):
-    """The publish times (UTC) for a day: the first per_day of slots_utc (an hour of 0 means midnight after that day)."""
+    """The publish times (UTC) for a day: the first per_day of slots_utc . Hours before the
+    daily run (it starts at 12:19 UTC) belong to the next morning: 0 is that midnight, 12 is noon the day after."""
     P = CFG["publish"]
     out = []
     for h in P["slots_utc"][:P["per_day"]]:
-        d = day + dt.timedelta(days=1) if h < 6 else day
+        d = day + dt.timedelta(days=1) if h <= 12 else day
         out.append(dt.datetime(d.year, d.month, d.day, h, 7, tzinfo=dt.timezone.utc))
     return out
 
