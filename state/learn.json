@@ -2,67 +2,67 @@
  "format": {
   "misunderstood": {
    "n": 8,
-   "sum": 4.176
+   "sum": 4.174
   },
   "life": {
    "n": 11,
-   "sum": 6.179
+   "sum": 6.273
   },
   "hammer": {
-   "n": 6,
-   "sum": 2.194
+   "n": 7,
+   "sum": 2.753
   },
   "never_said": {
-   "n": 5,
-   "sum": 2.572
+   "n": 6,
+   "sum": 2.957
   },
   "read_when": {
    "n": 10,
-   "sum": 4.881
+   "sum": 4.841
   }
  },
  "hook": {
   "contradiction": {
    "n": 11,
-   "sum": 5.056
+   "sum": 5.191
   },
   "shock_fact": {
    "n": 9,
-   "sum": 4.274
+   "sum": 4.247
   },
   "you": {
-   "n": 8,
-   "sum": 3.307
+   "n": 9,
+   "sum": 3.861
   },
   "myth": {
-   "n": 8,
-   "sum": 4.969
+   "n": 9,
+   "sum": 5.336
   },
   "question": {
    "n": 4,
-   "sum": 2.396
+   "sum": 2.363
   }
  },
  "mood": {
   "brooding": {
-   "n": 16,
-   "sum": 8.711
+   "n": 18,
+   "sum": 9.631
   },
   "tragic": {
    "n": 9,
-   "sum": 5.154
+   "sum": 5.26
   },
   "defiant": {
    "n": 2,
-   "sum": 0.352
+   "sum": 0.365
   },
   "tender": {
    "n": 12,
-   "sum": 5.457
+   "sum": 5.415
   },
   "sublime": {
    "n": 1,
-   "sum": 0.328
+   "sum": 0.327
   }
  },
  "topic": {
@@ -72,11 +72,11 @@
   },
   "unsold": {
    "n": 2,
-   "sum": 1.301
+   "sum": 1.275
   },
   "MA-483": {
    "n": 1,
-   "sum": 0.644
+   "sum": 0.639
   },
   "moral_system": {
    "n": 1,
@@ -84,39 +84,39 @@
   },
   "overthink": {
    "n": 2,
-   "sum": 1.037
+   "sum": 1.018
   },
   "amor_fati": {
    "n": 1,
-   "sum": 0.328
+   "sum": 0.327
   },
   "FW-290": {
    "n": 1,
-   "sum": 0.067
+   "sum": 0.08
   },
   "lost_why": {
    "n": 1,
-   "sum": 0.775
+   "sum": 0.745
   },
   "metamorphoses": {
    "n": 1,
-   "sum": 0.443
+   "sum": 0.435
   },
   "childhood": {
    "n": 1,
-   "sum": 0.341
+   "sum": 0.351
   },
   "change": {
    "n": 1,
-   "sum": 0.607
+   "sum": 0.601
   },
   "GM-III-28": {
    "n": 1,
-   "sum": 0.704
+   "sum": 0.718
   },
   "turin": {
    "n": 1,
-   "sum": 0.801
+   "sum": 0.794
   },
   "comfort": {
    "n": 1,
@@ -124,96 +124,104 @@
   },
   "M-Vorrede-5": {
    "n": 1,
-   "sum": 0.396
+   "sum": 0.405
   },
   "professor": {
    "n": 1,
-   "sum": 0.604
+   "sum": 0.586
   },
   "regret": {
    "n": 1,
-   "sum": 0.268
+   "sum": 0.27
   },
   "GT-5": {
    "n": 1,
-   "sum": 0.165
+   "sum": 0.187
   },
   "war": {
    "n": 2,
-   "sum": 0.779
+   "sum": 0.917
   },
   "alone": {
    "n": 1,
-   "sum": 0.411
+   "sum": 0.418
   },
   "GD-Sprueche-33": {
    "n": 1,
-   "sum": 0.218
+   "sum": 0.226
   },
   "recurrence_rock": {
    "n": 1,
-   "sum": 0.472
+   "sum": 0.493
   },
   "tribe": {
    "n": 1,
-   "sum": 0.315
+   "sum": 0.31
   },
   "crowd": {
    "n": 1,
-   "sum": 0.291
+   "sum": 0.304
   },
   "perspectivism": {
    "n": 1,
-   "sum": 0.108
+   "sum": 0.11
   },
   "sister": {
    "n": 1,
-   "sum": 0.759
+   "sum": 0.74
   },
   "dance": {
    "n": 1,
-   "sum": 0.771
+   "sum": 0.742
   },
   "god_dead": {
    "n": 1,
-   "sum": 0.651
+   "sum": 0.646
   },
   "wagner": {
    "n": 1,
-   "sum": 0.713
+   "sum": 0.69
   },
   "hell": {
    "n": 1,
-   "sum": 0.444
+   "sum": 0.443
   },
   "abyss": {
    "n": 1,
-   "sum": 0.571
+   "sum": 0.562
   },
   "salome": {
    "n": 1,
-   "sum": 0.409
+   "sum": 0.427
   },
   "pointless": {
    "n": 1,
-   "sum": 0.508
+   "sum": 0.502
   },
   "become": {
    "n": 1,
-   "sum": 0.786
+   "sum": 0.796
   },
   "illusions": {
    "n": 1,
-   "sum": 0.763
+   "sum": 0.764
   },
   "interpretation_power": {
    "n": 1,
-   "sum": 0.438
+   "sum": 0.463
   },
   "will_to_power": {
    "n": 1,
-   "sum": 0.856
+   "sum": 0.865
+  },
+  "cockroach": {
+   "n": 1,
+   "sum": 0.393
+  },
+  "GD-Sprueche-26": {
+   "n": 1,
+   "sum": 0.498
   }
  },
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }
