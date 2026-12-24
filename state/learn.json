@@ -1,162 +1,162 @@
 {
  "format": {
   "misunderstood": {
-   "n": 8,
-   "sum": 4.174
+   "n": 9,
+   "sum": 4.421
   },
   "life": {
-   "n": 11,
-   "sum": 6.273
+   "n": 12,
+   "sum": 6.784
   },
   "hammer": {
    "n": 7,
-   "sum": 2.753
+   "sum": 2.876
   },
   "never_said": {
    "n": 6,
-   "sum": 2.957
+   "sum": 2.972
   },
   "read_when": {
-   "n": 10,
-   "sum": 4.841
+   "n": 11,
+   "sum": 5.446
   }
  },
  "hook": {
   "contradiction": {
-   "n": 11,
-   "sum": 5.191
+   "n": 12,
+   "sum": 5.823
   },
   "shock_fact": {
-   "n": 9,
-   "sum": 4.247
+   "n": 10,
+   "sum": 4.732
   },
   "you": {
-   "n": 9,
-   "sum": 3.861
+   "n": 10,
+   "sum": 4.172
   },
   "myth": {
    "n": 9,
-   "sum": 5.336
+   "sum": 5.397
   },
   "question": {
    "n": 4,
-   "sum": 2.363
+   "sum": 2.375
   }
  },
  "mood": {
   "brooding": {
-   "n": 18,
-   "sum": 9.631
+   "n": 20,
+   "sum": 10.532
   },
   "tragic": {
-   "n": 9,
-   "sum": 5.26
+   "n": 10,
+   "sum": 5.757
   },
   "defiant": {
    "n": 2,
-   "sum": 0.365
+   "sum": 0.385
   },
   "tender": {
    "n": 12,
-   "sum": 5.415
+   "sum": 5.489
   },
   "sublime": {
    "n": 1,
-   "sum": 0.327
+   "sum": 0.336
   }
  },
  "topic": {
   "last_man": {
    "n": 1,
-   "sum": 0.433
+   "sum": 0.442
   },
   "unsold": {
    "n": 2,
-   "sum": 1.275
+   "sum": 1.278
   },
   "MA-483": {
    "n": 1,
-   "sum": 0.639
+   "sum": 0.642
   },
   "moral_system": {
    "n": 1,
-   "sum": 0.285
+   "sum": 0.293
   },
   "overthink": {
    "n": 2,
-   "sum": 1.018
+   "sum": 1.0
   },
   "amor_fati": {
    "n": 1,
-   "sum": 0.327
+   "sum": 0.336
   },
   "FW-290": {
    "n": 1,
-   "sum": 0.08
+   "sum": 0.092
   },
   "lost_why": {
    "n": 1,
-   "sum": 0.745
+   "sum": 0.753
   },
   "metamorphoses": {
    "n": 1,
-   "sum": 0.435
+   "sum": 0.431
   },
   "childhood": {
    "n": 1,
-   "sum": 0.351
+   "sum": 0.358
   },
   "change": {
    "n": 1,
-   "sum": 0.601
+   "sum": 0.62
   },
   "GM-III-28": {
    "n": 1,
-   "sum": 0.718
+   "sum": 0.726
   },
   "turin": {
    "n": 1,
-   "sum": 0.794
+   "sum": 0.799
   },
   "comfort": {
    "n": 1,
-   "sum": 0.54
+   "sum": 0.539
   },
   "M-Vorrede-5": {
    "n": 1,
-   "sum": 0.405
+   "sum": 0.393
   },
   "professor": {
    "n": 1,
-   "sum": 0.586
+   "sum": 0.589
   },
   "regret": {
    "n": 1,
-   "sum": 0.27
+   "sum": 0.287
   },
   "GT-5": {
    "n": 1,
-   "sum": 0.187
+   "sum": 0.194
   },
   "war": {
    "n": 2,
-   "sum": 0.917
+   "sum": 0.942
   },
   "alone": {
    "n": 1,
-   "sum": 0.418
+   "sum": 0.433
   },
   "GD-Sprueche-33": {
    "n": 1,
-   "sum": 0.226
+   "sum": 0.237
   },
   "recurrence_rock": {
    "n": 1,
-   "sum": 0.493
+   "sum": 0.478
   },
   "tribe": {
    "n": 1,
-   "sum": 0.31
+   "sum": 0.308
   },
   "crowd": {
    "n": 1,
@@ -164,64 +164,76 @@
   },
   "perspectivism": {
    "n": 1,
-   "sum": 0.11
+   "sum": 0.168
   },
   "sister": {
    "n": 1,
-   "sum": 0.74
+   "sum": 0.733
   },
   "dance": {
    "n": 1,
-   "sum": 0.742
+   "sum": 0.738
   },
   "god_dead": {
    "n": 1,
-   "sum": 0.646
+   "sum": 0.631
   },
   "wagner": {
    "n": 1,
-   "sum": 0.69
+   "sum": 0.698
   },
   "hell": {
    "n": 1,
-   "sum": 0.443
+   "sum": 0.464
   },
   "abyss": {
    "n": 1,
-   "sum": 0.562
+   "sum": 0.554
   },
   "salome": {
    "n": 1,
-   "sum": 0.427
+   "sum": 0.421
   },
   "pointless": {
    "n": 1,
-   "sum": 0.502
+   "sum": 0.507
   },
   "become": {
    "n": 1,
-   "sum": 0.796
+   "sum": 0.81
   },
   "illusions": {
    "n": 1,
-   "sum": 0.764
+   "sum": 0.772
   },
   "interpretation_power": {
    "n": 1,
-   "sum": 0.463
+   "sum": 0.462
   },
   "will_to_power": {
    "n": 1,
-   "sum": 0.865
+   "sum": 0.878
   },
   "cockroach": {
    "n": 1,
-   "sum": 0.393
+   "sum": 0.399
   },
   "GD-Sprueche-26": {
    "n": 1,
-   "sum": 0.498
+   "sum": 0.592
+  },
+  "pity": {
+   "n": 1,
+   "sum": 0.171
+  },
+  "illness": {
+   "n": 1,
+   "sum": 0.539
+  },
+  "saddle": {
+   "n": 1,
+   "sum": 0.488
   }
  },
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }

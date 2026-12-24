@@ -1,10 +1,10 @@
-* **Publish Slot**: 16:07 beats 20:07 in average score (0.521 vs 0.498) and subscribers (32 vs 29) across 40 videos; prioritize 16:07.
-* **Formats & Topics**: "Misunderstood" is surging (last 4 scored ≥0.562, including channel-best 0.865). "Life" excels on personal struggles (5 of 10 scored ≥0.586). "Read_when" drives shares (19 shares across 10 tests). "Hammer" leans weak (5 of 7 scored ≤0.498).
-* **Hooks**: "Myth" hooks dominate across formats (6 of 9 scored ≥0.562). "Question" hooks lean strong in "life" (2 of 2 scored ≥0.740; keep testing). "Shock_fact" leans weak (6 of 8 scored ≤0.435).
-* **Length & Pacing**: Short formats thrive under 47s (7 of 11 scored ≥0.540). The 47–60s range is a dead zone for short scripts (10 of 12 scored ≤0.463). Reserve 60s+ for "life" and "misunderstood".
-* **Music Mood**: Brooding drives top performers (9 of 17 scored ≥0.540). Tragic anchors "life" (4 of 8 scored ≥0.690). Defiant leans cold (2 of 2 scored ≤0.285; keep testing).
-* **Endings**: Cut immediately on the quote's final spoken word to maximize retention (top 4 videos averaged 77%+ watch rate).
+* **Publish Slot**: Withhold judging slots until each has 3 scored videos (00:07 has 1); 16:07 leans ahead of 20:07 (avg 0.521 vs 0.485 across 39 videos).
+* **Formats & Topics**: "Misunderstood" drives peaks (4 of 8 scored ≥0.631). "Life" is steady (6 of 11 scored ≥0.504). "Never_said" has strong upside (2 of 5 scored ≥0.738). "Hammer" leans weak (4 of 6 scored ≤0.393).
+* **Hooks**: "Myth" hooks lead consistently (6 of 8 scored ≥0.554). "Question" hooks lean elite in "life" (2 of 2 scored ≥0.733; keep testing). "Shock_fact" leans weak (6 of 9 scored ≤0.438).
+* **Length & Pacing**: Keep short formats under 47s (7 of 10 scored ≥0.539). The 47–60s range is a dead zone for short scripts (9 of 11 scored ≤0.462). Reserve 60s+ for "life" and "misunderstood".
+* **Music Mood**: Brooding powers top reach (10 of 17 scored ≥0.539). Tragic anchors "life" (4 of 9 scored ≥0.698). Defiant and sublime lean cold (1 test each, ≤0.336; keep testing).
+* **Endings**: Cut immediately on the quote’s final word to preserve watch retention (top videos average 75%+ watch rate).
 
 Next experiments:
-* **Bold**: Test a 30-second (90 words) "hammer" with defiant music and a myth hook at 16:07 to retest defiant mood under 47s.
-* **Small**: Test a 68-second (204 words) "life" video with a question hook and tragic music at 16:07 to test a third question hook.
+* **Bold**: Test a 70-second (210 words) "life" script at 00:07 with tragic music and a question hook to advance 00:07 testing toward 3 videos.
+* **Small**: Test a 28-second (84 words) "hammer" with defiant music and a myth hook at 16:07 to retest defiant mood under 47s.
