@@ -41,6 +41,13 @@ publish:
   claim_check_minutes: 12        # after each upload, watch this long for a Content ID block before trusting the slot
   claim_retries: 2               # new music this many times, then keep the video private and tell the owner
 
+# Owner's test since 2026-12-28: does a faster-spoken opening keep more people watching? One of the day's videos (the slot rotates) has
+# its opening (the hook and any line starting in the first 6 s) spoken faster. Results: state/opening_test.md, rewritten every day.
+# enabled: false ends the test.
+experiment:
+  enabled: true
+  opening_speed: 1.2             # 20% faster; the rest of the video keeps the normal voice
+
 # Hard spend limits (USD at list price). The Gemini key is shared with SongSpark, Plainly AI Daily and No Friction No Fire.
 max_usd_per_run: 2.50
 max_usd_per_day: 2.50            # owner's budget: £2 a day for everything

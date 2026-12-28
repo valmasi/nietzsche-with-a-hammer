@@ -113,7 +113,26 @@ def shape_pauses(a, words, nlines, pauses):
     return b, nw
 
 
-def narrate(lines, out, pauses=(), voice=None, tries=3):
+def quick_opening(a, words, lines, speed, kinds=(), upto=6.0):
+    """Speed up only the opening: the hook and every line that starts within the first `upto` seconds, stopping before Nietzsche's own
+    words, which keep their slow delivery. Same take and same pitch, cut in the silence between two lines, so nothing else changes.
+    Returns (audio, words, how many lines were sped up)."""
+    if abs(speed - 1) < .01: return a, words, 0
+    starts, ends = {}, {}
+    for w in words: starts.setdefault(w["li"], w["s"]); ends[w["li"]] = w["e"]
+    n = 1
+    while n < len(lines) and starts.get(n, 1e9) < upto and not (n < len(kinds) and kinds[n] == "quote"): n += 1
+    if n - 1 not in ends: return a, words, 0
+    cut = (ends[n - 1] + starts[n]) / 2 if n in starts else len(a) / SR
+    i = int(cut * SR)
+    head = faster(a[:i], speed)
+    gain = cut - len(head) / SR
+    nw = [dict(w, s=round(w["s"] / speed, 3), e=round(w["e"] / speed, 3)) if w["li"] < n else
+          dict(w, s=round(w["s"] - gain, 3), e=round(w["e"] - gain, 3)) for w in words]
+    return np.concatenate([head, a[i:]]), nw, n
+
+
+def narrate(lines, out, pauses=(), voice=None, tries=3, opening=1.0, kinds=()):
     """TTS the whole script once (consistent delivery), check every word was said, time every word."""
     text = " ".join(lines)
     best = None
@@ -132,6 +151,8 @@ def narrate(lines, out, pauses=(), voice=None, tries=3):
     ok, a, words, said = best
     if ok < .85: raise Hold(f"narration does not match the script ({ok:.0%} of words heard): {said[:200]}")
     a, words = shape_pauses(a, words, len(lines), set(pauses))
+    a, words, quick = quick_opening(a, words, lines, opening, kinds)
+    if quick: log(f"  opening at {opening}x: {quick} lines")
     lead = .12                                   # the first word starts almost at once: the hook cannot wait
     a = np.concatenate([np.zeros(int(lead * SR), np.float32), a])
     words = [dict(w, s=round(w["s"] + lead, 3), e=round(w["e"] + lead, 3)) for w in words]

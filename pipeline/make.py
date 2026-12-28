@@ -12,11 +12,13 @@ def make(out, script=None, workers=None):
     save(out / "script.json", script)
     lines = [L["say"].strip() for L in script["lines"]]
     vo = load(out / "voice.json")
-    if not vo or vo.get("lines") != lines:
+    opening = script.get("opening_speed", 1.0)
+    if not vo or vo.get("lines") != lines or vo.get("opening", 1.0) != opening:
         log("narration")
-        for p in out.glob("voice_raw*.wav"): p.unlink()
-        vo = voice.narrate(lines, out, [], voice=script.get("voice"))
-        vo["lines"] = lines
+        if not vo or vo.get("lines") != lines:              # a new opening speed alone reuses the paid take
+            for p in out.glob("voice_raw*.wav"): p.unlink()
+        vo = voice.narrate(lines, out, [], voice=script.get("voice"), opening=opening, kinds=[L.get("kind") for L in script["lines"]])
+        vo.update(lines=lines, opening=opening)
         save(out / "voice.json", vo)
     voice._model.clear()
     spec, cues, climax, spans = compose.build(script, vo)

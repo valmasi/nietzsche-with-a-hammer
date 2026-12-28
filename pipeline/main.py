@@ -102,6 +102,14 @@ def sweep_claims():
             block_track(h.get("music"), it["id"])
 
 
+def opening_speed(day, k):
+    """The opening-speed test (config experiment): one of the day's videos gets a faster opening. The slot moves on every day,
+    so after three days each publish time has had one and the slot cannot explain a difference."""
+    E = CFG.get("experiment") or {}
+    n = CFG["publish"]["per_day"]
+    return float(E.get("opening_speed", 1.0)) if E.get("enabled") and k == day.toordinal() % n else 1.0
+
+
 def one(args, day, k, when):
     vid_id = video_id(day, k)
     out = ROOT / "out" / vid_id
@@ -112,6 +120,7 @@ def one(args, day, k, when):
         script = writer.write(args.format, args.topic)
         script["seed"] = k * 13 + day.toordinal() % 11
         save(out / "script.json", script)
+    script["opening_speed"] = opening_speed(day, k)
     log(f"script: [{script['format']}] {script['title']} | {script['lines'][0]['say']}")
     info = make.make(out, script)
     bad, view = qa.gate(out, script, info["duration"])
@@ -122,7 +131,7 @@ def one(args, day, k, when):
              "topic_id": script.get("topic_id"), "hook": script["lines"][0]["say"], "hook_type": script.get("hook_type"),
              "sids": script.get("sids", []), "music_mood": script.get("music_mood"), "music": info.get("music"), "seconds": info["duration"],
              "paintings": [L.get("art") for L in script["lines"] if L.get("art")], "critic": script.get("critic", {}).get("scores"),
-             "viewer_score": view["score"], "cost_usd": round(spent["usd"], 3)}
+             "opening_speed": script["opening_speed"], "viewer_score": view["score"], "cost_usd": round(spent["usd"], 3)}
     if args.dry_run:
         log(f"DRY RUN: {out / 'video.mp4'}  gate: {'PASS' if not bad else bad}")
         return entry

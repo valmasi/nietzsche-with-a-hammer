@@ -95,6 +95,14 @@ def stats(ids):
     return out
 
 
+def retention(vid, seconds, start, at=(3, 6, 12)):
+    """Share of views still watching at these seconds (1.0 = every view; replays can push it above 1). {} while YouTube has no curve yet."""
+    d = call("GET", ANALYTICS, params=dict(ids="channel==MINE", startDate=start, endDate=str(dt.date.today()), metrics="audienceWatchRatio",
+             dimensions="elapsedVideoTimeRatio", filters="video==" + vid)).json()
+    rows = d.get("rows") or []
+    return {str(t): round(min(rows, key=lambda r: abs(r[0] - t / seconds))[1], 3) for t in at} if rows else {}
+
+
 def analytics(ids, start):
     """Watch-time numbers per video from the Analytics API (needs the yt-analytics.readonly scope)."""
     if not ids: return {}
