@@ -49,8 +49,9 @@ def _fresh(ids, hist):
 
 
 # never drawn on their own as a bare Hammer quote: JGB-157 is on suicide (SCRIPT_RULES: avoid it), MA-71 calls hope an evil
-# and needs the careful frame of the "hope" concept in data/topics.json
-AVOID = {"JGB-157", "MA-71"}
+# and needs the careful frame of the "hope" concept in data/topics.json; GM-I-13 (lambs and birds of prey) reads as praise of
+# predators without context; JGB-22 is about physicists and only supports the "interpretation_power" myth
+AVOID = {"JGB-157", "MA-71", "GM-I-13", "JGB-22"}
 
 
 def _next(items, topic, hist):

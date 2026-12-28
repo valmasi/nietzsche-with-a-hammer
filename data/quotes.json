@@ -366,7 +366,7 @@
    "vitality",
    "philosophy of life"
   ],
-  "context": "Opening Book IV ('Sanctus Januarius'), Nietzsche outlines the traits of 'preparatory human beings' who must reject comfortable bourgeois security and court risk to pursue genuine intellectual heroism.",
+  "context": "In Book IV ('Sanctus Januarius'), Nietzsche outlines the traits of 'preparatory human beings' who must reject comfortable bourgeois security and court risk to pursue genuine intellectual heroism.",
   "translation_notes": "The agricultural verb 'einzuernten' evokes an active reaping or harvesting of life's bounty; 'an den Vesuv' translates naturally as 'on Vesuvius' (referencing the active volcano overlooking the Bay of Naples).",
   "sid": "FW-283",
   "book": "The Gay Science",
@@ -1206,6 +1206,166 @@
   "context": "In Book IV of The Gay Science, Nietzsche launches a sharp critique of the cult of pity, arguing that intense suffering is an idiosyncratic, necessary driver of personal depth and renewal which sympathetic onlookers invariably misjudge and cheapen.",
   "translation_notes": "\"Nächsten\" has been rendered as \"neighbour\" to retain the implicit critique of Christian altruism (neighbourly love); \"mitleidigen Affection\" is translated as \"affect of pity\" to capture its physiological and psychological character rather than merely passive sympathy; and \"Verkleinerer\" is translated as \"diminishers\" to preserve Nietzsche's active accusatory tone.",
   "sid": "FW-338",
+  "book": "The Gay Science",
+  "year": 1882,
+  "verified": 1.0
+ },
+ "JGB-39": {
+  "german": "Glück und Tugend sind keine Argumente. Man vergisst aber gerne, auch auf Seiten besonnener Geister, dass Unglücklich-machen und Böse-machen ebensowenig Gegenargumente sind. Etwas dürfte wahr sein: ob es gleich im höchsten Grade schädlich und gefährlich wäre; ja es könnte selbst zur Grundbeschaffenheit des Daseins gehören, dass man an seiner völligen Erkenntniss zu Grunde gienge, — so dass sich die Stärke eines Geistes darnach bemässe, wie viel er von der „Wahrheit“ gerade noch aushielte, deutlicher, bis zu welchem Grade er sie verdünnt, verhüllt, versüsst, verdumpft, verfälscht nöthig hätte.",
+  "english": "Happiness and virtue are no arguments. But people readily forget, even on the side of more sober minds, that making someone unhappy or making someone evil are just as little counterarguments. Something could be true, even if it were harmful and dangerous in the highest degree; indeed, it could even belong to the fundamental constitution of existence that one would perish from full knowledge of it—such that the strength of a spirit would be measured by how much 'truth' it could barely still endure, or put more plainly, to what degree it required truth diluted, veiled, sweetened, muffled, falsified.",
+  "cite": "Beyond Good and Evil (1886), The Free Spirit §39",
+  "short": "Happiness and virtue are no arguments.",
+  "themes": [
+   "truth",
+   "virtue",
+   "happiness",
+   "free spirit",
+   "strength",
+   "suffering",
+   "philosophy"
+  ],
+  "context": "In Part Two of Beyond Good and Evil, Nietzsche divorces epistemic truth from human moral satisfaction, suggesting that genuine insight might be existentially destructive and that a mind's rank is determined by how much raw reality it can stomach without comforting delusions.",
+  "translation_notes": "Nietzsche puns on 'Grundbeschaffenheit' (fundamental nature/ground of existence) and 'zu Grunde gienge' (would perish / go to the ground). 'Verdumpft' captures deadening or stupefying truth to dull its sharp edges, matching the sensory verbs of alteration alongside 'versüsst' (sweetened) and 'verdünnt' (diluted).",
+  "sid": "JGB-39",
+  "book": "Beyond Good and Evil",
+  "year": 1886,
+  "verified": 1.0
+ },
+ "JGB-22": {
+  "german": "Man vergebe es mir als einem alten Philologen, der von der Bosheit nicht lassen kann, auf schlechte Interpretations-Künste den Finger zu legen: aber jene „Gesetzmässigkeit der Natur“, von der ihr Physiker so stolz redet, wie als ob — — besteht nur Dank eurer Ausdeutung und schlechten „Philologie“, — sie ist kein Thatbestand, kein „Text“, vielmehr nur eine naiv-humanitäre Zurechtmachung und Sinnverdrehung, mit der ihr den demokratischen Instinkten der modernen Seele sattsam entgegenkommt!",
+  "english": "Forgive me, as an old philologist who cannot resist the malice of pointing his finger at bad arts of interpretation: but that 'lawfulness of nature' of which you physicists speak so proudly, as though — — exists only thanks to your interpretation and bad 'philology' — it is no matter of fact, no 'text,' but rather only a naive-humanitarian contrivance and distortion of meaning, with which you pander amply to the democratic instincts of the modern soul!",
+  "cite": "Beyond Good and Evil (1886), On the Prejudices of Philosophers §22",
+  "short": "It is no matter of fact, no 'text' — only your interpretation.",
+  "themes": [
+   "science",
+   "physics",
+   "interpretation",
+   "philology",
+   "truth",
+   "democracy"
+  ],
+  "context": "In the opening chapter of Beyond Good and Evil, Nietzsche challenges the supposed neutrality of the natural sciences, arguing that physicists unwittingly project modern democratic ideals of equality before the law onto the physical universe.",
+  "translation_notes": "'Gesetzmässigkeit' denotes conformity to law or lawfulness, which Nietzsche contrasts with 'Thatbestand' (matter of fact / factual state of affairs) and 'Text' (unadulterated reality). 'Zurechtmachung' means a tailoring, trimming, or ideological contrivance, while 'sattsam entgegenkommen' implies pandering or catering more than enough to prevailing democratic sentiments.",
+  "sid": "JGB-22",
+  "book": "Beyond Good and Evil",
+  "year": 1886,
+  "verified": 1.0
+ },
+ "GM-II-3": {
+  "german": "„Man brennt Etwas ein, damit es im Gedächtniss bleibt: nur was nicht aufhört, weh zu thun , bleibt im Gedächtniss“ — das ist ein Hauptsatz aus der allerältesten (leider auch allerlängsten) Psychologie auf Erden.",
+  "english": "\"One burns something in so that it stays in the memory: only what never ceases to hurt stays in the memory\"—that is a cardinal maxim from the very oldest (and unfortunately also the longest-lasting) psychology on earth.",
+  "cite": "On the Genealogy of Morals (1887), Second Essay §3",
+  "short": "only what never ceases to hurt stays in the memory",
+  "themes": [
+   "memory",
+   "pain",
+   "cruelty",
+   "psychology",
+   "morality",
+   "conscience"
+  ],
+  "context": "Examining the prehistoric origins of conscience and guilt, Nietzsche argues that human beings had to establish memory and social accountability through brutal, pain-inflicting mnemotechnics.",
+  "translation_notes": "\"Einbrennen\" literally means to burn or brand into something; rendering it as 'burns in' retains the physical cruelty of branding. 'Hauptsatz' can mean a grammatical main clause or a foundational theorem/maxim, chosen here as 'cardinal maxim' to capture the psychological law Nietzsche is invoking.",
+  "sid": "GM-II-3",
+  "book": "On the Genealogy of Morals",
+  "year": 1887,
+  "verified": 1.0
+ },
+ "GM-II-16": {
+  "german": "Alle Instinkte, welche sich nicht nach Aussen entladen, wenden sich nach Innen — dies ist das, was ich die Verinnerlichung des Menschen nenne: damit wächst erst das an den Menschen heran, was man später seine „Seele“ nennt.",
+  "english": "All instincts that do not discharge outward turn inward—this is what I call the internalization of man: only through this does what is later called his 'soul' begin to grow in man.",
+  "cite": "On the Genealogy of Morals (1887), Second Essay §16",
+  "short": "All instincts that do not discharge outward turn inward.",
+  "themes": [
+   "bad conscience",
+   "psychology",
+   "instinct",
+   "soul",
+   "internalization",
+   "human nature"
+  ],
+  "context": "In the Second Essay's inquiry into the origin of guilt, Nietzsche argues that forcing wild, predatory human animals into peaceful society blocked their aggressive drives, causing those drives to turn against the self and invent both the human 'soul' and the bad conscience.",
+  "translation_notes": "Verinnerlichung literally means 'inwardization' or 'internalization' (the process of acquiring an inner psychological life). Entladen evokes a physical, energetic discharge of pressure. Heranwachsen captures the idea of the 'soul' as an organic growth or accretion grafted onto humanity rather than an eternal, metaphysical essence.",
+  "sid": "GM-II-16",
+  "book": "On the Genealogy of Morals",
+  "year": 1887,
+  "verified": 1.0
+ },
+ "GM-I-13": {
+  "german": "Dass die Lämmer den grossen Raubvögeln gram sind, das befremdet nicht: nur liegt darin kein Grund, es den grossen Raubvögeln zu verargen, dass sie sich kleine Lämmer holen. Und wenn die Lämmer unter sich sagen „diese Raubvögel sind böse; und wer so wenig als möglich ein Raubvogel ist, vielmehr deren Gegenstück, ein Lamm, — sollte der nicht gut sein?“ so ist an dieser Aufrichtung eines Ideals Nichts auszusetzen, sei es auch, dass die Raubvögel dazu ein wenig spöttisch blicken werden und vielleicht sich sagen: „ wir sind ihnen gar nicht gram, diesen guten Lämmern, wir lieben sie sogar: nichts ist schmackhafter als ein zartes Lamm.“",
+  "english": "That lambs hold a grudge against great birds of prey is hardly surprising: yet that is no reason to hold it against the great birds of prey that they carry off little lambs. And when the lambs say among themselves, 'these birds of prey are evil; and whoever is as little of a bird of prey as possible, but rather its opposite, a lamb—should he not be good?' there is nothing to reprove in the setting up of such an ideal, even if the birds of prey will look on somewhat mockingly and perhaps say to themselves: 'We harbor no grudge at all against these good lambs, we even love them: nothing is more delicious than a tender lamb.'",
+  "cite": "On the Genealogy of Morals (1887), First Essay §13",
+  "short": "That lambs hold a grudge against birds of prey is hardly surprising.",
+  "themes": [
+   "morality",
+   "ressentiment",
+   "nature",
+   "power",
+   "good and evil",
+   "fable"
+  ],
+  "context": "Nietzsche uses the parable of the lambs and birds of prey to illustrate how the weak weaponize morality by framing the natural strength of the powerful as an evil choice.",
+  "translation_notes": "'gram sind' literally means 'to bear a grudge' or 'to feel bitter resentment toward', capturing the affective root of slave morality (ressentiment); 'verargen' means to take amiss, resent, or hold something against someone as a fault.",
+  "sid": "GM-I-13",
+  "book": "On the Genealogy of Morals",
+  "year": 1887,
+  "verified": 1.0
+ },
+ "JGB-225": {
+  "german": "Im Menschen ist Geschöpf und Schöpfer vereint: im Menschen ist Stoff, Bruchstück, Überfluss, Lehm, Koth, Unsinn, Chaos; aber im Menschen ist auch Schöpfer, Bildner, Hammer-Härte, Zuschauer-Göttlichkeit und siebenter Tag: — versteht ihr diesen Gegensatz?",
+  "english": "In man, creature and creator are united: in man there is raw material, fragment, excess, clay, filth, nonsense, chaos; but in man there is also creator, sculptor, the hardness of the hammer, the divinity of the onlooker, and the seventh day: — do you understand this contrast?",
+  "cite": "Beyond Good and Evil (1886), Part Seven: Our Virtues, §225",
+  "short": "In man, creature and creator are united.",
+  "themes": [
+   "suffering",
+   "creation",
+   "pity",
+   "human nature",
+   "self-overcoming",
+   "art"
+  ],
+  "context": "In Part Seven of Beyond Good and Evil, Nietzsche critiques utilitarian and egalitarian drives to abolish suffering, arguing that genuine human greatness requires enduring distress because man is simultaneously the raw material to be broken and the artistic force that shapes it.",
+  "translation_notes": "'Bildner' carries the sense of a sculptor or plastic artist fashioning form out of formlessness. 'Koth' (archaic spelling of 'Kot') denotes dung, mud, or filth. 'Zuschauer-Göttlichkeit' literally means 'spectator-divinity' and, alongside 'siebenter Tag' (seventh day), evokes the Genesis motif of divine rest and contemplation over completed creation.",
+  "sid": "JGB-225",
+  "book": "Beyond Good and Evil",
+  "year": 1886,
+  "verified": 1.0
+ },
+ "FW-307": {
+  "german": "Dein neues Leben hat jene Meinung für dich getödtet, nicht deine Vernunft: du brauchst sie nicht mehr, und nun bricht sie in sich selbst zusammen, und die Unvernunft kriecht wie ein Gewürm aus ihr an’s Licht.",
+  "english": "Your new life has killed that opinion for you, not your reason: you no longer need it, and now it collapses in on itself, and unreason crawls out of it into the light like vermin.",
+  "cite": "The Gay Science (1882), Book IV, §307",
+  "short": "Your new life has killed that opinion for you, not your reason.",
+  "themes": [
+   "criticism",
+   "growth",
+   "reason",
+   "transformation",
+   "perspectivism",
+   "psychology"
+  ],
+  "context": "In Book IV ('Sanctus Januarius'), Nietzsche defends intellectual criticism not as cold objective refutation, but as an organic shedding of outgrown ideas driven by vital personal transformation.",
+  "translation_notes": "'Gewürm' denotes creeping worms, maggots, or vermin, conveying an image of organic decay rather than purely intellectual error; 'Unvernunft' is translated directly as 'unreason'.",
+  "sid": "FW-307",
+  "book": "The Gay Science",
+  "year": 1882,
+  "verified": 1.0
+ },
+ "FW-335": {
+  "german": "Aber warum hörst du auf die Sprache deines Gewissens? … Weisst du Nichts von einem intellectuellen Gewissen? Einem Gewissen hinter deinem „Gewissen“?",
+  "english": "But why do you listen to the voice of your conscience? … Do you know nothing of an intellectual conscience? A conscience behind your “conscience”?",
+  "cite": "The Gay Science (1882), Book IV, §335",
+  "short": "Do you know nothing of a conscience behind your conscience?",
+  "themes": [
+   "conscience",
+   "intellectual honesty",
+   "morality",
+   "self-knowledge",
+   "epistemology"
+  ],
+  "context": "In the famous aphorism 'Long Live Physics!', Nietzsche challenges Kantian universal morality and demands that thinkers investigate the psychological drives and unquestioned assumptions lurking behind moral intuitions.",
+  "translation_notes": "\"Sprache des Gewissens\" literally means the 'speech' or 'language' of conscience, translated naturally as 'voice of your conscience'. \"Intellectuellen Gewissen\" is Nietzsche's critical concept of an 'intellectual conscience'—a cognitive honesty that critically probes our gut moral instincts rather than revering them blindly.",
+  "sid": "FW-335",
   "book": "The Gay Science",
   "year": 1882,
   "verified": 1.0

@@ -1,10 +1,10 @@
-* **Publish Slot**: 16:07 and 20:07 perform equally well (both averaging ~0.51 across 37 videos combined). 00:07 is the channel's weakest slot (3 of 3 scored ≤0.348).
-* **Formats**: "Misunderstood" drives top peaks (top scores: 0.883, 0.862, 0.830). Daytime "life" is reliable (5 of 8 scored ≥0.544). "Never_said" shows strong upside (4 of 7 scored ≥0.558). "Hammer" leans cold (4 of 5 scored ≤0.414).
-* **Hooks**: "Myth" hooks succeed most consistently (6 of 9 scored ≥0.558). "Contradiction" hooks are dependable (6 of 10 scored ≥0.538). "Shock_fact" leans weak (6 of 8 scored ≤0.463).
-* **Length & Pacing**: Keep short formats under 48s (all 5 short scripts over 50s stalled at ≤0.493). Keep "life" and "misunderstood" between 64–76s (6 hits ≥0.708); 80s+ drags pacing down.
-* **Music Mood**: Brooding drives the highest peaks (channel's top 5 scores; 12 of 23 scored ≥0.549). Tragic anchors daytime "life" (3 of 6 scored ≥0.708). Tender leans cold (6 of 8 scored ≤0.463).
-* **Endings**: Cut immediately on the quote's final word to preserve retention.
+* **Length & Pacing**: Strong lean toward under 48 seconds (CLEAR better across 15 videos, gap +0.102). In contrast, 48–60s shows a strong lean toward lower retention and reach (CLEAR worse across 12 videos, gap -0.156). 60–77s is not proven, keep testing (n=22); 77s+ has too few tests (n=4).
+* **Formats & Topics**: Performance gaps among hammer, life, misunderstood, never_said, and read_when are not proven, keep testing.
+* **Hooks**: Differences between myth, contradiction, you, shock_fact, and question hooks are not proven, keep testing.
+* **Music Mood**: Variations between brooding, tragic, and tender are not proven, keep testing. Defiant (n=2) and sublime (n=1) have too few entries to assess.
+* **Publish Slot**: 16:07 versus 20:07 shows no clear difference (not proven, keep testing). 00:07 has too few data points (n=3) to judge.
+* **Endings**: Pacing impact from cutting immediately on the final word is not proven, keep testing clean cuts.
 
 Next experiments:
-* **Bold**: Test a 68-second (204 words) "misunderstood" script at 16:07 with tragic music and a contradiction hook to test tragic mood outside "life".
-* **Small**: Test a 30-second (90 words) "hammer" script at 16:07 with brooding music and a myth hook to see if sub-40s pacing lifts hammer performance.
+* **Bold**: Test a 65-second (195 words) "life" script at 16:07 with a question hook and tender music, testing narrative retention in the 60–77s tier.
+* **Small**: Test a 35-second (105 words) "hammer" script at 20:07 with a myth hook and brooding music to leverage the under-48s range.

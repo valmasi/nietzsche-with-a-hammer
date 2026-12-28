@@ -1,6 +1,6 @@
 """The daily learning loop: read every recent video's numbers, score it against the channel's own average,
 update what the writer should favour (themes, hooks, shapes, music), and rewrite the playbook in plain words."""
-import datetime as dt, json, math
+import datetime as dt, json, math, statistics
 from .core import *
 from . import youtube
 
@@ -74,6 +74,38 @@ def update_bandits(sc):
     return L
 
 
+MIN_GROUP = 6              # fewer scored videos than this can never prove anything about a group
+
+
+def _bucket(seconds):
+    return "?" if not seconds else "under 48 s" if seconds < 48 else "48-60 s" if seconds < 60 else "60-77 s" if seconds < 77 else "77 s or more"
+
+
+def evidence(M, sc):
+    """Every group against all the other videos, counted in code: the analyst used to count by eye and called midnight "the weakest slot"
+    after 3 videos, just before two midnight videos passed 1,000 views (2026-12-28). CLEAR = the gap is over twice its standard error."""
+    rows = [h for h in history() if h["id"] in sc]
+    dims = {"format": lambda h: h.get("format"), "hook": lambda h: h.get("hook_type"), "mood": lambda h: h.get("music_mood"),
+            "slot": lambda h: (h.get("slot") or "")[11:16] + " UTC", "length": lambda h: _bucket(h.get("seconds"))}
+    out = []
+    for dim, key in dims.items():
+        groups = {}
+        for h in rows: groups.setdefault(key(h), []).append(h)
+        for name, g in sorted(groups.items(), key=lambda kv: str(kv[0])):
+            a = [sc[h["id"]] for h in g]
+            b = [sc[h["id"]] for h in rows if key(h) != name]
+            views = [M.get(h["id"], {}).get("yt", {}) for h in g]
+            views = [v.get("views") or v.get("viewCount") or 0 for v in views]
+            gap = statistics.mean(a) - statistics.mean(b) if b else 0.0
+            verdict = "TOO FEW"
+            if len(a) >= MIN_GROUP and len(b) >= MIN_GROUP:
+                se = (statistics.variance(a) / len(a) + statistics.variance(b) / len(b)) ** .5
+                verdict = ("CLEAR " + ("better" if gap > 0 else "worse")) if abs(gap) > 2 * se else "NO CLEAR DIFFERENCE"
+            out.append({"dim": dim, "group": name, "n": len(a), "mean_score": round(statistics.mean(a), 3), "gap": round(gap, 3),
+                        "median_views": round(statistics.median(views)), "verdict": verdict})
+    return out
+
+
 def rewrite_playbook(M, sc):
     """Ask the analyst to turn the numbers into short, testable lessons for the writer."""
     hist = [h for h in history() if h["id"] in sc]
@@ -94,8 +126,9 @@ score = 0..1 versus the channel's own other videos (45% reach, 35% watch %, 20% 
 Write the new playbook the script writer will read before writing tomorrow's video. Rules:
 - At most 12 bullets, under 220 words in total, plain English.
 - Only lessons the data supports; say how strong the evidence is (e.g. "3 of 3 top videos..."). Keep an old lesson only if the data still backs it.
-- Never say "ban", "drop", "never" or "always" about a format, hook type, mood, slot or length seen in fewer than 3 scored videos:
-  call it a lean and keep testing it. Do not judge a publish slot until each slot has at least 3 scored videos.
+- The EVIDENCE table is counted in code over all scored videos: use its numbers, never your own counts. Only a row marked CLEAR may be
+  written as a rule. NO CLEAR DIFFERENCE or TOO FEW: say "not proven, keep testing", never "best", "weakest", "avoid" or "dead zone",
+  even if the current playbook does. With this many groups, one or two CLEAR rows can still be luck: word them as strong leans.
 - Cover: hooks that stop the scroll, formats and topics that work, length and pacing, endings, music mood, publish slot.
 - End with "Next experiments:" and 2 concrete things to test (one bold, one small), so the channel keeps learning. Each must be
   possible with today's format lengths (spoken words, about 3 a second): {lengths}. If an experiment in the current playbook does not
@@ -105,7 +138,10 @@ Write the new playbook the script writer will read before writing tomorrow's vid
 Current playbook:
 {old}
 
-Data:
+EVIDENCE (gap = the group's mean score minus everyone else's):
+{chr(10).join(json.dumps(r, ensure_ascii=False) for r in evidence(M, sc))}
+
+Data (the last {len(table)} scored videos):
 {json.dumps(table, ensure_ascii=False)}"""
     text, _ = ask(CFG["models"]["think"], prompt, temperature=.3, think="medium")
     PLAYBOOK.write_text(text.strip() + "\n", encoding="utf8")

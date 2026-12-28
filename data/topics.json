@@ -83,7 +83,7 @@
   {"id": "amor_fati", "title": "Amor fati", "sids": ["FW-276", "EH-Klug-10"], "angle": "not resignation: loving what is necessary, saying Yes to all of it"},
   {"id": "abyss", "title": "Gazing into the abyss", "sids": ["JGB-146"], "angle": "a warning to anyone fighting something dark: you become what you fight"},
   {"id": "last_man", "title": "The last man", "sids": ["Za-I-Vorrede-5"], "angle": "the comfortable person who wants nothing great, blinks, and calls it happiness"},
-  {"id": "ressentiment", "title": "Ressentiment and slave morality", "sids": ["GM-I-10"], "angle": "values invented out of resentment by the weak: a revenge disguised as virtue"},
+  {"id": "ressentiment", "title": "Ressentiment and slave morality", "sids": ["GM-I-10", "GM-I-13"], "angle": "values invented out of resentment by the weak: a revenge disguised as virtue"},
   {"id": "metamorphoses", "title": "Camel, lion, child", "sids": ["Za-I-Verwandlungen"], "angle": "three stages of the spirit: carry the weight, say No, then create with a sacred Yes"},
   {"id": "become", "title": "Become who you are", "sids": ["FW-270", "FW-290"], "angle": "not 'be yourself': you are not finished; you have to create the self you are"},
   {"id": "will_to_power", "title": "Will to power", "sids": ["AC-2", "GM-III-28"], "angle": "not domination over others: the drive to grow, overcome resistance and create"},
@@ -91,7 +91,13 @@
   {"id": "pity", "title": "Pity", "sids": ["FW-338", "Za-II-Mitleidige"], "angle": "not cruelty: he thought pity often flattens another person's pain and shames them; share joy, and respect how private suffering is"},
   {"id": "freedom", "title": "Freedom", "sids": ["Za-I-Schaffender"], "angle": "escaping a yoke is not yet freedom: the harder question is what you are free for"},
   {"id": "roots", "title": "The tree and its roots", "sids": ["Za-I-Baum"], "angle": "whoever climbs toward the light also grows down into the dark; not a licence for evil but a warning about what growth costs"},
-  {"id": "hope", "title": "Hope and Pandora's jar", "sids": ["MA-71"], "angle": "his unsettling reading of the Greek myth: hope was one of the evils in the jar. He is provoking you to ask whether your hope moves you to act or only keeps you waiting; never presented as advice to give up"}
+  {"id": "hope", "title": "Hope and Pandora's jar", "sids": ["MA-71"], "angle": "his unsettling reading of the Greek myth: hope was one of the evils in the jar. He is provoking you to ask whether your hope moves you to act or only keeps you waiting; never presented as advice to give up"},
+  {"id": "conscience", "title": "The voice of conscience", "sids": ["FW-335"], "angle": "not permission to ignore your conscience: he asks where its voice came from (upbringing, habit, never having examined it) and demands a second, intellectual conscience that questions the first"},
+  {"id": "bad_conscience", "title": "Where guilt comes from", "sids": ["GM-II-16"], "angle": "his hypothesis, not established science: when society fenced people in, instincts that could no longer discharge outward turned inward, and the inner world we call the soul grew from it. Never a call to act on cruel impulses"},
+  {"id": "memory", "title": "Pain and memory", "sids": ["GM-II-3"], "angle": "why hurt is what we remember: he calls this one of the oldest and longest-lasting psychologies on earth and is describing the cruelty by which people were made to remember, not recommending it"},
+  {"id": "creator", "title": "Creature and creator", "sids": ["JGB-225"], "angle": "why he distrusted the wish to abolish all suffering: each person is both the raw clay and the sculptor with the hammer; never glorify pain or tell anyone to stay in harm"},
+  {"id": "outgrown", "title": "Why you change your mind", "sids": ["FW-307"], "angle": "you think an argument beat your old belief; he says a new life outgrew it like a skin, and the old error may have been necessary for who you were then"},
+  {"id": "comfort_truth", "title": "Happiness is not proof", "sids": ["JGB-39", "MA-483"], "angle": "a belief is not true because it makes you happy, and he adds at once that it is not true because it hurts either: how much truth can you bear undiluted?"}
  ],
  "situations": [
   {"id": "betrayed", "when": "someone you trusted lied to you", "sids": ["JGB-183"]},

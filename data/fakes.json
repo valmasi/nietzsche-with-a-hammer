@@ -30,5 +30,13 @@
  {"id": "interpretation_power", "fake": "All things are subject to interpretation; whichever interpretation prevails at a given time is a function of power and not the truth.",
   "truth": "Shared without citation. His notebooks (1886-87) do say there are no facts, only interpretations, but never this sentence about power.",
   "sources": ["https://en.wikiquote.org/wiki/Friedrich_Nietzsche#Disputed"],
-  "related": ["JGB-22"]}
+  "related": ["JGB-22"]},
+ {"id": "comfort_illusions", "fake": "Most people are not seeking truth; they are searching for comfort in illusions.",
+  "truth": "Listed as misattributed: no work of Nietzsche's is ever cited for it, and its real author is unknown.",
+  "sources": ["https://en.wikiquote.org/wiki/Friedrich_Nietzsche#Misattributed"],
+  "related": ["JGB-39", "MA-483"]},
+ {"id": "textbook", "fake": "Healthy, strong individuals seek self-expansion by experimenting and by living dangerously.",
+  "truth": "A textbook author's summary, not Nietzsche: B. R. Hergenhahn, An Introduction to the History of Psychology (2008), page 226. Nietzsche did write about living dangerously, in his own words, in The Gay Science section 283.",
+  "sources": ["https://en.wikiquote.org/wiki/Friedrich_Nietzsche#Misattributed"],
+  "related": ["FW-283"]}
 ]

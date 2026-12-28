@@ -150,11 +150,12 @@ The renderer, upload code, learning loop, Cloudflare timer and YouTube OAuth app
 
 ## 5. Constant improvement
 
-**4-a-day trial (owner confirmed 21 Dec 2026).** Baseline at 2 a day: 34 videos, views in each video's first 3 days (98% of all
-views come then): mean 400, median 202, 10 of 34 above 500, 10 of 34 below 100. So about 800 views per publishing day.
-- Judge the videos of 21-31 Dec in the weekly run of 4 Jan 2027 (Analytics lags 2-3 days); 28 Dec is only an early look.
-- Keep 4 if a publishing day brings at least 1,050 views (30% more than before). Otherwise recommend 2 a day to the owner.
-- Also recommend 2 if more than 1 video in 7 is held by the gates, or slots are missed.
+**Pace: 3 a day (owner, 22 Dec 2026).** The 4-a-day trial ended early because the 4th video did not fit the $2.50 day cap, so its
+4 Jan verdict no longer applies. For comparison, the 2-a-day baseline: 34 videos, first-3-days views mean 400, median 202.
+
+**Length check (due 4 Jan 2027).** On 28 Dec, 12 videos of 48-60 s had median 94 views against 211 for 15 videos under 48 s: the only
+clear gaps among 22 groups, so possibly luck. If `learn.evidence` still says CLEAR worse on 4 Jan, lower the top word count of
+hammer / never_said / read_when so they end under 48 s.
 
 **Every video (automatic):**
 - The fact gate and AI viewer must pass before anything is public; otherwise the video is uploaded private and you get a note.
