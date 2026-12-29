@@ -27,7 +27,7 @@ def page_html():
         h = (e / "stage.html").read_text(encoding="utf8")
         for f in ("Cinzel.ttf", "Cormorant.ttf", "CormorantItalic.ttf", "Fraktur.ttf"):
             h = h.replace(f"url(fonts/{f})", "url(data:font/ttf;base64," + base64.b64encode((e / "fonts" / f).read_bytes()).decode() + ")")
-        for js in ("paint.js",):
+        for js in ("paint.js", "toon.js", "toon_sets.js"):
             h = h.replace(f'<script src="{js}"></script>', "<script>\n" + (e / js).read_text(encoding="utf8") + "\n</script>")
         _HTML["h"] = h
     return _HTML["h"]

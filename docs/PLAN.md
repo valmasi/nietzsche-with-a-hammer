@@ -157,12 +157,18 @@ The renderer, upload code, learning loop, Cloudflare timer and YouTube OAuth app
 clear gaps among 22 groups, so possibly luck. If `learn.evidence` still says CLEAR worse on 4 Jan, lower the top word count of
 hammer / never_said / read_when so they end under 48 s.
 
-**Faster opening test (owner, 28 Dec 2026; first videos 29 Dec).** One of the 3 daily videos, a different slot each day, has its opening
-spoken 1.2x faster (config `experiment`). Result: state/opening_test.md, rewritten daily; main number = still watching at 12 s.
-- Do not judge before 10 counted videos per side (about mid-January), and do not change the speed or other opening rules meanwhile.
-- With the spread seen so far (sd 0.20 at 12 s), 14 fast videos can show a gap of about 0.13 and 35 a gap of about 0.08.
-- CLEAR more: recommend it to the owner for every video. CLEAR fewer: turn it off. Still unclear after 35 fast videos: the effect is
-  small; tell the owner and stop.
+**The daily three-way test (owner, 28-29 Dec 2026).** Each day's 3 videos are of three kinds, and every slot gets each kind in turn:
+1. **Normal:** oil paintings, normal voice. The yardstick, so do not change it.
+2. **Faster opening:** the same, but the opening is spoken 1.2x faster (first one 29 Dec).
+3. **Drawn cartoon:** the same kind of script, voice, captions, quote cards, hammer and sound, but the picture is a drawn 2D cartoon with moving
+   characters ("Detailed Animation", pipeline/toon.py + engine/toon*.js; first one 30 Dec).
+
+Result: state/daily_test.md, rewritten daily. Two numbers decide: still watching at 12 s, and the share of the video watched.
+- Do not judge before 10 counted videos of a kind AND 10 normal ones (about mid-January). With the spread seen so far (sd 0.20 at 12 s),
+  14 of each can show a gap of about 0.15 and 35 of each a gap of about 0.10.
+- CLEAR better: recommend it to the owner for more videos (then test both together). CLEAR worse: turn it off (config `experiment`).
+  Still unclear after 35 of each: the effect is small; tell the owner and stop.
+- Fixing defects in the drawn look is fine at any time; note the date here if the look changes a lot.
 
 **Every video (automatic):**
 - The fact gate and AI viewer must pass before anything is public; otherwise the video is uploaded private and you get a note.

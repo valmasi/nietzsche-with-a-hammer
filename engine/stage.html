@@ -10,6 +10,8 @@
 </style>
 <canvas id="c" width="1080" height="1920"></canvas>
 <script src="paint.js"></script>
+<script src="toon.js"></script>
+<script src="toon_sets.js"></script>
 <script>
   window.ready = Promise.all(['700 80px Cinzel', '800 80px Cinzel', '600 80px CormI', '600 80px Corm', '60px Frak']
     .map(f => document.fonts.load(f))).then(() => true);

@@ -22,7 +22,8 @@ def _chunks(ws):
 def _clean(w): return re.sub(r"[^\w'’-]", "", w.lower())
 
 
-def build(script, vo):
+def build(script, vo, plan=None):
+    """plan: the drawn shots of pipeline/toon.py instead of the paintings. Everything else, sound included, is the same either way."""
     lines, words = script["lines"], [dict(w) for w in vo["words"]]
     bank = load(ROOT / "data/quotes.json", {})
     for w in words:
@@ -34,14 +35,17 @@ def build(script, vo):
     dur = round(max(w["e"] for w in words) + TAIL, 2)
 
     # shots: a line with "art" starts a new picture
-    shots = []
+    shots, cuts = [], []
     for i, L in enumerate(lines):
         if i > 0 and not L.get("art"): continue
         s = 0.0 if i == 0 else max(0.0, first.get(i, 0) - LEAD)
+        cuts.append(round(s, 3))
+        if plan: continue
         p = art.prepare(L["art"], L.get("move", "push"), L.get("focus"))
         shots.append({"s": round(s, 3), "img": p["img"], "dep": p["dep"], "move": p["move"], "fx": L.get("fx", "dust"),
                       "grade": L.get("grade", "cold"), "fog": L.get("fog", .35), "tr": L.get("tr", "fade"),
                       "flicker": L.get("flicker", 0), "ref": L["art"]})
+    if plan: shots = [dict(x) for x in plan]
     for k, sh in enumerate(shots): sh["e"] = shots[k + 1]["s"] if k + 1 < len(shots) else dur
 
     # hook: the first line, all on screen from frame 1
@@ -84,9 +88,9 @@ def build(script, vo):
                     if w["li"] == hli and abs(w["s"] - hw["s"]) < 1e-6: w["hammer"] = True
 
     spec = {"fps": CFG["video"]["fps"], "duration": dur, "brand": CFG["brand"]["name"], "shots": shots, "hook": hook,
-            "caps": caps, "quotes": quotes_, "hammer": hammer, "capY": 1290}
+            "caps": caps, "quotes": quotes_, "hammer": hammer, "capY": 1290, "seed": script.get("seed", 0)}
     cues = [{"n": "hit", "t": 0.0, "g": .6}]
-    for sh in shots[1:]: cues.append({"n": "whoosh", "t": sh["s"] - .2, "g": .3})
+    for s in cuts[1:]: cues.append({"n": "whoosh", "t": s - .2, "g": .3})
     for q in quotes_: cues.append({"n": "swell", "t": q["s"] - 1.5, "g": .5})
     if hammer: cues.append({"n": "hammer", "t": hammer["t"], "g": 1.0})
     spans = [(q["s"] - .05, q["e"] + .3) for q in quotes_ if not q.get("fake")]

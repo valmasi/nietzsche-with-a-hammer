@@ -7,7 +7,7 @@ from . import youtube
 METRICS = STATE / "metrics.json"
 LEARN = STATE / "learn.json"
 PLAYBOOK = STATE / "playbook.md"
-OPENING = STATE / "opening_test.md"
+TEST = STATE / "daily_test.md"
 MATURE_DAYS = 2            # a short's numbers settle after about two days
 
 
@@ -112,30 +112,44 @@ def evidence(M, sc):
     return out
 
 
-def opening_test(M):
-    """Faster-opening videos against the normal ones made in the same days. Main number: still watching at 12 s, because most viewers
-    leave between 6 and 12 s. Videos under 50 views are left out: their curves are a handful of people."""
-    arms = {"faster": [], "normal": []}
+ARMS = {"normal": "Normal (paintings)", "faster": "Faster opening", "drawn": "Drawn cartoon"}
+
+
+def arm(h):
+    """Which of the day's three kinds a video is; None = made before the test."""
+    if "opening_speed" not in h or h.get("status") != "scheduled": return None
+    return "drawn" if h.get("look") == "toon" else "faster" if h["opening_speed"] > 1 else "normal"
+
+
+def daily_test(M):
+    """The day's three kinds of video side by side: normal, faster opening, drawn cartoon. Two numbers decide: still watching at 12 s
+    (most viewers leave between 6 and 12 s) and the share of the video watched. Videos under 50 views are left out: their curves are a handful of people."""
+    arms = {k: [] for k in ARMS}
     for h in history():
         m = M.get(h["id"], {}); yt = m.get("yt", {})
-        views = yt.get("views") or 0
-        if "opening_speed" not in h or h.get("status") != "scheduled" or not m.get("ret") or views < 50: continue
-        arms["faster" if h["opening_speed"] > 1 else "normal"].append({**{f"at {t} s": m["ret"].get(t) for t in ("3", "6", "12")},
-            "watched %": yt.get("averageViewPercentage"), "views": views})
-    a, b = arms["faster"], arms["normal"]
-    keys = ["at 3 s", "at 6 s", "at 12 s", "watched %", "views"]
-    cell = lambda g, k: "-" if not g else str(round(statistics.median(x[k] for x in g))) if k == "views" else str(round(statistics.mean(x[k] for x in g), 2))
-    if min(len(a), len(b)) < 10: verdict = f"Too early: {len(a)} faster and {len(b)} normal videos counted, at least 10 of each needed."
-    else:
-        x, y = [v["at 12 s"] for v in a], [v["at 12 s"] for v in b]
-        gap, se = statistics.mean(x) - statistics.mean(y), (statistics.variance(x) / len(x) + statistics.variance(y) / len(y)) ** .5
-        verdict = (f"CLEAR: the faster opening keeps {'MORE' if gap > 0 else 'FEWER'} people at 12 s ({gap:+.2f})." if abs(gap) > 2 * se
-                   else f"No clear difference yet: gap {gap:+.2f}, but chance alone could give up to {2 * se:.2f}.")
-    text = "\n".join([f"# Faster opening test ({today()})", "", verdict, "", "| | videos | " + " | ".join(keys) + " |", "|---" * 7 + "|"]
-                     + [f"| {n} | {len(g)} | " + " | ".join(cell(g, k) for k in keys) + " |" for n, g in arms.items()]
-                     + ["", "at 3/6/12 s = average share of views still watching (1.0 = all; replays count again). views = median."])
-    OPENING.write_text(text + "\n", encoding="utf8")
-    return verdict
+        views, k = yt.get("views") or 0, arm(h)
+        if not k or not m.get("ret") or views < 50: continue
+        arms[k].append({**{f"at {t} s": m["ret"].get(t) for t in ("3", "6", "12")}, "watched %": yt.get("averageViewPercentage"),
+                        "subs per 1000": 1000 * (yt.get("subscribersGained") or 0) / views, "views": views})
+    keys = ["at 3 s", "at 6 s", "at 12 s", "watched %", "subs per 1000", "views"]
+    cell = lambda g, k: "-" if not g else str(round(statistics.median(x[k] for x in g))) if k == "views" else str(round(statistics.mean(x[k] for x in g), 2 if k[:2] == "at" else 1))
+
+    def verdict(name):
+        a, b = arms[name], arms["normal"]
+        if min(len(a), len(b)) < 10: return f"too early: {len(a)} videos against {len(b)} normal ones, at least 10 of each needed"
+        said = []
+        for k in ("at 12 s", "watched %"):
+            x, y = [v[k] for v in a], [v[k] for v in b]
+            gap, noise = statistics.mean(x) - statistics.mean(y), 2 * (statistics.variance(x) / len(x) + statistics.variance(y) / len(y)) ** .5
+            r = 2 if k == "at 12 s" else 1
+            said.append(f"{k}: " + (f"CLEAR {'better' if gap > 0 else 'worse'} ({gap:+.{r}f})" if abs(gap) > noise else f"no clear difference ({gap:+.{r}f}; chance alone gives up to {noise:.{r}f})"))
+        return "; ".join(said)
+    lines = [f"{ARMS[k]}: {verdict(k)}" for k in ("faster", "drawn")]
+    text = "\n".join([f"# The daily three-way test ({today()})", "", *["- " + x for x in lines], "", "| | videos | " + " | ".join(keys) + " |", "|---" * (len(keys) + 2) + "|"]
+                     + [f"| {ARMS[k]} | {len(g)} | " + " | ".join(cell(g, c) for c in keys) + " |" for k, g in arms.items()]
+                     + ["", "at 3/6/12 s = average share of views still watching (1.0 = all; replays count again). views = median. Only videos with 50 views or more."])
+    TEST.write_text(text + "\n", encoding="utf8")
+    return " | ".join(lines)
 
 
 def rewrite_playbook(M, sc):
@@ -185,8 +199,8 @@ def update():
     """Run before writing: never blocks the day's video."""
     try:
         M = collect()
-        try: log("opening test: " + opening_test(M))
-        except Exception as e: log(f"opening test report skipped: {str(e)[:160]}")
+        try: log("daily test: " + daily_test(M))
+        except Exception as e: log(f"daily test report skipped: {str(e)[:160]}")
         sc = scores(M)
         if sc:
             update_bandits(sc)

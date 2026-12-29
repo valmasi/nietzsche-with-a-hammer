@@ -49,7 +49,8 @@ def music_credit(track):
 def meta(s, music=None):
     """Title (+ its best topic hashtag), description ending in hashtags earned by this video's content, and search tags (seo.py)."""
     desc = (f"{s.get('description', '').strip()}\n\n{CFG['brand']['name']}: Nietzsche's real words, checked against the German original, "
-            f"in our own translation, with the story behind them. Paintings: public-domain works of the Romantic era.\n\n"
+            f"in our own translation, with the story behind them. "
+            + ("Animation: original drawings by the channel, made in code.\n\n" if s.get("look") == "toon" else "Paintings: public-domain works of the Romantic era.\n\n")
             + music_credit(music) + " ".join("#" + t for t in seo.hashtags(s)))
     return {"title": seo.title(s), "description": desc, "tags": seo.tags(s)}
 
@@ -110,6 +111,13 @@ def opening_speed(day, k):
     return float(E.get("opening_speed", 1.0)) if E.get("enabled") and k == day.toordinal() % n else 1.0
 
 
+def look(day, k):
+    """The drawn-look test (config experiment.animated): one video a day, always the slot after the faster-opening one, so the three
+    videos of a day are one plain painting video, one with a faster opening and one drawn, and each slot gets each kind in turn."""
+    E, n = CFG.get("experiment") or {}, CFG["publish"]["per_day"]
+    return "toon" if E.get("animated") and n > 1 and k == (day.toordinal() + 1) % n else "painting"
+
+
 def one(args, day, k, when):
     vid_id = video_id(day, k)
     out = ROOT / "out" / vid_id
@@ -121,6 +129,7 @@ def one(args, day, k, when):
         script["seed"] = k * 13 + day.toordinal() % 11
         save(out / "script.json", script)
     script["opening_speed"] = opening_speed(day, k)
+    script["look"] = args.look or look(day, k)
     log(f"script: [{script['format']}] {script['title']} | {script['lines'][0]['say']}")
     info = make.make(out, script)
     bad, view = qa.gate(out, script, info["duration"])
@@ -130,7 +139,7 @@ def one(args, day, k, when):
     entry = {"id": vid_id, "date": str(today()), "for_day": str(day), "slot": when.isoformat(), "title": m["title"], "format": script["format"],
              "topic_id": script.get("topic_id"), "hook": script["lines"][0]["say"], "hook_type": script.get("hook_type"),
              "sids": script.get("sids", []), "music_mood": script.get("music_mood"), "music": info.get("music"), "seconds": info["duration"],
-             "paintings": [L.get("art") for L in script["lines"] if L.get("art")], "critic": script.get("critic", {}).get("scores"),
+             "paintings": [L.get("art") for L in script["lines"] if L.get("art")] if script["look"] != "toon" else [], "look": script["look"], "critic": script.get("critic", {}).get("scores"),
              "opening_speed": script["opening_speed"], "viewer_score": view["score"], "cost_usd": round(spent["usd"], 3)}
     if args.dry_run:
         log(f"DRY RUN: {out / 'video.mp4'}  gate: {'PASS' if not bad else bad}")
@@ -154,6 +163,7 @@ def main():
     a = argparse.ArgumentParser()
     a.add_argument("--dry-run", action="store_true"); a.add_argument("--scheduled", action="store_true")
     a.add_argument("--count", type=int); a.add_argument("--format"); a.add_argument("--topic")
+    a.add_argument("--look", choices=["painting", "toon"])          # for test runs; normally the day decides
     args = a.parse_args()
     (STATE / "last_error.md").unlink(missing_ok=True)
     if (ROOT / "PAUSE").exists(): return log("PAUSE file present: nothing done")

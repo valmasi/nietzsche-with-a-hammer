@@ -354,6 +354,8 @@ function shake(t) {
   const k = Math.exp(-(t - hm.t) / .16) * 26;
   return [nz(t * 40, 1) * k, nz(t * 40, 2) * k];
 }
+// one shot's picture: a painting (WebGL) or a drawn scene (toon.js, toon_sets.js). Text, hammer and particles on top are the same.
+function layer(k, t) { if (S.shots[k].type) return toonShot(k, t); paintShot(k, t); return GC; }
 function draw(t) {
   T = t;
   const k = shotAt(t), sh = S.shots[k];
@@ -365,13 +367,13 @@ function draw(t) {
   if (k > 0 && tr !== 'cut' && t < sh.s + fd) {
     const u = sg(t, sh.s, sh.s + fd);
     if (tr === 'black') {
-      if (u < .5) { paintShot(k - 1, t); X.drawImage(GC, -10, -10, W + 20, H + 20); X.fillStyle = `rgba(0,0,0,${u * 2})`; X.fillRect(0, 0, W, H); }
-      else { paintShot(k, t); X.drawImage(GC, -10, -10, W + 20, H + 20); X.fillStyle = `rgba(0,0,0,${(1 - u) * 2})`; X.fillRect(0, 0, W, H); }
+      if (u < .5) { X.drawImage(layer(k - 1, t), -10, -10, W + 20, H + 20); X.fillStyle = `rgba(0,0,0,${u * 2})`; X.fillRect(0, 0, W, H); }
+      else { X.drawImage(layer(k, t), -10, -10, W + 20, H + 20); X.fillStyle = `rgba(0,0,0,${(1 - u) * 2})`; X.fillRect(0, 0, W, H); }
     } else {
-      paintShot(k - 1, t); X.drawImage(GC, -10, -10, W + 20, H + 20);
-      paintShot(k, t); X.globalAlpha = u; X.drawImage(GC, -10, -10, W + 20, H + 20); X.globalAlpha = 1;
+      X.drawImage(layer(k - 1, t), -10, -10, W + 20, H + 20);
+      const top = layer(k, t); X.globalAlpha = u; X.drawImage(top, -10, -10, W + 20, H + 20); X.globalAlpha = 1;
     }
-  } else { paintShot(k, t); X.drawImage(GC, -10, -10, W + 20, H + 20); }
+  } else { X.drawImage(layer(k, t), -10, -10, W + 20, H + 20); }
   const fadeIn = k > 0 && t < sh.s + .5 ? sg(t, sh.s, sh.s + .5) : 1;
   if (k > 0 && t < sh.s + .5) particles(S.shots[k - 1].fx, t, k - 1 + 11, 1 - fadeIn);
   particles(sh.fx, t, k + 11, fadeIn);
@@ -387,6 +389,8 @@ function draw(t) {
 // ---------------------------------------------------------------- API used by pipeline/stage.py
 async function boot(spec) {
   S = spec; CRACKS = null;
+  for (const sh of S.shots) if (sh.type && !sh.fx) { const q = SETS[sh.set] || SETS.void; sh.fx = /map|slam/.test(sh.type) ? 'none' : /insert|hands/.test(sh.type) ? 'dust' : q.fx || (q.dust ? 'dust' : 'none'); }
+  if (S.shots.every(sh => sh.type)) { draw(0); return true; }      // drawn scenes need no WebGL and no picture files
   if (!PROG) glInit();
   IMG = await Promise.all(S.shots.map(async sh => {
     const [i, d] = await Promise.all([loadImg(sh.img), loadImg(sh.dep)]);
@@ -396,9 +400,9 @@ async function boot(spec) {
   return true;
 }
 function seek(t) {
-  if (gl.isContextLost()) throw new Error('WebGL context lost (out of memory?)');
+  if (PROG && gl.isContextLost()) throw new Error('WebGL context lost (out of memory?)');
   draw(t);
-  if (gl.isContextLost()) throw new Error('WebGL context lost (out of memory?)');
+  if (PROG && gl.isContextLost()) throw new Error('WebGL context lost (out of memory?)');
   return true;
 }
 function sfxList() { return []; }

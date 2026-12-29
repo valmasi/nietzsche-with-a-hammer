@@ -44,13 +44,19 @@ def upload(path, mime="video/mp4"):
     raise RuntimeError("video review upload timed out")
 
 
+PAINTED = ("moving Romantic oil paintings and old photographs", "dark paintings with slow 3D camera moves and fog")
+DRAWN = ("a dark, detailed 2D cartoon with thick outlines and moody lit sets", "original cartoon characters with calm faces who breathe, blink and "
+         "move but never speak (the narrator speaks), stylised simple figures, hard cuts, night scenes, film grain, props on a table, a stylised old map")
+
+
 def viewer(mp4, script):
     """Gemini watches (2 frames a second) and listens, like a first-time viewer on their phone."""
     f = upload(mp4)
+    look, style = DRAWN if script.get("look") == "toon" else PAINTED
     try:
         lines = "\n".join(f"{i}. {L['say']}" for i, L in enumerate(script["lines"]))
         v, _ = ask(CFG["models"]["review"], [{"fileData": {"fileUri": f["uri"], "mimeType": "video/mp4"}, "videoMetadata": {"fps": 2}},
-            {"text": f"""This is a 9:16 philosophy short about Friedrich Nietzsche (moving Romantic oil paintings and old photographs,
+            {"text": f"""This is a 9:16 philosophy short about Friedrich Nietzsche ({look},
 a deep narrator, quote cards showing his German original, the English and the source, and one "hammer" moment where glowing cracks
 split the picture) about to be published on YouTube Shorts. The intended narration is:
 {lines}
@@ -60,7 +66,7 @@ BLOCKER = text cut off, unreadable or covering a face for more than a second; a 
 smeared, warped picture); narration missing, garbled, mispronounced names, or different from the script; a picture that contradicts
 what is said (e.g. a woman shown while the line is about a man); a quote card that does not match what is spoken; anything offensive;
 music or effects drowning the voice; distorted or clipping audio.
-minor = anything else worth fixing. Intentional style: dark paintings with slow 3D camera moves and fog, word-by-word captions, the German
+minor = anything else worth fixing. Intentional style: {style}, word-by-word captions, the German
 line in faint Fraktur, glowing cracks at the hammer moment, a brand line at the very end. An empty problems list is normal.
 Scores 0-10: hook (would you stop scrolling in the first 2 seconds?), clarity (do the pictures make the words clearer?),
 sync (do pictures, captions and sounds land with the words?), audio (balance of voice, music and effects), emotion (does it move you?).

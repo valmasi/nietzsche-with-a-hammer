@@ -1,14 +1,15 @@
 """Script -> finished video: AI paintings, narration, timing, picture, sound. Every stage is saved, so a re-run only redoes what changed.
 python -m pipeline.make out/<folder>     (the folder holds script.json)"""
 import json, pathlib, subprocess, sys
-from . import art, compose, sound, stage, voice
+from . import art, compose, sound, stage, toon, voice
 from .core import *
 
 
 def make(out, script=None, workers=None):
     out = pathlib.Path(out); out.mkdir(parents=True, exist_ok=True)
     script = script or load(out / "script.json")
-    script = art.resolve(script, out)
+    drawn = script.get("look") == "toon"
+    if not drawn: script = art.resolve(script, out)      # the drawn look needs no paintings
     save(out / "script.json", script)
     lines = [L["say"].strip() for L in script["lines"]]
     vo = load(out / "voice.json")
@@ -21,7 +22,7 @@ def make(out, script=None, workers=None):
         vo.update(lines=lines, opening=opening)
         save(out / "voice.json", vo)
     voice._model.clear()
-    spec, cues, climax, spans = compose.build(script, vo)
+    spec, cues, climax, spans = compose.build(script, vo, toon.plan(script, vo, out) if drawn else None)
     save(out / "spec.json", spec)
     save(out / "cues.json", cues)
     log(f"sound ({len(cues)} cues)")
@@ -41,7 +42,7 @@ def remix(out, script, avoid):
     """New music under the same picture and narration (after a copyright claim): no paid calls, no re-render."""
     out = pathlib.Path(out)
     vo = load(out / "voice.json")
-    spec, cues, climax, spans = compose.build(script, vo)
+    spec, cues, climax, spans = compose.build(script, vo, toon.plan(script, vo, out) if script.get("look") == "toon" else None)
     snd = sound.mix(out / "voice.wav", cues, spec["duration"], out, script.get("music_mood", "brooding"), script.get("seed", 0), climax,
                     tuple(script.get("avoid_music", ())) + tuple(avoid), spans)
     silent = out / "silent.mp4"

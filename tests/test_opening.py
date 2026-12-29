@@ -34,19 +34,19 @@ def test_normal_speed_changes_nothing():
     assert a is AUDIO and w is WORDS and n == 0
 
 
-def _report(monkeypatch, tmp_path, n, fast, slow):
+def _report(monkeypatch, tmp_path, n, fast, slow, drawn=.7):
     hist, M = [], {}
-    for i in range(2 * n):
-        sp = 1.2 if i % 2 else 1.0
-        hist.append({"id": str(i), "opening_speed": sp, "status": "scheduled"})
-        r = (fast if i % 2 else slow) + (i // 2 % 4) * .01
-        M[str(i)] = {"ret": {"3": 1.2, "6": 1.0, "12": r}, "yt": {"views": 100, "averageViewPercentage": 60}}
-    monkeypatch.setattr(learn, "history", lambda: hist); monkeypatch.setattr(learn, "OPENING", tmp_path / "o.md")
-    return learn.opening_test(M)
+    for i in range(3 * n):
+        k = i % 3
+        hist.append({"id": str(i), "opening_speed": 1.2 if k == 1 else 1.0, "look": "toon" if k == 2 else "painting", "status": "scheduled"})
+        M[str(i)] = {"ret": {"3": 1.2, "6": 1.0, "12": (slow, fast, drawn)[k] + (i // 3 % 4) * .01}, "yt": {"views": 100, "averageViewPercentage": 60 + i // 3 % 5}}
+    monkeypatch.setattr(learn, "history", lambda: hist); monkeypatch.setattr(learn, "TEST", tmp_path / "o.md")
+    return learn.daily_test(M)
 
 
 def test_report(monkeypatch, tmp_path):
-    assert _report(monkeypatch, tmp_path, 4, .9, .5).startswith("Too early: 4 faster and 4 normal")
-    assert "keeps MORE" in _report(monkeypatch, tmp_path, 12, .9, .5)
-    assert _report(monkeypatch, tmp_path, 12, .7, .7).startswith("No clear difference")
-    assert _report(monkeypatch, tmp_path, 0, 0, 0).startswith("Too early: 0 faster")
+    assert "Faster opening: too early: 4 videos against 4 normal" in _report(monkeypatch, tmp_path, 4, .9, .5)
+    r = _report(monkeypatch, tmp_path, 12, .9, .5, .3)
+    assert "Faster opening: at 12 s: CLEAR better" in r and "Drawn cartoon: at 12 s: CLEAR worse" in r and "watched %: no clear difference" in r
+    assert "CLEAR" not in _report(monkeypatch, tmp_path, 12, .7, .7, .7)
+    assert "too early: 0 videos" in _report(monkeypatch, tmp_path, 0, 0, 0)
