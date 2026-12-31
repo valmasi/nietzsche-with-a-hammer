@@ -1,4 +1,4 @@
-# The daily three-way test (2026-12-30)
+# The daily three-way test (2026-12-31)
 
 - Faster opening: too early: 0 videos against 0 normal ones, at least 10 of each needed
 - Drawn cartoon: too early: 0 videos against 0 normal ones, at least 10 of each needed
