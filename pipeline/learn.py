@@ -199,7 +199,8 @@ def update():
     """Run before writing: never blocks the day's video."""
     try:
         M = collect()
-        try: log("daily test: " + daily_test(M))
+        try:
+            if (CFG.get("experiment") or {}).get("enabled"): log("daily test: " + daily_test(M))
         except Exception as e: log(f"daily test report skipped: {str(e)[:160]}")
         sc = scores(M)
         if sc:

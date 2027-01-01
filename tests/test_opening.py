@@ -9,8 +9,18 @@ WORDS = [{"w": w, "li": i // 2, "s": s, "e": s + .8} for i, (w, s) in enumerate(
 AUDIO = (np.sin(np.arange(14 * voice.SR) * .05) * .3).astype(np.float32)
 
 
-def test_one_a_day_and_every_slot_in_turn():
-    n = main.CFG["publish"]["per_day"]
+def test_switched_off_means_only_normal_videos():
+    """The owner's choice since 2027-01-01: one normal video a day."""
+    assert main.CFG["publish"]["per_day"] == 1
+    for d in range(7):
+        day = dt.date(2027, 1, 2) + dt.timedelta(days=d)
+        assert [s.hour for s in main.slots_for(day)] == [16]
+        assert main.opening_speed(day, 0) == 1.0 and main.look(day, 0) == "painting"
+
+
+def test_one_a_day_and_every_slot_in_turn(monkeypatch):
+    n = 3
+    monkeypatch.setitem(main.CFG, "experiment", {"enabled": True, "opening_speed": 1.2, "animated": True}); monkeypatch.setitem(main.CFG["publish"], "per_day", n)
     days = [[k for k in range(n) if main.opening_speed(dt.date(2026, 12, 29) + dt.timedelta(days=d), k) > 1] for d in range(n)]
     assert all(len(d) == 1 for d in days) and sorted(d[0] for d in days) == list(range(n))
 

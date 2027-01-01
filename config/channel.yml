@@ -34,20 +34,19 @@ art:
 
 publish:
   mode: "auto"                   # auto = public when every gate passes | review = upload private and ask
-  per_day: 3                     # owner: 2 a day from 2026-12-02, 4 on 2026-12-21, 3 since 2026-12-22 (4 did not fit the $2.50 day cap)
+  per_day: 1                     # owner 2027-01-01: ONE normal video a day (before: 2 from 2026-12-02, 4 on 12-21, 3 from 12-22). Do not raise unasked.
   slots_utc: [16, 20, 0, 12]     # the first per_day of these are used
   category_id: "27"              # Education
   language: "en"
   claim_check_minutes: 12        # after each upload, watch this long for a Content ID block before trusting the slot
   claim_retries: 2               # new music this many times, then keep the video private and tell the owner
 
-# Owner's test since 2026-12-28: does a faster-spoken opening keep more people watching? One of the day's videos (the slot rotates) has
-# its opening (the hook and any line starting in the first 6 s) spoken faster. Results: state/daily_test.md, rewritten every day.
-# enabled: false ends the test.
+# STOPPED by the owner 2027-01-01 (too early for a result): every video is a normal painting video again. Kept switched off: one video a day
+# with a faster-spoken opening, one drawn as a cartoon (pipeline/toon.py). Do not switch on unasked.
 experiment:
-  enabled: true
+  enabled: false
   opening_speed: 1.2             # 20% faster; the rest of the video keeps the normal voice
-  animated: true                 # owner 2026-12-29: another one of the day's videos is a drawn cartoon instead of paintings (pipeline/toon.py)
+  animated: false                # a drawn cartoon instead of paintings
 
 # Hard spend limits (USD at list price). The Gemini key is shared with SongSpark, Plainly AI Daily and No Friction No Fire.
 max_usd_per_run: 2.50

@@ -150,25 +150,16 @@ The renderer, upload code, learning loop, Cloudflare timer and YouTube OAuth app
 
 ## 5. Constant improvement
 
-**Pace: 3 a day (owner, 22 Dec 2026).** The 4-a-day trial ended early because the 4th video did not fit the $2.50 day cap, so its
-4 Jan verdict no longer applies. For comparison, the 2-a-day baseline: 34 videos, first-3-days views mean 400, median 202.
+**Pace: ONE normal video a day, 16:07 UTC (owner, 1 Jan 2027).** The owner sees no value in several a day. Do not raise it unasked.
+For comparison, the 2-a-day baseline: 34 videos, first-3-days views mean 400, median 202.
 
 **Length check (due 4 Jan 2027).** On 28 Dec, 12 videos of 48-60 s had median 94 views against 211 for 15 videos under 48 s: the only
 clear gaps among 22 groups, so possibly luck. If `learn.evidence` still says CLEAR worse on 4 Jan, lower the top word count of
 hammer / never_said / read_when so they end under 48 s.
 
-**The daily three-way test (owner, 28-29 Dec 2026).** Each day's 3 videos are of three kinds, and every slot gets each kind in turn:
-1. **Normal:** oil paintings, normal voice. The yardstick, so do not change it.
-2. **Faster opening:** the same, but the opening is spoken 1.2x faster (first one 29 Dec).
-3. **Drawn cartoon:** the same kind of script, voice, captions, quote cards, hammer and sound, but the picture is a drawn 2D cartoon with moving
-   characters ("Detailed Animation", pipeline/toon.py + engine/toon*.js; first one 30 Dec).
-
-Result: state/daily_test.md, rewritten daily. Two numbers decide: still watching at 12 s, and the share of the video watched.
-- Do not judge before 10 counted videos of a kind AND 10 normal ones (about mid-January). With the spread seen so far (sd 0.20 at 12 s),
-  14 of each can show a gap of about 0.15 and 35 of each a gap of about 0.10.
-- CLEAR better: recommend it to the owner for more videos (then test both together). CLEAR worse: turn it off (config `experiment`).
-  Still unclear after 35 of each: the effect is small; tell the owner and stop.
-- Fixing defects in the drawn look is fine at any time; note the date here if the look changes a lot.
+**Stopped tests (owner, 1 Jan 2027).** Faster opening (1.2x, 2 public videos made with it on 30-31 Dec plus one on 29 Dec) and drawn cartoon
+(2 public videos, 30 and 31 Dec) ended before there was a result: 9 test videos, 10 of each kind were needed. Nothing was proved either way.
+The code stays, switched off (config `experiment`).
 
 **Every video (automatic):**
 - The fact gate and AI viewer must pass before anything is public; otherwise the video is uploaded private and you get a note.

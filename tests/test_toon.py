@@ -66,7 +66,8 @@ def test_engine_knows_every_name():
     for p in toon.PLACES: assert f"'{p}': [" in js
 
 
-def test_three_kinds_a_day_every_slot_in_turn():
+def test_three_kinds_a_day_every_slot_in_turn(monkeypatch):
+    monkeypatch.setitem(main.CFG, "experiment", {"enabled": True, "opening_speed": 1.2, "animated": True}); monkeypatch.setitem(main.CFG["publish"], "per_day", 3)
     seen = set()
     for d in range(3):
         day = dt.date(2026, 12, 30) + dt.timedelta(days=d)

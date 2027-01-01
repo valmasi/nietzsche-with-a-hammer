@@ -11,7 +11,7 @@ Plan and research: docs/PLAN.md. Script rules (writer + critic read them): docs/
   with Google Search (writer.fact_check) before rendering.
 - Nietzsche gave no interviews and left no recordings: never invent either. No AI "Nietzsche voice", no photoreal AI Nietzsche.
 
-## The drawn look (one video a day since 2026-12-30, owner's test; docs/PLAN.md section 5)
+## The drawn look (SWITCHED OFF by the owner 2027-01-01 after 2 public videos; do not use unasked)
 - pipeline/toon.py plans one drawn shot per spoken line (a Gemini call, then `clean` enforces the rules); engine/toon.js holds the drawing kit
   and cast, engine/toon_sets.js the sets, props, map, shots and light. Everything is drawn in code: no AI images, no WebGL.
 - Style: near-black outlines, flat fill + ONE shadow tone, a mood colour per set, vignette, light grain; every shot moves. Characters are our own.
@@ -19,7 +19,7 @@ Plan and research: docs/PLAN.md. Script rules (writer + critic read them): docs/
 - New set/prop/person: add it in the JS and in the list in toon.py (tests/test_toon.py checks they match). The quote card sits mid-frame:
   keep faces above it (`card`). Test a film: `python -m pipeline.main --dry-run --count 1 --look toon`.
 
-## The look (paintings, the other videos)
+## The look (paintings: every video)
 - Moving oil paintings: public-domain works from Wikimedia Commons (data/art.json keeps title, page URL, licence) + up to 3 AI
   oil paintings per video. Engine: engine/paint.js (WebGL depth parallax with Depth Anything V2 Small maps, depth fog, cold/amber
   grade, grain, vignette; particles; text). Small archival photos are shown as a print on a dark table (art.print_card).
